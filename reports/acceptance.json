@@ -235,7 +235,14 @@
     "native_cancel": "reports/gui-cancellation.json",
     "model_inventory": "reports/model-inventory.json",
     "installer": "reports/installer.json",
-    "installer_sha256": "EB8CBBCA6DEA847A80705D0B34CC49C71C346999CE302C521695C928B9DCD095"
+    "installer_sha256": "EB8CBBCA6DEA847A80705D0B34CC49C71C346999CE302C521695C928B9DCD095",
+    "final_installer_smoke": {
+      "installed": true,
+      "project_reopened": true,
+      "preview_loaded": true,
+      "navigation_resets_scroll_to_top": true,
+      "checked_at": 1794699099.3687189
+    }
   },
   "untested": [
     "User ChatGPT login, account eligibility and live planning",
