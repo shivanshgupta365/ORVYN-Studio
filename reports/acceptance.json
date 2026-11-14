@@ -1,0 +1,254 @@
+{
+  "recorded_at": 1794698787.1319573,
+  "status": "first_film_milestone_passed",
+  "full_product_spec_complete": false,
+  "project": "7c7d0329ba724444a62a47d494e7174b",
+  "render_job": "eee27da1720c46fab8c8ccb8397b9b85",
+  "desktop": "Installed per-user Tauri application",
+  "gui_actions": [
+    "Project creation",
+    "Reference image import",
+    "Scene editing and saving",
+    "Generate film",
+    "Preview playback through end",
+    "Export MP4 using native Save As",
+    "Export SRT using native Save As"
+  ],
+  "real_media": {
+    "first_two_shots": "LTX-Video distilled 2B",
+    "last_shot": "Wan 2.2 TI2V-5B",
+    "keyframes": "SDXL and an imported SDXL character frame",
+    "narration": "Kokoro",
+    "transcription": "Whisper Small",
+    "music": "ACE-Step 1.5",
+    "enhancement": "Real-ESRGAN anime x2"
+  },
+  "take_provenance": "reports/demo-take-provenance.json: final reviewed Wan take reused byte-for-byte; first two shots generated in the desktop project.",
+  "export": {
+    "path": "C:\\Users\\OMEN\\Desktop\\ORVYN\\exports\\The Dragon in My Apartment.mp4",
+    "sha256": "83aae7743f249951ee6ff5a98fdc474fcd5b06f022d6d6b1f27bd652c4be3b37",
+    "bytes": 4111565,
+    "matches_render": true,
+    "full_decode_passed": true
+  },
+  "captions": {
+    "path": "C:\\Users\\OMEN\\Desktop\\ORVYN\\exports\\The Dragon in My Apartment.srt",
+    "sha256": "746b017a87b45dfa19972b4a4b2ca2b1e5ab6378847ba9fcaeab7c9ee8990a38",
+    "matches_render": true,
+    "segments": 3
+  },
+  "audio": {
+    "final_mix_transcription_matches_all_script_words": true,
+    "mean_volume_db": -20.9,
+    "peak_volume_db": -3.7,
+    "evidence": "reports/demo-audio-validation.txt"
+  },
+  "quality": {
+    "duration": 13.541667,
+    "width": 720,
+    "height": 1280,
+    "video_codec": "h264",
+    "audio_codec": "aac",
+    "decode_passed": true,
+    "caption_segments": 3,
+    "scenes": [
+      {
+        "scene": "scene_1",
+        "start": 0,
+        "duration": 4.5,
+        "kind": "AI motion (short source clip slowed to scene duration)",
+        "source": "C:\\Users\\OMEN\\Desktop\\ORVYN\\data\\projects\\7c7d0329ba724444a62a47d494e7174b\\scene_1\\2c6b6dff132d549a",
+        "enhanced": true,
+        "script_word_recall": 1.0
+      },
+      {
+        "scene": "scene_2",
+        "start": 4.5,
+        "duration": 4.5,
+        "kind": "AI motion (short source clip slowed to scene duration)",
+        "source": "C:\\Users\\OMEN\\Desktop\\ORVYN\\data\\projects\\7c7d0329ba724444a62a47d494e7174b\\scene_2\\5764a31444114e57",
+        "enhanced": true,
+        "script_word_recall": 1.0
+      },
+      {
+        "scene": "scene_3",
+        "start": 9.0,
+        "duration": 4.5,
+        "kind": "AI motion (short source clip slowed to scene duration)",
+        "source": "C:\\Users\\OMEN\\Desktop\\ORVYN\\data\\projects\\7c7d0329ba724444a62a47d494e7174b\\scene_3\\753e2f564b4f11d4",
+        "enhanced": true,
+        "script_word_recall": 1.0
+      }
+    ],
+    "source_resolution_disclosure": "Export is scaled. See per-scene metrics for native dimensions.",
+    "visual_review": {
+      "status": "accepted_for_first_film_demo",
+      "evidence": "Actual desktop playback reached 13.5417 s; sampled exported frames 1, 3.7, 5.8, 10 and 12.5 s.",
+      "limitations": [
+        "Minor generative line/scale drift remains.",
+        "The last flame persists to the cut; the full sneeze-and-disappear motion was not achieved.",
+        "Egg hatching is conveyed by a cut, not a continuous transformation."
+      ]
+    },
+    "ai_animation": true
+  },
+  "probe": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001f",
+        "width": 720,
+        "height": 1280,
+        "coded_width": 720,
+        "coded_height": 1280,
+        "has_b_frames": 2,
+        "pix_fmt": "yuv420p",
+        "level": 31,
+        "color_range": "tv",
+        "color_transfer": "iec61966-2-1",
+        "color_primaries": "bt709",
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "24/1",
+        "avg_frame_rate": "24/1",
+        "time_base": "1/12288",
+        "start_pts": 512,
+        "start_time": "0.041667",
+        "duration_ts": 165888,
+        "duration": "13.500000",
+        "bit_rate": "2319973",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "324",
+        "extradata_size": 48,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.1.102 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "48000",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 0,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/48000",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 649024,
+        "duration": "13.521333",
+        "bit_rate": "109956",
+        "nb_frames": "634",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "C:\\Users\\OMEN\\Desktop\\ORVYN\\exports\\The Dragon in My Apartment.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "13.541667",
+      "size": "4111565",
+      "bit_rate": "2428986",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf63.1.102"
+      }
+    }
+  },
+  "checks": {
+    "automated": "32 passed",
+    "native_recovery": "reports/restart-recovery.json",
+    "native_cancel": "reports/gui-cancellation.json",
+    "model_inventory": "reports/model-inventory.json",
+    "installer": "reports/installer.json",
+    "installer_sha256": "EB8CBBCA6DEA847A80705D0B34CC49C71C346999CE302C521695C928B9DCD095"
+  },
+  "untested": [
+    "User ChatGPT login, account eligibility and live planning",
+    "Clean-machine standalone installation",
+    "Qwen voices other than Ryan",
+    "Physical GPU OOM recovery (injected error path tested)"
+  ],
+  "unfinished": [
+    "Advanced series/character memory",
+    "IP-Adapter identity conditioning",
+    "Advanced timeline editing",
+    "Multi-character dialogue and lip-sync",
+    "Hindi/Hinglish narration",
+    "Standalone engine/runtime installer"
+  ]
+}

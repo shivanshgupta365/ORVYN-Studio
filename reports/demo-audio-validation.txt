@@ -1,0 +1,36 @@
+Input #0, mov,mp4,m4a,3gp,3g2,mj2, from 'data\projects\7c7d0329ba724444a62a47d494e7174b\exports\eee27da1720c46fab8c8ccb8397b9b85\film.mp4':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Duration: 00:00:13.54, start: 0.000000, bitrate: 2428 kb/s
+  Stream #0:0[0x1](und): Video: h264 (High) (avc1 / 0x31637661), yuv420p(tv, unknown/bt709/iec61966-2-1, progressive), 720x1280, 2319 kb/s, 24 fps, 24 tbr, 12288 tbn, start 0.041667 (default)
+    Metadata:
+      handler_name    : VideoHandler
+      encoder         : Lavc63.1.102 libx264
+  Stream #0:1[0x2](und): Audio: aac (LC) (mp4a / 0x6134706D), 48000 Hz, stereo, fltp, 109 kb/s (default)
+    Metadata:
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 0000022b5e1ded80] n_samples: 0
+Stream mapping:
+  Stream #0:1 -> #0:0 (aac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    major_brand     : isom
+    minor_version   : 512
+    compatible_brands: isomiso2avc1mp41
+    encoder         : Lavf63.1.102
+  Stream #0:0(und): Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s (default)
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+      handler_name    : SoundHandler
+[Parsed_volumedetect_0 @ 0000022b5ff3c580] n_samples: 1298048
+[Parsed_volumedetect_0 @ 0000022b5ff3c580] mean_volume: -20.9 dB
+[Parsed_volumedetect_0 @ 0000022b5ff3c580] max_volume: -3.7 dB
+[Parsed_volumedetect_0 @ 0000022b5ff3c580] histogram_3db: 8
+[Parsed_volumedetect_0 @ 0000022b5ff3c580] histogram_4db: 608
+[Parsed_volumedetect_0 @ 0000022b5ff3c580] histogram_5db: 1767
+[out#0/null @ 0000022b5e1d2940] video:0KiB audio:2535KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:13.52 bitrate=N/A speed= 790x elapsed=0:00:00.01    

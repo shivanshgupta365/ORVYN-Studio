@@ -1,0 +1,88 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "realesrgan",
+      "repo": "https://github.com/xinntao/Real-ESRGAN",
+      "revision": "v0.2.5.0-windows-20220424",
+      "license": "BSD-3-Clause",
+      "task": "anime upscaling",
+      "storage": "runtime/realesrgan",
+      "size": 52817714,
+      "files": [
+        {
+          "name": "realesrgan-ncnn-vulkan.exe",
+          "size": 6161408,
+          "sha256": "07e49f7cbb4ede01ae4dd4c399d3a7e5846e3d2085c3128eff881e55cb7b1a0c"
+        },
+        {
+          "name": "vcomp140.dll",
+          "size": 182704,
+          "sha256": "8f72ef2e483465444b2059fc6744d6cb22cd8d8a27f6fa56befd2a42dcd0f78b"
+        },
+        {
+          "name": "vcomp140d.dll",
+          "size": 207736,
+          "sha256": "34980f5a28002967d4f2659b10a417b1b9a242e240195947c89195083d146c53"
+        },
+        {
+          "name": "models/realesr-animevideov3-x2.bin",
+          "size": 1247368,
+          "sha256": "548a36f9c3f4ab8da56cd3b13badf23968bee207b396dad14d04b830e5f2ab2d"
+        },
+        {
+          "name": "models/realesr-animevideov3-x2.param",
+          "size": 3173,
+          "sha256": "b88ff4f00ebf019a7fdac17fdd45a7fd3665d37509efc5baf2e4da2e24420a04"
+        },
+        {
+          "name": "models/realesr-animevideov3-x3.bin",
+          "size": 1247368,
+          "sha256": "548a36f9c3f4ab8da56cd3b13badf23968bee207b396dad14d04b830e5f2ab2d"
+        },
+        {
+          "name": "models/realesr-animevideov3-x3.param",
+          "size": 3173,
+          "sha256": "d1a5755008791d09b57e3425fc9dd0bd26b00fdf79c606210bc0e693f8230881"
+        },
+        {
+          "name": "models/realesr-animevideov3-x4.bin",
+          "size": 1247368,
+          "sha256": "548a36f9c3f4ab8da56cd3b13badf23968bee207b396dad14d04b830e5f2ab2d"
+        },
+        {
+          "name": "models/realesr-animevideov3-x4.param",
+          "size": 3077,
+          "sha256": "850a248e7c14c27e5bd8cf7265113a9441036a7db63963bb8aa5169d788a435e"
+        },
+        {
+          "name": "models/realesrgan-x4plus-anime.bin",
+          "size": 8943500,
+          "sha256": "fe01c269cfd10cdef8e018ab66ebe750cf79c7af4d1f9c16c737e1295229bacc"
+        },
+        {
+          "name": "models/realesrgan-x4plus-anime.param",
+          "size": 30290,
+          "sha256": "2b8fb6e0ae4d2d85704ca08c119a2f5ea40add4f2ecd512eb7f4cd44b6127ed4"
+        },
+        {
+          "name": "models/realesrgan-x4plus.bin",
+          "size": 33424520,
+          "sha256": "713ee713b0353afaa27976f0563a64a5043bd70b9bd8936c2e26e25ebcdbcddf"
+        },
+        {
+          "name": "models/realesrgan-x4plus.param",
+          "size": 116029,
+          "sha256": "35330ececcea33b6c397a72548e788d5d53becee4734c50b7fada36e89f10a86"
+        }
+      ],
+      "archive": {
+        "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesrgan-ncnn-vulkan-20220424-windows.zip",
+        "name": "realesrgan-ncnn-vulkan-20220424-windows.zip",
+        "size": 45474481,
+        "sha256": "abc02804e17982a3be33675e4d471e91ea374e65b70167abc09e31acb412802d",
+        "hash_provenance": "Calculated from official release download; publisher did not provide a digest"
+      }
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "ram_total_gb": 15.71,
+  "ram_used_gb": 8.66,
+  "ram_available_gb": 7.05,
+  "disk_free_gb": 214.75,
+  "gpu": {
+    "name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "total_mb": 8188,
+    "used_mb": 0,
+    "utilization": 0
+  }
+}

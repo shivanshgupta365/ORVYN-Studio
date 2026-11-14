@@ -1,0 +1,16 @@
+{
+  "task": "ORVYN first-film milestone",
+  "status": "passed",
+  "demo": "C:\\Users\\OMEN\\Desktop\\ORVYN\\exports\\The Dragon in My Apartment.mp4",
+  "report": "reports/acceptance.json",
+  "full_product_spec_complete": false,
+  "next_priorities": [
+    "Advanced series/character memory",
+    "IP-Adapter identity conditioning",
+    "Advanced timeline editing",
+    "Multi-character dialogue and lip-sync",
+    "Hindi/Hinglish narration",
+    "Standalone engine/runtime installer"
+  ],
+  "user_action_for_optional_planning": "Own ChatGPT login and consent; not needed for local rendering"
+}

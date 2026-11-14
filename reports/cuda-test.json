@@ -1,0 +1,1 @@
+{"torch": "2.9.1+cu128", "cuda": "12.8", "available": true, "device": "NVIDIA GeForce RTX 4060 Laptop GPU", "sum": 1048576.0}

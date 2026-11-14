@@ -1,0 +1,239 @@
+{
+  "status": "inference_passed",
+  "model": "wan22",
+  "revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+  "timestamp": 1794691461.7310317,
+  "metrics": {
+    "seconds": 379.19,
+    "peak_system_used_gb": 14.41,
+    "peak_gpu_used_mb": 7217,
+    "peak_process_rss_mb": 5783.5,
+    "resource_sample_seconds": 3,
+    "prompt_id": "effcb835-73e8-4885-b298-3f990838a04e",
+    "workflow": {
+      "37": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "wan2.2_ti2v_5B_fp16.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "38": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "type": "wan",
+          "device": "default"
+        }
+      },
+      "39": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "wan2.2_vae.safetensors"
+        }
+      },
+      "48": {
+        "class_type": "ModelSamplingSD3",
+        "inputs": {
+          "model": [
+            "37",
+            0
+          ],
+          "shift": 8.0
+        }
+      },
+      "6": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "38",
+            0
+          ],
+          "text": "Fantasy anime, a tiny emerald green baby dragon sitting beside a glowing egg on a wooden apartment table, warm light.. The tiny dragon blinks and slowly turns its head.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity."
+        }
+      },
+      "7": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "38",
+            0
+          ],
+          "text": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine, static"
+        }
+      },
+      "57": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "6a97eeea810c4479a4ec83e9ac58649c.png"
+        }
+      },
+      "55": {
+        "class_type": "Wan22ImageToVideoLatent",
+        "inputs": {
+          "vae": [
+            "39",
+            0
+          ],
+          "start_image": [
+            "57",
+            0
+          ],
+          "width": 704,
+          "height": 1280,
+          "length": 41,
+          "batch_size": 1
+        }
+      },
+      "3": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "48",
+            0
+          ],
+          "positive": [
+            "6",
+            0
+          ],
+          "negative": [
+            "7",
+            0
+          ],
+          "latent_image": [
+            "55",
+            0
+          ],
+          "seed": 142,
+          "steps": 30,
+          "cfg": 5.0,
+          "sampler_name": "uni_pc",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      },
+      "59": {
+        "class_type": "SaveLatent",
+        "inputs": {
+          "samples": [
+            "3",
+            0
+          ],
+          "filename_prefix": "orvyn/wan-latent"
+        }
+      },
+      "8": {
+        "class_type": "VAEDecodeTiled",
+        "inputs": {
+          "samples": [
+            "3",
+            0
+          ],
+          "vae": [
+            "39",
+            0
+          ],
+          "tile_size": 512,
+          "overlap": 128,
+          "temporal_size": 32,
+          "temporal_overlap": 8
+        }
+      },
+      "60": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "8",
+            0
+          ],
+          "filename_prefix": "orvyn/frames"
+        }
+      }
+    },
+    "node_wall_times": [
+      {
+        "node": "39",
+        "type": "VAELoader",
+        "seconds": 0.865
+      },
+      {
+        "node": "57",
+        "type": "LoadImage",
+        "seconds": 0.644
+      },
+      {
+        "node": "55",
+        "type": "Wan22ImageToVideoLatent",
+        "seconds": 1.115
+      },
+      {
+        "node": "38",
+        "type": "CLIPLoader",
+        "seconds": 0.536
+      },
+      {
+        "node": "7",
+        "type": "CLIPTextEncode",
+        "seconds": 3.082
+      },
+      {
+        "node": "6",
+        "type": "CLIPTextEncode",
+        "seconds": 1.01
+      },
+      {
+        "node": "37",
+        "type": "UNETLoader",
+        "seconds": 0.043
+      },
+      {
+        "node": "48",
+        "type": "ModelSamplingSD3",
+        "seconds": 0.004
+      },
+      {
+        "node": "3",
+        "type": "KSampler",
+        "seconds": 314.338
+      },
+      {
+        "node": "59",
+        "type": "SaveLatent",
+        "seconds": 0.021
+      },
+      {
+        "node": "8",
+        "type": "VAEDecodeTiled",
+        "seconds": 51.28
+      },
+      {
+        "node": "60",
+        "type": "SaveImage",
+        "seconds": 4.432
+      }
+    ],
+    "art_direction": {
+      "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. Fantasy anime, a tiny emerald green baby dragon sitting beside a glowing egg on a wooden apartment table, warm light.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
+      "negative": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine",
+      "motion": "Fantasy anime, a tiny emerald green baby dragon sitting beside a glowing egg on a wooden apartment table, warm light.. The tiny dragon blinks and slowly turns its head.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity.",
+      "style_id": "fantasy_anime",
+      "camera_id": "slow_push",
+      "preset_version": 2
+    },
+    "source_width": 704,
+    "source_height": 1280,
+    "source_frames": 41,
+    "source_fps": 24,
+    "recovery": false
+  },
+  "visual_review": {
+    "status": "sampled_frames_accepted",
+    "frames": [
+      0,
+      20,
+      40
+    ],
+    "notes": "Recognizable dragon and background; visible head movement; no colored corruption at sampled frames. Full playback pending.",
+    "rejected_settings": "288x512 at 17 frames produced severe corruption with both full and tiled decoding; removed from production."
+  }
+}

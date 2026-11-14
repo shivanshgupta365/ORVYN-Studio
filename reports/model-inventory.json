@@ -1,0 +1,1089 @@
+{
+  "recorded_at": 1794698787.8243036,
+  "models": [
+    {
+      "id": "sdxl",
+      "source": "stabilityai/stable-diffusion-xl-base-1.0",
+      "license": "openrail++",
+      "bytes": 6938078334,
+      "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+      "integrity_verified": true,
+      "inference": "inference_passed",
+      "benchmark": "reports\\sdxl-benchmark.json",
+      "visual_review": null,
+      "metrics": {
+        "seconds": 15.49,
+        "peak_system_used_gb": 11.77,
+        "peak_gpu_used_mb": 6887,
+        "peak_process_rss_mb": 2241.7,
+        "resource_sample_seconds": 3,
+        "prompt_id": "7badc9a0-64bd-4564-a8a2-dadd706989cd",
+        "workflow": {
+          "1": {
+            "class_type": "CheckpointLoaderSimple",
+            "inputs": {
+              "ckpt_name": "sd_xl_base_1.0.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "1",
+                1
+              ],
+              "text": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. A tiny emerald green baby dragon with golden eyes and little wings sneezes a small orange flame from a wooden table. A young adult man in a teal hoodie recoils in surprise inside a cozy apartment. Comedic reaction, warm lamplight.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity."
+            }
+          },
+          "3": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "1",
+                1
+              ],
+              "text": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine"
+            }
+          },
+          "4": {
+            "class_type": "EmptyLatentImage",
+            "inputs": {
+              "width": 576,
+              "height": 1024,
+              "batch_size": 1
+            }
+          },
+          "5": {
+            "class_type": "KSampler",
+            "inputs": {
+              "model": [
+                "1",
+                0
+              ],
+              "positive": [
+                "2",
+                0
+              ],
+              "negative": [
+                "3",
+                0
+              ],
+              "latent_image": [
+                "4",
+                0
+              ],
+              "seed": 143,
+              "steps": 20,
+              "cfg": 7.0,
+              "sampler_name": "euler",
+              "scheduler": "normal",
+              "denoise": 1.0
+            }
+          },
+          "6": {
+            "class_type": "VAEDecode",
+            "inputs": {
+              "samples": [
+                "5",
+                0
+              ],
+              "vae": [
+                "1",
+                2
+              ]
+            }
+          },
+          "7": {
+            "class_type": "SaveImage",
+            "inputs": {
+              "images": [
+                "6",
+                0
+              ],
+              "filename_prefix": "orvyn/keyframe"
+            }
+          }
+        },
+        "node_wall_times": [
+          {
+            "node": "1",
+            "type": "CheckpointLoaderSimple",
+            "seconds": 0.419
+          },
+          {
+            "node": "4",
+            "type": "EmptyLatentImage",
+            "seconds": 0.002
+          },
+          {
+            "node": "3",
+            "type": "CLIPTextEncode",
+            "seconds": 1.736
+          },
+          {
+            "node": "2",
+            "type": "CLIPTextEncode",
+            "seconds": 0.215
+          },
+          {
+            "node": "5",
+            "type": "KSampler",
+            "seconds": 9.76
+          },
+          {
+            "node": "6",
+            "type": "VAEDecode",
+            "seconds": 0.702
+          },
+          {
+            "node": "7",
+            "type": "SaveImage",
+            "seconds": 0.271
+          }
+        ],
+        "art_direction": {
+          "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. A tiny emerald green baby dragon with golden eyes and little wings sneezes a small orange flame from a wooden table. A young adult man in a teal hoodie recoils in surprise inside a cozy apartment. Comedic reaction, warm lamplight.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
+          "negative": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine",
+          "motion": "A tiny emerald green baby dragon with golden eyes and little wings sneezes a small orange flame from a wooden table. A young adult man in a teal hoodie recoils in surprise inside a cozy apartment. Comedic reaction, warm lamplight.. Gentle natural movement. Slow camera push in.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity.",
+          "style_id": "fantasy_anime",
+          "camera_id": "slow_push",
+          "preset_version": 2
+        }
+      }
+    },
+    {
+      "id": "wan22",
+      "source": "Comfy-Org/Wan-2.2",
+      "license": "apache-2.0",
+      "bytes": 18144966705,
+      "revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+      "integrity_verified": true,
+      "inference": "inference_passed",
+      "benchmark": "reports\\wan22-benchmark.json",
+      "visual_review": null,
+      "metrics": {
+        "seconds": 760.1,
+        "peak_system_used_gb": 14.56,
+        "peak_gpu_used_mb": 7143,
+        "peak_process_rss_mb": 4677.6,
+        "resource_sample_seconds": 3,
+        "prompt_id": "030be4aa-c96f-4971-8de0-9e9ac4fe9e43",
+        "workflow": {
+          "37": {
+            "class_type": "UNETLoader",
+            "inputs": {
+              "unet_name": "wan2.2_ti2v_5B_fp16.safetensors",
+              "weight_dtype": "default"
+            }
+          },
+          "38": {
+            "class_type": "CLIPLoader",
+            "inputs": {
+              "clip_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+              "type": "wan",
+              "device": "default"
+            }
+          },
+          "39": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "wan2.2_vae.safetensors"
+            }
+          },
+          "48": {
+            "class_type": "ModelSamplingSD3",
+            "inputs": {
+              "model": [
+                "37",
+                0
+              ],
+              "shift": 8.0
+            }
+          },
+          "6": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "38",
+                0
+              ],
+              "text": "The baby dragon takes a breath, sneezes a small puff of orange fire, then blinks in surprise. The little flame appears briefly in front of its mouth and quickly disappears. Gentle natural movement.. 2D hand-drawn anime frame, clean ink outlines and painted cel shading. A small emerald-green baby dragon with golden eyes sits on a wooden table inside a warmly lit apartment. The dragon sneezes a brief little puff of orange fire from its mouth. Its face remains recognizable. Hand-drawn two-dimensional anime with clean outlines and cel shading.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity."
+            }
+          },
+          "7": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "38",
+                0
+              ],
+              "text": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine, static"
+            }
+          },
+          "57": {
+            "class_type": "LoadImage",
+            "inputs": {
+              "image": "5cef60ef5aaf420fb3b03a6b5132bd0b.png"
+            }
+          },
+          "55": {
+            "class_type": "Wan22ImageToVideoLatent",
+            "inputs": {
+              "vae": [
+                "39",
+                0
+              ],
+              "start_image": [
+                "57",
+                0
+              ],
+              "width": 704,
+              "height": 1280,
+              "length": 73,
+              "batch_size": 1
+            }
+          },
+          "3": {
+            "class_type": "KSampler",
+            "inputs": {
+              "model": [
+                "48",
+                0
+              ],
+              "positive": [
+                "6",
+                0
+              ],
+              "negative": [
+                "7",
+                0
+              ],
+              "latent_image": [
+                "55",
+                0
+              ],
+              "seed": 316,
+              "steps": 30,
+              "cfg": 5.0,
+              "sampler_name": "uni_pc",
+              "scheduler": "simple",
+              "denoise": 1.0
+            }
+          },
+          "59": {
+            "class_type": "SaveLatent",
+            "inputs": {
+              "samples": [
+                "3",
+                0
+              ],
+              "filename_prefix": "orvyn/wan-latent"
+            }
+          },
+          "8": {
+            "class_type": "VAEDecodeTiled",
+            "inputs": {
+              "samples": [
+                "3",
+                0
+              ],
+              "vae": [
+                "39",
+                0
+              ],
+              "tile_size": 512,
+              "overlap": 128,
+              "temporal_size": 32,
+              "temporal_overlap": 8
+            }
+          },
+          "60": {
+            "class_type": "SaveImage",
+            "inputs": {
+              "images": [
+                "8",
+                0
+              ],
+              "filename_prefix": "orvyn/frames"
+            }
+          }
+        },
+        "node_wall_times": [
+          {
+            "node": "39",
+            "type": "VAELoader",
+            "seconds": 1.021
+          },
+          {
+            "node": "57",
+            "type": "LoadImage",
+            "seconds": 0.197
+          },
+          {
+            "node": "55",
+            "type": "Wan22ImageToVideoLatent",
+            "seconds": 1.171
+          },
+          {
+            "node": "38",
+            "type": "CLIPLoader",
+            "seconds": 0.495
+          },
+          {
+            "node": "7",
+            "type": "CLIPTextEncode",
+            "seconds": 2.751
+          },
+          {
+            "node": "6",
+            "type": "CLIPTextEncode",
+            "seconds": 1.002
+          },
+          {
+            "node": "37",
+            "type": "UNETLoader",
+            "seconds": 0.042
+          },
+          {
+            "node": "48",
+            "type": "ModelSamplingSD3",
+            "seconds": 0.003
+          },
+          {
+            "node": "3",
+            "type": "KSampler",
+            "seconds": 653.67
+          },
+          {
+            "node": "59",
+            "type": "SaveLatent",
+            "seconds": 0.067
+          },
+          {
+            "node": "8",
+            "type": "VAEDecodeTiled",
+            "seconds": 92.702
+          },
+          {
+            "node": "60",
+            "type": "SaveImage",
+            "seconds": 6.356
+          }
+        ],
+        "art_direction": {
+          "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. A small emerald-green baby dragon with golden eyes sits on a wooden table inside a warmly lit apartment. The dragon sneezes a brief little puff of orange fire from its mouth. Its face remains recognizable. Hand-drawn two-dimensional anime with clean outlines and cel shading.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
+          "negative": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine",
+          "motion": "The baby dragon takes a breath, sneezes a small puff of orange fire, then blinks in surprise. The little flame appears briefly in front of its mouth and quickly disappears. Gentle natural movement.. 2D hand-drawn anime frame, clean ink outlines and painted cel shading. A small emerald-green baby dragon with golden eyes sits on a wooden table inside a warmly lit apartment. The dragon sneezes a brief little puff of orange fire from its mouth. Its face remains recognizable. Hand-drawn two-dimensional anime with clean outlines and cel shading.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity.",
+          "style_id": "fantasy_anime",
+          "camera_id": "slow_push",
+          "preset_version": 2
+        },
+        "source_width": 704,
+        "source_height": 1280,
+        "source_frames": 73,
+        "source_fps": 24,
+        "recovery": false
+      }
+    },
+    {
+      "id": "kokoro",
+      "source": "hexgrad/Kokoro-82M",
+      "license": "apache-2.0",
+      "bytes": 327738002,
+      "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "integrity_verified": true,
+      "inference": "inference_passed",
+      "benchmark": "reports\\kokoro-benchmark.json",
+      "visual_review": null,
+      "metrics": {
+        "engine": "kokoro",
+        "seconds": 28.078924894332886,
+        "duration": 2.525,
+        "peak": 0.35214605927467346,
+        "sample_rate": 24000,
+        "sampled_memory_peaks": {
+          "process_rss_mb": 1324.1,
+          "system_used_gb": 10.72
+        }
+      }
+    },
+    {
+      "id": "whisper",
+      "source": "Systran/faster-whisper-small",
+      "license": "mit",
+      "bytes": 486212372,
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "integrity_verified": true,
+      "inference": "inference_passed",
+      "benchmark": "reports\\whisper-benchmark.json",
+      "visual_review": null,
+      "metrics": {
+        "engine": "whisper",
+        "segments": [
+          {
+            "start": 0.0,
+            "end": 2.44,
+            "text": " I came home and found something impossible.",
+            "words": [
+              {
+                "start": 0.0,
+                "end": 0.44,
+                "text": " I"
+              },
+              {
+                "start": 0.44,
+                "end": 0.62,
+                "text": " came"
+              },
+              {
+                "start": 0.62,
+                "end": 0.96,
+                "text": " home"
+              },
+              {
+                "start": 0.96,
+                "end": 1.32,
+                "text": " and"
+              },
+              {
+                "start": 1.32,
+                "end": 1.58,
+                "text": " found"
+              },
+              {
+                "start": 1.58,
+                "end": 1.88,
+                "text": " something"
+              },
+              {
+                "start": 1.88,
+                "end": 2.44,
+                "text": " impossible."
+              }
+            ]
+          },
+          {
+            "start": 4.220000000000001,
+            "end": 6.18,
+            "text": " It was definitely not a chicken.",
+            "words": [
+              {
+                "start": 4.220000000000001,
+                "end": 4.9,
+                "text": " It"
+              },
+              {
+                "start": 4.9,
+                "end": 5.04,
+                "text": " was"
+              },
+              {
+                "start": 5.04,
+                "end": 5.48,
+                "text": " definitely"
+              },
+              {
+                "start": 5.48,
+                "end": 5.8,
+                "text": " not"
+              },
+              {
+                "start": 5.8,
+                "end": 5.92,
+                "text": " a"
+              },
+              {
+                "start": 5.92,
+                "end": 6.18,
+                "text": " chicken."
+              }
+            ]
+          },
+          {
+            "start": 8.780000000000001,
+            "end": 11.02,
+            "text": " And apparently, it was moving in.",
+            "words": [
+              {
+                "start": 8.780000000000001,
+                "end": 9.46,
+                "text": " And"
+              },
+              {
+                "start": 9.46,
+                "end": 9.9,
+                "text": " apparently,"
+              },
+              {
+                "start": 10.3,
+                "end": 10.34,
+                "text": " it"
+              },
+              {
+                "start": 10.34,
+                "end": 10.46,
+                "text": " was"
+              },
+              {
+                "start": 10.46,
+                "end": 10.72,
+                "text": " moving"
+              },
+              {
+                "start": 10.72,
+                "end": 11.02,
+                "text": " in."
+              }
+            ]
+          }
+        ],
+        "seconds": 3.967444896697998,
+        "sampled_memory_peaks": {
+          "process_rss_mb": 659.7,
+          "system_used_gb": 9.28
+        }
+      }
+    },
+    {
+      "id": "qwen",
+      "source": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "license": "apache-2.0",
+      "bytes": 2498383610,
+      "revision": "85e237c12c027371202489a0ec509ded67b5e4b5",
+      "integrity_verified": true,
+      "inference": "inference_passed",
+      "benchmark": "reports\\qwen-benchmark.json",
+      "visual_review": null,
+      "metrics": {
+        "engine": "qwen",
+        "seconds": 15.759459733963013,
+        "speakers": [
+          "aiden",
+          "dylan",
+          "eric",
+          "ono_anna",
+          "ryan",
+          "serena",
+          "sohee",
+          "uncle_fu",
+          "vivian"
+        ],
+        "speaker": "ryan",
+        "duration": 3.2,
+        "sample_rate": 24000,
+        "do_sample": true,
+        "seed": 42,
+        "peak_gpu_allocated_mb": 2132.060546875,
+        "sampled_memory_peaks": {
+          "process_rss_mb": 1848.4,
+          "system_used_gb": 11.15
+        }
+      }
+    },
+    {
+      "id": "ltx",
+      "source": "Lightricks/LTX-Video",
+      "license": "LTXV Open Weights 0.X; T5 dependency Apache-2.0",
+      "bytes": 11498092716,
+      "revision": "8984fa25007f376c1a299016d0957a37a2f797bb",
+      "integrity_verified": true,
+      "inference": "inference_passed",
+      "benchmark": "reports\\ltx-benchmark.json",
+      "visual_review": null,
+      "metrics": {
+        "seconds": 31.07,
+        "peak_system_used_gb": 12.08,
+        "peak_gpu_used_mb": 7047,
+        "peak_process_rss_mb": 2942.0,
+        "resource_sample_seconds": 3,
+        "prompt_id": "d0de71ff-41af-4192-ab43-e42a32fd3557",
+        "workflow": {
+          "1": {
+            "class_type": "CheckpointLoaderSimple",
+            "inputs": {
+              "ckpt_name": "ltxv-2b-0.9.6-distilled-04-25.safetensors"
+            }
+          },
+          "2": {
+            "class_type": "CLIPLoader",
+            "inputs": {
+              "clip_name": "t5xxl_fp8_e4m3fn_scaled.safetensors",
+              "type": "ltxv",
+              "device": "default"
+            }
+          },
+          "3": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "2",
+                0
+              ],
+              "text": "The dragon turns its head slightly to the right. It blows one small candle-sized orange flame horizontally to the right. Its eyes remain clearly visible. The flame fades and the dragon looks surprised.. 2D hand-drawn anime frame, clean ink outlines and painted cel shading. An emerald green baby dragon turns its head to the right and breathes a small narrow orange flame sideways to the right of the frame. Its golden eyes and entire face stay visible beside the flame. Hand-drawn two-dimensional anime, warm apartment, wooden table.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity."
+            }
+          },
+          "4": {
+            "class_type": "CLIPTextEncode",
+            "inputs": {
+              "clip": [
+                "2",
+                0
+              ],
+              "text": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine"
+            }
+          },
+          "5": {
+            "class_type": "LoadImage",
+            "inputs": {
+              "image": "25218b53212c43799d3f47e48e773949.png"
+            }
+          },
+          "6": {
+            "class_type": "LTXVPreprocess",
+            "inputs": {
+              "image": [
+                "5",
+                0
+              ],
+              "img_compression": 38
+            }
+          },
+          "7": {
+            "class_type": "LTXVImgToVideo",
+            "inputs": {
+              "positive": [
+                "3",
+                0
+              ],
+              "negative": [
+                "4",
+                0
+              ],
+              "vae": [
+                "1",
+                2
+              ],
+              "image": [
+                "6",
+                0
+              ],
+              "width": 512,
+              "height": 896,
+              "length": 97,
+              "batch_size": 1,
+              "strength": 1.0
+            }
+          },
+          "8": {
+            "class_type": "LTXVConditioning",
+            "inputs": {
+              "positive": [
+                "7",
+                0
+              ],
+              "negative": [
+                "7",
+                1
+              ],
+              "frame_rate": 24.0
+            }
+          },
+          "9": {
+            "class_type": "CFGGuider",
+            "inputs": {
+              "model": [
+                "1",
+                0
+              ],
+              "positive": [
+                "8",
+                0
+              ],
+              "negative": [
+                "8",
+                1
+              ],
+              "cfg": 1.0
+            }
+          },
+          "10": {
+            "class_type": "RandomNoise",
+            "inputs": {
+              "noise_seed": 315
+            }
+          },
+          "11": {
+            "class_type": "KSamplerSelect",
+            "inputs": {
+              "sampler_name": "euler_ancestral"
+            }
+          },
+          "12": {
+            "class_type": "ManualSigmas",
+            "inputs": {
+              "sigmas": "1.0000, 0.9937, 0.9875, 0.9812, 0.9750, 0.9094, 0.7250, 0.4219, 0.0"
+            }
+          },
+          "13": {
+            "class_type": "SamplerCustomAdvanced",
+            "inputs": {
+              "noise": [
+                "10",
+                0
+              ],
+              "guider": [
+                "9",
+                0
+              ],
+              "sampler": [
+                "11",
+                0
+              ],
+              "sigmas": [
+                "12",
+                0
+              ],
+              "latent_image": [
+                "7",
+                2
+              ]
+            }
+          },
+          "14": {
+            "class_type": "VAEDecodeTiled",
+            "inputs": {
+              "samples": [
+                "13",
+                0
+              ],
+              "vae": [
+                "1",
+                2
+              ],
+              "tile_size": 512,
+              "overlap": 128,
+              "temporal_size": 32,
+              "temporal_overlap": 8
+            }
+          },
+          "15": {
+            "class_type": "SaveImage",
+            "inputs": {
+              "images": [
+                "14",
+                0
+              ],
+              "filename_prefix": "orvyn/ltx-frames"
+            }
+          }
+        },
+        "node_wall_times": [
+          {
+            "node": "1",
+            "type": "CheckpointLoaderSimple",
+            "seconds": 1.8
+          },
+          {
+            "node": "5",
+            "type": "LoadImage",
+            "seconds": 0.263
+          },
+          {
+            "node": "6",
+            "type": "LTXVPreprocess",
+            "seconds": 0.072
+          },
+          {
+            "node": "2",
+            "type": "CLIPLoader",
+            "seconds": 0.132
+          },
+          {
+            "node": "4",
+            "type": "CLIPTextEncode",
+            "seconds": 2.068
+          },
+          {
+            "node": "3",
+            "type": "CLIPTextEncode",
+            "seconds": 0.584
+          },
+          {
+            "node": "7",
+            "type": "LTXVImgToVideo",
+            "seconds": 0.842
+          },
+          {
+            "node": "12",
+            "type": "ManualSigmas",
+            "seconds": 0.001
+          },
+          {
+            "node": "11",
+            "type": "KSamplerSelect",
+            "seconds": 0.002
+          },
+          {
+            "node": "8",
+            "type": "LTXVConditioning",
+            "seconds": 0.002
+          },
+          {
+            "node": "9",
+            "type": "CFGGuider",
+            "seconds": 0.002
+          },
+          {
+            "node": "10",
+            "type": "RandomNoise",
+            "seconds": 0.002
+          },
+          {
+            "node": "13",
+            "type": "SamplerCustomAdvanced",
+            "seconds": 11.724
+          },
+          {
+            "node": "14",
+            "type": "VAEDecodeTiled",
+            "seconds": 5.021
+          },
+          {
+            "node": "15",
+            "type": "SaveImage",
+            "seconds": 5.692
+          }
+        ],
+        "art_direction": {
+          "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. An emerald green baby dragon turns its head to the right and breathes a small narrow orange flame sideways to the right of the frame. Its golden eyes and entire face stay visible beside the flame. Hand-drawn two-dimensional anime, warm apartment, wooden table.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
+          "negative": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine",
+          "motion": "The dragon turns its head slightly to the right. It blows one small candle-sized orange flame horizontally to the right. Its eyes remain clearly visible. The flame fades and the dragon looks surprised.. 2D hand-drawn anime frame, clean ink outlines and painted cel shading. An emerald green baby dragon turns its head to the right and breathes a small narrow orange flame sideways to the right of the frame. Its golden eyes and entire face stay visible beside the flame. Hand-drawn two-dimensional anime, warm apartment, wooden table.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity.",
+          "style_id": "fantasy_anime",
+          "camera_id": "slow_push",
+          "preset_version": 2
+        },
+        "source_width": 512,
+        "source_height": 896,
+        "source_frames": 97,
+        "source_fps": 24,
+        "recovery": false,
+        "workflow_source": "Lightricks/ComfyUI-LTXVideo@864ffa6183ba39a9d799c465465d157f7cf93ba0"
+      }
+    },
+    {
+      "id": "ace",
+      "source": "Comfy-Org/ACE-Step-1.5",
+      "license": "Apache-2.0 (Comfy repack); original ACE-Step MIT",
+      "bytes": 10025368944,
+      "revision": "371bb1680f8c88d8c1083f6ffb6330d3d55bff76",
+      "integrity_verified": true,
+      "inference": "inference_passed",
+      "benchmark": "reports\\ace-benchmark.json",
+      "visual_review": null,
+      "metrics": {
+        "seconds": 12.42,
+        "peak_system_used_gb": 11.39,
+        "peak_gpu_used_mb": 5517,
+        "peak_process_rss_mb": 2672.2,
+        "resource_sample_seconds": 3,
+        "prompt_id": "eee2c0f2-0430-4fca-9247-615d3206db30",
+        "workflow": {
+          "1": {
+            "class_type": "UNETLoader",
+            "inputs": {
+              "unet_name": "acestep_v1.5_turbo.safetensors",
+              "weight_dtype": "default"
+            }
+          },
+          "2": {
+            "class_type": "DualCLIPLoader",
+            "inputs": {
+              "clip_name1": "qwen_0.6b_ace15.safetensors",
+              "clip_name2": "qwen_1.7b_ace15.safetensors",
+              "type": "ace",
+              "device": "default"
+            }
+          },
+          "3": {
+            "class_type": "VAELoader",
+            "inputs": {
+              "vae_name": "ace_1.5_vae.safetensors"
+            }
+          },
+          "4": {
+            "class_type": "TextEncodeAceStepAudio1.5",
+            "inputs": {
+              "clip": [
+                "2",
+                0
+              ],
+              "tags": "Instrumental cinematic underscore, gentle piano and delicate celesta, soft warm strings, magical discovery, playful wonder, intimate small ensemble, slow evolving melody, restrained percussion, warm clear production, no vocals, no singing, no speech. Visual mood: Fantasy anime. Leave space for spoken narration.",
+              "lyrics": "[Instrumental]",
+              "seed": 141,
+              "bpm": 90,
+              "duration": 15.0,
+              "timesignature": "4",
+              "language": "en",
+              "keyscale": "C major",
+              "generate_audio_codes": true,
+              "cfg_scale": 2.0,
+              "temperature": 0.85,
+              "top_p": 0.9,
+              "top_k": 0,
+              "min_p": 0.0
+            }
+          },
+          "5": {
+            "class_type": "ConditioningZeroOut",
+            "inputs": {
+              "conditioning": [
+                "4",
+                0
+              ]
+            }
+          },
+          "6": {
+            "class_type": "EmptyAceStep1.5LatentAudio",
+            "inputs": {
+              "seconds": 15.0,
+              "batch_size": 1
+            }
+          },
+          "7": {
+            "class_type": "ModelSamplingAuraFlow",
+            "inputs": {
+              "model": [
+                "1",
+                0
+              ],
+              "shift": 3.0
+            }
+          },
+          "8": {
+            "class_type": "KSampler",
+            "inputs": {
+              "model": [
+                "7",
+                0
+              ],
+              "positive": [
+                "4",
+                0
+              ],
+              "negative": [
+                "5",
+                0
+              ],
+              "latent_image": [
+                "6",
+                0
+              ],
+              "seed": 141,
+              "steps": 8,
+              "cfg": 1.0,
+              "sampler_name": "euler",
+              "scheduler": "simple",
+              "denoise": 1.0
+            }
+          },
+          "9": {
+            "class_type": "VAEDecodeAudio",
+            "inputs": {
+              "samples": [
+                "8",
+                0
+              ],
+              "vae": [
+                "3",
+                0
+              ]
+            }
+          },
+          "10": {
+            "class_type": "SaveAudio",
+            "inputs": {
+              "audio": [
+                "9",
+                0
+              ],
+              "filename_prefix": "orvyn/music"
+            }
+          }
+        },
+        "node_wall_times": [
+          {
+            "node": "3",
+            "type": "VAELoader",
+            "seconds": 0.892
+          },
+          {
+            "node": "6",
+            "type": "EmptyAceStep1.5LatentAudio",
+            "seconds": 0.004
+          },
+          {
+            "node": "2",
+            "type": "DualCLIPLoader",
+            "seconds": 0.276
+          },
+          {
+            "node": "4",
+            "type": "TextEncodeAceStepAudio1.5",
+            "seconds": 4.942
+          },
+          {
+            "node": "5",
+            "type": "ConditioningZeroOut",
+            "seconds": 0.003
+          },
+          {
+            "node": "1",
+            "type": "UNETLoader",
+            "seconds": 0.208
+          },
+          {
+            "node": "7",
+            "type": "ModelSamplingAuraFlow",
+            "seconds": 0.008
+          },
+          {
+            "node": "8",
+            "type": "KSampler",
+            "seconds": 4.407
+          },
+          {
+            "node": "9",
+            "type": "VAEDecodeAudio",
+            "seconds": 0.638
+          },
+          {
+            "node": "10",
+            "type": "SaveAudio",
+            "seconds": 0.336
+          }
+        ],
+        "requested_seconds": 15.0,
+        "tags": "Instrumental cinematic underscore, gentle piano and delicate celesta, soft warm strings, magical discovery, playful wonder, intimate small ensemble, slow evolving melody, restrained percussion, warm clear production, no vocals, no singing, no speech. Visual mood: Fantasy anime. Leave space for spoken narration.",
+        "workflow_source": "Comfy-Org/workflow_templates@ea7faae6999fb31338f43408ff4a575bd3f7d9a0"
+      }
+    },
+    {
+      "id": "realesrgan",
+      "source": "https://github.com/xinntao/Real-ESRGAN",
+      "license": "BSD-3-Clause",
+      "bytes": 52817714,
+      "revision": "v0.2.5.0-windows-20220424",
+      "integrity_verified": true,
+      "inference": "inference_passed",
+      "benchmark": "reports\\realesrgan-benchmark.json",
+      "visual_review": null,
+      "metrics": {
+        "engine": "realesrgan-ncnn-vulkan",
+        "model": "realesr-animevideov3-x2",
+        "seconds": 20.936,
+        "frames": 73,
+        "batch_directory": true
+      }
+    }
+  ]
+}

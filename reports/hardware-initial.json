@@ -1,0 +1,68 @@
+﻿{
+    "timestamp":  "2026-11-14T19:13:20.9798414Z",
+    "os":  "Microsoft Windows 11 Home Single Language",
+    "version":  "10.0.26300",
+    "ram_gb":  15.71,
+    "available_ram_gb":  2.48,
+    "gpu":  [
+                "NVIDIA GeForce RTX 4060 Laptop GPU, 8188 MiB, 3473 MiB, 592.82"
+            ],
+    "disks":  [
+                  {
+                      "DeviceID":  "C:",
+                      "free_gb":  276.55,
+                      "total_gb":  508.36
+                  },
+                  {
+                      "DeviceID":  "D:",
+                      "free_gb":  54.89,
+                      "total_gb":  443.5
+                  }
+              ],
+    "tools":  [
+                  {
+                      "Name":  "python.exe",
+                      "Source":  "C:\\Python314\\python.exe"
+                  },
+                  {
+                      "Name":  "py.exe",
+                      "Source":  "C:\\windows\\py.exe"
+                  },
+                  {
+                      "Name":  "git.exe",
+                      "Source":  "C:\\Program Files\\Git\\cmd\\git.exe"
+                  },
+                  {
+                      "Name":  "node.exe",
+                      "Source":  "C:\\Program Files\\nodejs\\node.exe"
+                  },
+                  {
+                      "Name":  "npm.ps1",
+                      "Source":  "C:\\Program Files\\nodejs\\npm.ps1"
+                  }
+              ],
+    "python_versions":  [
+                            " -V:3.14 *        C:\\Python314\\python.exe",
+                            " -V:3.11          C:\\Users\\OMEN\\AppData\\Local\\Programs\\Python\\Python311\\python.exe",
+                            " -V:3.9           C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\Python39_64\\python.exe"
+                        ],
+    "pagefile":  [
+                     {
+                         "Name":  "C:\\pagefile.sys",
+                         "AllocatedBaseSize":  15872,
+                         "CurrentUsage":  688
+                     }
+                 ],
+    "administrator":  false,
+    "capabilities":  {
+                         "cloud_inference":  "Not authorized",
+                         "publishing":  "Not authorized",
+                         "filesystem":  true,
+                         "terminal":  true,
+                         "web_research":  true,
+                         "huggingface_connector":  "Connection failed; using official HTTP API",
+                         "admin_approval":  "Not available",
+                         "network":  true,
+                         "computer_use":  "Verified sky.list_apps"
+                     }
+}

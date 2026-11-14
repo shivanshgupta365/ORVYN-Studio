@@ -1,0 +1,13 @@
+{
+  "status": "inference_passed",
+  "model": "realesrgan",
+  "revision": "v0.2.5.0-windows-20220424",
+  "timestamp": 1794698431.9368687,
+  "metrics": {
+    "engine": "realesrgan-ncnn-vulkan",
+    "model": "realesr-animevideov3-x2",
+    "seconds": 20.936,
+    "frames": 73,
+    "batch_directory": true
+  }
+}

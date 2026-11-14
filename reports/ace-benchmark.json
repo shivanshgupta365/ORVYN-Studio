@@ -1,0 +1,192 @@
+{
+  "status": "inference_passed",
+  "model": "ace",
+  "revision": "371bb1680f8c88d8c1083f6ffb6330d3d55bff76",
+  "timestamp": 1794698377.241175,
+  "metrics": {
+    "seconds": 12.42,
+    "peak_system_used_gb": 11.39,
+    "peak_gpu_used_mb": 5517,
+    "peak_process_rss_mb": 2672.2,
+    "resource_sample_seconds": 3,
+    "prompt_id": "eee2c0f2-0430-4fca-9247-615d3206db30",
+    "workflow": {
+      "1": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "acestep_v1.5_turbo.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "2": {
+        "class_type": "DualCLIPLoader",
+        "inputs": {
+          "clip_name1": "qwen_0.6b_ace15.safetensors",
+          "clip_name2": "qwen_1.7b_ace15.safetensors",
+          "type": "ace",
+          "device": "default"
+        }
+      },
+      "3": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "ace_1.5_vae.safetensors"
+        }
+      },
+      "4": {
+        "class_type": "TextEncodeAceStepAudio1.5",
+        "inputs": {
+          "clip": [
+            "2",
+            0
+          ],
+          "tags": "Instrumental cinematic underscore, gentle piano and delicate celesta, soft warm strings, magical discovery, playful wonder, intimate small ensemble, slow evolving melody, restrained percussion, warm clear production, no vocals, no singing, no speech. Visual mood: Fantasy anime. Leave space for spoken narration.",
+          "lyrics": "[Instrumental]",
+          "seed": 141,
+          "bpm": 90,
+          "duration": 15.0,
+          "timesignature": "4",
+          "language": "en",
+          "keyscale": "C major",
+          "generate_audio_codes": true,
+          "cfg_scale": 2.0,
+          "temperature": 0.85,
+          "top_p": 0.9,
+          "top_k": 0,
+          "min_p": 0.0
+        }
+      },
+      "5": {
+        "class_type": "ConditioningZeroOut",
+        "inputs": {
+          "conditioning": [
+            "4",
+            0
+          ]
+        }
+      },
+      "6": {
+        "class_type": "EmptyAceStep1.5LatentAudio",
+        "inputs": {
+          "seconds": 15.0,
+          "batch_size": 1
+        }
+      },
+      "7": {
+        "class_type": "ModelSamplingAuraFlow",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "shift": 3.0
+        }
+      },
+      "8": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "7",
+            0
+          ],
+          "positive": [
+            "4",
+            0
+          ],
+          "negative": [
+            "5",
+            0
+          ],
+          "latent_image": [
+            "6",
+            0
+          ],
+          "seed": 141,
+          "steps": 8,
+          "cfg": 1.0,
+          "sampler_name": "euler",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      },
+      "9": {
+        "class_type": "VAEDecodeAudio",
+        "inputs": {
+          "samples": [
+            "8",
+            0
+          ],
+          "vae": [
+            "3",
+            0
+          ]
+        }
+      },
+      "10": {
+        "class_type": "SaveAudio",
+        "inputs": {
+          "audio": [
+            "9",
+            0
+          ],
+          "filename_prefix": "orvyn/music"
+        }
+      }
+    },
+    "node_wall_times": [
+      {
+        "node": "3",
+        "type": "VAELoader",
+        "seconds": 0.892
+      },
+      {
+        "node": "6",
+        "type": "EmptyAceStep1.5LatentAudio",
+        "seconds": 0.004
+      },
+      {
+        "node": "2",
+        "type": "DualCLIPLoader",
+        "seconds": 0.276
+      },
+      {
+        "node": "4",
+        "type": "TextEncodeAceStepAudio1.5",
+        "seconds": 4.942
+      },
+      {
+        "node": "5",
+        "type": "ConditioningZeroOut",
+        "seconds": 0.003
+      },
+      {
+        "node": "1",
+        "type": "UNETLoader",
+        "seconds": 0.208
+      },
+      {
+        "node": "7",
+        "type": "ModelSamplingAuraFlow",
+        "seconds": 0.008
+      },
+      {
+        "node": "8",
+        "type": "KSampler",
+        "seconds": 4.407
+      },
+      {
+        "node": "9",
+        "type": "VAEDecodeAudio",
+        "seconds": 0.638
+      },
+      {
+        "node": "10",
+        "type": "SaveAudio",
+        "seconds": 0.336
+      }
+    ],
+    "requested_seconds": 15.0,
+    "tags": "Instrumental cinematic underscore, gentle piano and delicate celesta, soft warm strings, magical discovery, playful wonder, intimate small ensemble, slow evolving melody, restrained percussion, warm clear production, no vocals, no singing, no speech. Visual mood: Fantasy anime. Leave space for spoken narration.",
+    "workflow_source": "Comfy-Org/workflow_templates@ea7faae6999fb31338f43408ff4a575bd3f7d9a0"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "service": "ComfyUI",
+  "connected": true,
+  "nodes": {
+    "CheckpointLoaderSimple": true,
+    "KSampler": true,
+    "VAEDecodeTiled": true,
+    "Wan22ImageToVideoLatent": true,
+    "UNETLoader": true,
+    "CLIPLoader": true,
+    "SaveImage": true
+  }
+}

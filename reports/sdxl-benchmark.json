@@ -1,0 +1,145 @@
+{
+  "status": "inference_passed",
+  "model": "sdxl",
+  "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+  "timestamp": 1794689318.1836326,
+  "metrics": {
+    "seconds": 15.49,
+    "peak_system_used_gb": 11.77,
+    "peak_gpu_used_mb": 6887,
+    "peak_process_rss_mb": 2241.7,
+    "resource_sample_seconds": 3,
+    "prompt_id": "7badc9a0-64bd-4564-a8a2-dadd706989cd",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "sd_xl_base_1.0.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "1",
+            1
+          ],
+          "text": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. A tiny emerald green baby dragon with golden eyes and little wings sneezes a small orange flame from a wooden table. A young adult man in a teal hoodie recoils in surprise inside a cozy apartment. Comedic reaction, warm lamplight.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity."
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "1",
+            1
+          ],
+          "text": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine"
+        }
+      },
+      "4": {
+        "class_type": "EmptyLatentImage",
+        "inputs": {
+          "width": 576,
+          "height": 1024,
+          "batch_size": 1
+        }
+      },
+      "5": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "positive": [
+            "2",
+            0
+          ],
+          "negative": [
+            "3",
+            0
+          ],
+          "latent_image": [
+            "4",
+            0
+          ],
+          "seed": 143,
+          "steps": 20,
+          "cfg": 7.0,
+          "sampler_name": "euler",
+          "scheduler": "normal",
+          "denoise": 1.0
+        }
+      },
+      "6": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "5",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ]
+        }
+      },
+      "7": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "6",
+            0
+          ],
+          "filename_prefix": "orvyn/keyframe"
+        }
+      }
+    },
+    "node_wall_times": [
+      {
+        "node": "1",
+        "type": "CheckpointLoaderSimple",
+        "seconds": 0.419
+      },
+      {
+        "node": "4",
+        "type": "EmptyLatentImage",
+        "seconds": 0.002
+      },
+      {
+        "node": "3",
+        "type": "CLIPTextEncode",
+        "seconds": 1.736
+      },
+      {
+        "node": "2",
+        "type": "CLIPTextEncode",
+        "seconds": 0.215
+      },
+      {
+        "node": "5",
+        "type": "KSampler",
+        "seconds": 9.76
+      },
+      {
+        "node": "6",
+        "type": "VAEDecode",
+        "seconds": 0.702
+      },
+      {
+        "node": "7",
+        "type": "SaveImage",
+        "seconds": 0.271
+      }
+    ],
+    "art_direction": {
+      "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. A tiny emerald green baby dragon with golden eyes and little wings sneezes a small orange flame from a wooden table. A young adult man in a teal hoodie recoils in surprise inside a cozy apartment. Comedic reaction, warm lamplight.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
+      "negative": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine",
+      "motion": "A tiny emerald green baby dragon with golden eyes and little wings sneezes a small orange flame from a wooden table. A young adult man in a teal hoodie recoils in surprise inside a cozy apartment. Comedic reaction, warm lamplight.. Gentle natural movement. Slow camera push in.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity.",
+      "style_id": "fantasy_anime",
+      "camera_id": "slow_push",
+      "preset_version": 2
+    }
+  }
+}

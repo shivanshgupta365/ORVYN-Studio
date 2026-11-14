@@ -1,0 +1,30 @@
+{
+  "id": "ltx",
+  "repo": "Lightricks/LTX-Video",
+  "revision": "8984fa25007f376c1a299016d0957a37a2f797bb",
+  "license": "LTXV Open Weights 0.X; T5 dependency Apache-2.0",
+  "gated": false,
+  "task": "optional distilled video",
+  "status": "installation_pending_inference",
+  "files": [
+    {
+      "name": "ltxv-2b-0.9.6-distilled-04-25.safetensors",
+      "size": 6340744028,
+      "sha256": "94891bd4bd08de30d484befbfc54fdcffe6d1596a131baad700b9baa5e1de86b",
+      "git_blob": "dbc6be97210c3cdb07b9b773668f784ce9361c4c",
+      "repo": "Lightricks/LTX-Video",
+      "revision": "8984fa25007f376c1a299016d0957a37a2f797bb",
+      "url": "https://huggingface.co/Lightricks/LTX-Video/resolve/8984fa25007f376c1a299016d0957a37a2f797bb/ltxv-2b-0.9.6-distilled-04-25.safetensors"
+    },
+    {
+      "name": "t5xxl_fp8_e4m3fn_scaled.safetensors",
+      "size": 5157348688,
+      "sha256": "a498f0485dc9536735258018417c3fd7758dc3bccc0a645feaa472b34955557a",
+      "git_blob": "e5a3b8e6cfdb815766d457253266212e6904ff00",
+      "repo": "comfyanonymous/flux_text_encoders",
+      "revision": "6af2a98e3f615bdfa612fbd85da93d1ed5f69ef5",
+      "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/6af2a98e3f615bdfa612fbd85da93d1ed5f69ef5/t5xxl_fp8_e4m3fn_scaled.safetensors"
+    }
+  ],
+  "size": 11498092716
+}

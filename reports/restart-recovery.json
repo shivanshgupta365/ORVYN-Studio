@@ -1,0 +1,8 @@
+{
+  "status": "passed",
+  "original_job": "cf749134c70c4d8c94935cbb8a7e40d1",
+  "resumed_job": "1e68dae3f3d64d0aa1e59b7eb98287b7",
+  "resume_stage": "Scene 2: wan22 animation",
+  "checkpoint_files_unchanged": 82,
+  "method": "Native window close, installed app relaunch, native Render Queue Resume click; SHA256 comparison of all completed first-scene assets"
+}

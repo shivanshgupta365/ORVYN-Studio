@@ -1,0 +1,126 @@
+{
+  "engine": "whisper",
+  "segments": [
+    {
+      "start": 0.0,
+      "end": 2.44,
+      "text": " I came home and found something impossible.",
+      "words": [
+        {
+          "start": 0.0,
+          "end": 0.44,
+          "text": " I"
+        },
+        {
+          "start": 0.44,
+          "end": 0.62,
+          "text": " came"
+        },
+        {
+          "start": 0.62,
+          "end": 0.96,
+          "text": " home"
+        },
+        {
+          "start": 0.96,
+          "end": 1.32,
+          "text": " and"
+        },
+        {
+          "start": 1.32,
+          "end": 1.58,
+          "text": " found"
+        },
+        {
+          "start": 1.58,
+          "end": 1.88,
+          "text": " something"
+        },
+        {
+          "start": 1.88,
+          "end": 2.44,
+          "text": " impossible."
+        }
+      ]
+    },
+    {
+      "start": 4.220000000000001,
+      "end": 6.18,
+      "text": " It was definitely not a chicken.",
+      "words": [
+        {
+          "start": 4.220000000000001,
+          "end": 4.9,
+          "text": " It"
+        },
+        {
+          "start": 4.9,
+          "end": 5.04,
+          "text": " was"
+        },
+        {
+          "start": 5.04,
+          "end": 5.48,
+          "text": " definitely"
+        },
+        {
+          "start": 5.48,
+          "end": 5.8,
+          "text": " not"
+        },
+        {
+          "start": 5.8,
+          "end": 5.92,
+          "text": " a"
+        },
+        {
+          "start": 5.92,
+          "end": 6.18,
+          "text": " chicken."
+        }
+      ]
+    },
+    {
+      "start": 8.780000000000001,
+      "end": 11.02,
+      "text": " And apparently, it was moving in.",
+      "words": [
+        {
+          "start": 8.780000000000001,
+          "end": 9.46,
+          "text": " And"
+        },
+        {
+          "start": 9.46,
+          "end": 9.9,
+          "text": " apparently,"
+        },
+        {
+          "start": 10.3,
+          "end": 10.34,
+          "text": " it"
+        },
+        {
+          "start": 10.34,
+          "end": 10.46,
+          "text": " was"
+        },
+        {
+          "start": 10.46,
+          "end": 10.72,
+          "text": " moving"
+        },
+        {
+          "start": 10.72,
+          "end": 11.02,
+          "text": " in."
+        }
+      ]
+    }
+  ],
+  "seconds": 3.967444896697998,
+  "sampled_memory_peaks": {
+    "process_rss_mb": 659.7,
+    "system_used_gb": 9.28
+  }
+}

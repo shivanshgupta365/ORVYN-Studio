@@ -1,0 +1,289 @@
+{
+  "version": 1,
+  "models": [
+    {
+      "id": "sdxl",
+      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+      "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+      "license": "openrail++",
+      "gated": false,
+      "task": "image",
+      "status": "unverified_on_hardware",
+      "files": [
+        {
+          "name": "sd_xl_base_1.0.safetensors",
+          "size": 6938078334,
+          "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b",
+          "git_blob": "a4e26e69370f72c43e5b5f53879919c86bcd6822",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/sd_xl_base_1.0.safetensors"
+        }
+      ],
+      "size": 6938078334
+    },
+    {
+      "id": "wan22",
+      "repo": "Comfy-Org/Wan-2.2",
+      "revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+      "license": "apache-2.0",
+      "gated": false,
+      "task": "video",
+      "status": "unverified_on_hardware",
+      "files": [
+        {
+          "name": "split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+          "size": 9999658848,
+          "sha256": "456f901338bd9eadbded3828b819109a9b68e8a525ca5cf8d0049a69fcfeca1e",
+          "git_blob": "8e8fd5b881221632d2bd5ee3d31db10b3e6e197c",
+          "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors"
+        },
+        {
+          "name": "split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "size": 6735906897,
+          "sha256": "c3355d30191f1f066b26d93fba017ae9809dce6c627dda5f6a66eaa651204f68",
+          "git_blob": "f67b8b88cdc897fa83f59bbd36ad54612a534ade",
+          "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors"
+        },
+        {
+          "name": "split_files/vae/wan2.2_vae.safetensors",
+          "size": 1409400960,
+          "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156",
+          "git_blob": "9efdb01126eee327b80639b4d9e72d93e9695dac",
+          "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/split_files/vae/wan2.2_vae.safetensors"
+        }
+      ],
+      "size": 18144966705
+    },
+    {
+      "id": "kokoro",
+      "repo": "hexgrad/Kokoro-82M",
+      "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "apache-2.0",
+      "gated": false,
+      "task": "speech",
+      "status": "unverified_on_hardware",
+      "files": [
+        {
+          "name": "config.json",
+          "size": 2351,
+          "sha256": null,
+          "git_blob": "14a726edd3718279eac426630879ff743955b16a",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/config.json"
+        },
+        {
+          "name": "kokoro-v1_0.pth",
+          "size": 327212226,
+          "sha256": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4",
+          "git_blob": "15769c415594dcb424579ba3dfae3085578aac4e",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/kokoro-v1_0.pth"
+        },
+        {
+          "name": "voices/af_heart.pt",
+          "size": 523425,
+          "sha256": "0ab5709b8ffab19bfd849cd11d98f75b60af7733253ad0d67b12382a102cb4ff",
+          "git_blob": "23a296174457c31b22b694f6e07e4e1b558122bf",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/af_heart.pt"
+        }
+      ],
+      "size": 327738002
+    },
+    {
+      "id": "whisper",
+      "repo": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "license": "mit",
+      "gated": false,
+      "task": "transcription",
+      "status": "unverified_on_hardware",
+      "files": [
+        {
+          "name": "config.json",
+          "size": 2370,
+          "sha256": null,
+          "git_blob": "e5047537059bd8f182d9ca64c470201585015187",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json"
+        },
+        {
+          "name": "model.bin",
+          "size": 483546902,
+          "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+          "git_blob": "504a7fe023f19460564a623887a9f77ea53ac708",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin"
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 2203239,
+          "sha256": null,
+          "git_blob": "7818adb6de9fa3064d3ff81226fdd675be1f6344",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json"
+        },
+        {
+          "name": "vocabulary.txt",
+          "size": 459861,
+          "sha256": null,
+          "git_blob": "c9074644d9d1205686f16d411564729461324b75",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt"
+        }
+      ],
+      "size": 486212372
+    },
+    {
+      "id": "qwen",
+      "repo": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "revision": "85e237c12c027371202489a0ec509ded67b5e4b5",
+      "license": "apache-2.0",
+      "gated": false,
+      "task": "speech",
+      "status": "unverified_on_hardware",
+      "files": [
+        {
+          "name": "config.json",
+          "size": 4908,
+          "sha256": null,
+          "git_blob": "5e8d5fc100536984e3a89bd87ef08e59e322b29b",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/config.json"
+        },
+        {
+          "name": "generation_config.json",
+          "size": 245,
+          "sha256": null,
+          "git_blob": "1872b16d4535564abf2db5d6debe6cddd82b7f2e",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/generation_config.json"
+        },
+        {
+          "name": "merges.txt",
+          "size": 1671839,
+          "sha256": null,
+          "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/merges.txt"
+        },
+        {
+          "name": "model.safetensors",
+          "size": 1811626576,
+          "sha256": "bc3c7e785eb961179c25450d1acff03f839e0002f2f3a5aeb67b5735c0fa2adb",
+          "git_blob": "7fcbae5382ce4359e3b538bad87c7bad6b931050",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/model.safetensors"
+        },
+        {
+          "name": "preprocessor_config.json",
+          "size": 127,
+          "sha256": null,
+          "git_blob": "0525dd953bb9241912f7147666f0d535165d5d4f",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/preprocessor_config.json"
+        },
+        {
+          "name": "speech_tokenizer/config.json",
+          "size": 2336,
+          "sha256": null,
+          "git_blob": "06cc8dc4c5ec8a1929086b71b98c313020d9268b",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/config.json"
+        },
+        {
+          "name": "speech_tokenizer/configuration.json",
+          "size": 76,
+          "sha256": null,
+          "git_blob": "ab58e2eaf53cd14a1a2a7527d9261ceea93a24cd",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/configuration.json"
+        },
+        {
+          "name": "speech_tokenizer/model.safetensors",
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+          "git_blob": "026d66bfb5d730dcfd56450c5e9e51b3ef4e0712",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/model.safetensors"
+        },
+        {
+          "name": "speech_tokenizer/preprocessor_config.json",
+          "size": 234,
+          "sha256": null,
+          "git_blob": "ba40914f4f49ab98a8ca545d4892ef7291a39592",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/preprocessor_config.json"
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 7344,
+          "sha256": null,
+          "git_blob": "6ff9fd60cc623bb54bbd603cbd418c97a11528d7",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/tokenizer_config.json"
+        },
+        {
+          "name": "vocab.json",
+          "size": 2776833,
+          "sha256": null,
+          "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/vocab.json"
+        }
+      ],
+      "size": 2498383610
+    },
+    {
+      "id": "ltx",
+      "repo": "Lightricks/LTX-Video",
+      "revision": "8984fa25007f376c1a299016d0957a37a2f797bb",
+      "license": "LTXV Open Weights 0.X; T5 dependency Apache-2.0",
+      "gated": false,
+      "task": "optional distilled video",
+      "status": "installation_pending_inference",
+      "files": [
+        {
+          "name": "ltxv-2b-0.9.6-distilled-04-25.safetensors",
+          "size": 6340744028,
+          "sha256": "94891bd4bd08de30d484befbfc54fdcffe6d1596a131baad700b9baa5e1de86b",
+          "git_blob": "dbc6be97210c3cdb07b9b773668f784ce9361c4c",
+          "repo": "Lightricks/LTX-Video",
+          "revision": "8984fa25007f376c1a299016d0957a37a2f797bb",
+          "url": "https://huggingface.co/Lightricks/LTX-Video/resolve/8984fa25007f376c1a299016d0957a37a2f797bb/ltxv-2b-0.9.6-distilled-04-25.safetensors"
+        },
+        {
+          "name": "t5xxl_fp8_e4m3fn_scaled.safetensors",
+          "size": 5157348688,
+          "sha256": "a498f0485dc9536735258018417c3fd7758dc3bccc0a645feaa472b34955557a",
+          "git_blob": "e5a3b8e6cfdb815766d457253266212e6904ff00",
+          "repo": "comfyanonymous/flux_text_encoders",
+          "revision": "6af2a98e3f615bdfa612fbd85da93d1ed5f69ef5",
+          "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/6af2a98e3f615bdfa612fbd85da93d1ed5f69ef5/t5xxl_fp8_e4m3fn_scaled.safetensors"
+        }
+      ],
+      "size": 11498092716
+    },
+    {
+      "id": "ace",
+      "repo": "Comfy-Org/ACE-Step-1.5",
+      "revision": "371bb1680f8c88d8c1083f6ffb6330d3d55bff76",
+      "license": "Apache-2.0 (Comfy repack); original ACE-Step MIT",
+      "gated": false,
+      "task": "optional music generation",
+      "status": "installation_pending_inference",
+      "files": [
+        {
+          "name": "split_files/diffusion_models/acestep_v1.5_turbo.safetensors",
+          "size": 4787825604,
+          "sha256": "3f6e0797fad420a39bd33979eb6e840e30989e34a3794e843d23b60ec6e422d7",
+          "git_blob": "dd5858cb03b6587350e2c4abc4fd55c0ae7dc39b",
+          "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/diffusion_models/acestep_v1.5_turbo.safetensors"
+        },
+        {
+          "name": "split_files/text_encoders/qwen_0.6b_ace15.safetensors",
+          "size": 1191588248,
+          "sha256": "fd4590c82153b8ddb67e15a2e7aaa8afa8b83a858c8a9b82a4831063156aa7a7",
+          "git_blob": "88cf2677dfeaf02e3d351a7388861777f5861f1f",
+          "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/text_encoders/qwen_0.6b_ace15.safetensors"
+        },
+        {
+          "name": "split_files/text_encoders/qwen_1.7b_ace15.safetensors",
+          "size": 3708523360,
+          "sha256": "ed63e9247d1f55f3ace04fa11e95b085fc82d459c82c5626f0b2e37b91ebd710",
+          "git_blob": "99232b79cb885d82445f99b9093825216f8427e9",
+          "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/text_encoders/qwen_1.7b_ace15.safetensors"
+        },
+        {
+          "name": "split_files/vae/ace_1.5_vae.safetensors",
+          "size": 337431732,
+          "sha256": "6de92e3a862acd287e08b024ac90f0783a8635451b728721a33ff03565bcb2bb",
+          "git_blob": "2993fc419c32eceb84a0459122f5c31ea23b42f0",
+          "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/vae/ace_1.5_vae.safetensors"
+        }
+      ],
+      "size": 10025368944
+    }
+  ]
+}

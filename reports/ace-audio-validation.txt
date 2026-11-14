@@ -1,0 +1,38 @@
+ffmpeg version 9.0.2-essentials_build-www.gyan.dev Copyright (c) 2000-2026 the FFmpeg developers
+  built with gcc 16.2.0 (Rev3, Built by MSYS2 project)
+  configuration: --enable-gpl --enable-version3 --enable-static --disable-w32threads --disable-autodetect --enable-cairo --enable-fontconfig --enable-iconv --enable-gnutls --enable-libxml2 --enable-gmp --enable-bzlib --enable-lzma --enable-zlib --enable-libsrt --enable-libssh --enable-libzmq --enable-avisynth --enable-sdl2 --enable-libwebp --enable-libx264 --enable-libx265 --enable-libxvid --enable-libaom --enable-libopenjpeg --enable-libvpx --enable-mediafoundation --enable-libass --enable-libfreetype --enable-libfribidi --enable-libharfbuzz --enable-libvidstab --enable-libvmaf --enable-libzimg --enable-amf --enable-cuda-llvm --enable-cuvid --enable-dxva2 --enable-d3d11va --enable-d3d12va --enable-ffnvcodec --enable-libvpl --enable-nvdec --enable-nvenc --enable-vaapi --enable-openal --enable-libgme --enable-libopenmpt --enable-libopencore-amrwb --enable-libmp3lame --enable-libtheora --enable-libvo-amrwbenc --enable-libgsm --enable-libopencore-amrnb --enable-libopus --enable-libspeex --enable-libvorbis --enable-librubberband
+  libavutil      61.  1.102 / 61.  1.102
+  libavcodec     63.  1.102 / 63.  1.102
+  libavformat    63.  1.102 / 63.  1.102
+  libavdevice    63.  1.102 / 63.  1.102
+  libavfilter    12.  1.102 / 12.  1.102
+  libswscale     10.  1.102 / 10.  1.102
+  libswresample   7.  1.102 /  7.  1.102
+Input #0, flac, from 'data\benchmarks\ace\86e65900e93e45d39936a66f006f449d\music.flac':
+  Metadata:
+    prompt          : {"1": {"class_type": "UNETLoader", "inputs": {"unet_name": "acestep_v1.5_turbo.safetensors", "weight_dtype": "default"}}, "2": {"class_type": "DualCLIPLoader", "inputs": {"clip_name1": "qwen_0.6b_ace15.safetensors", "clip_name2": "qwen_1.7b_ace15.safetens
+    encoder         : Lavf62.12.102
+  Duration: 00:00:15.00, start: 0.000000, bitrate: 306 kb/s
+  Stream #0:0: Audio: flac, 48000 Hz, stereo, s16
+[Parsed_volumedetect_0 @ 000001fa7d83e040] n_samples: 0
+Stream mapping:
+  Stream #0:0 -> #0:0 (flac (native) -> pcm_s16le (native))
+Press [q] to stop, [?] for help
+Output #0, null, to 'pipe:':
+  Metadata:
+    prompt          : {"1": {"class_type": "UNETLoader", "inputs": {"unet_name": "acestep_v1.5_turbo.safetensors", "weight_dtype": "default"}}, "2": {"class_type": "DualCLIPLoader", "inputs": {"clip_name1": "qwen_0.6b_ace15.safetensors", "clip_name2": "qwen_1.7b_ace15.safetens
+    encoder         : Lavf63.1.102
+  Stream #0:0: Audio: pcm_s16le, 48000 Hz, stereo, s16, 1536 kb/s
+    Metadata:
+      encoder         : Lavc63.1.102 pcm_s16le
+[Parsed_volumedetect_0 @ 000001fa7d89b180] n_samples: 1440000
+[Parsed_volumedetect_0 @ 000001fa7d89b180] mean_volume: -32.5 dB
+[Parsed_volumedetect_0 @ 000001fa7d89b180] max_volume: -10.8 dB
+[Parsed_volumedetect_0 @ 000001fa7d89b180] histogram_10db: 6
+[Parsed_volumedetect_0 @ 000001fa7d89b180] histogram_11db: 37
+[Parsed_volumedetect_0 @ 000001fa7d89b180] histogram_12db: 155
+[Parsed_volumedetect_0 @ 000001fa7d89b180] histogram_13db: 369
+[Parsed_volumedetect_0 @ 000001fa7d89b180] histogram_14db: 748
+[Parsed_volumedetect_0 @ 000001fa7d89b180] histogram_15db: 1163
+[out#0/null @ 000001fa7d8332c0] video:0KiB audio:2812KiB subtitle:0KiB other streams:0KiB global headers:0KiB muxing overhead: unknown
+size=N/A time=00:00:15.00 bitrate=N/A speed=2.48e+03x elapsed=0:00:00.00    

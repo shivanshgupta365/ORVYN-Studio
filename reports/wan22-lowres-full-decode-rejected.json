@@ -1,0 +1,214 @@
+{
+  "status": "inference_passed",
+  "model": "wan22",
+  "revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+  "timestamp": 1794690061.8690236,
+  "metrics": {
+    "seconds": 62.17,
+    "peak_system_used_gb": 15.28,
+    "peak_gpu_used_mb": 7345,
+    "peak_process_rss_mb": 7469.1,
+    "resource_sample_seconds": 3,
+    "prompt_id": "4b5f1a22-d38a-45bb-8407-4609d7729bbc",
+    "workflow": {
+      "37": {
+        "class_type": "UNETLoader",
+        "inputs": {
+          "unet_name": "wan2.2_ti2v_5B_fp16.safetensors",
+          "weight_dtype": "default"
+        }
+      },
+      "38": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "type": "wan",
+          "device": "cpu"
+        }
+      },
+      "39": {
+        "class_type": "VAELoader",
+        "inputs": {
+          "vae_name": "wan2.2_vae.safetensors"
+        }
+      },
+      "48": {
+        "class_type": "ModelSamplingSD3",
+        "inputs": {
+          "model": [
+            "37",
+            0
+          ],
+          "shift": 8.0
+        }
+      },
+      "6": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "38",
+            0
+          ],
+          "text": "Fantasy anime, a tiny emerald green baby dragon sitting beside a glowing egg on a wooden apartment table, warm light.. The tiny dragon blinks and slowly turns its head.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity."
+        }
+      },
+      "7": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "38",
+            0
+          ],
+          "text": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine, static"
+        }
+      },
+      "57": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "6fe712467f1d4e928cfcb341a411c125.png"
+        }
+      },
+      "55": {
+        "class_type": "Wan22ImageToVideoLatent",
+        "inputs": {
+          "vae": [
+            "39",
+            0
+          ],
+          "start_image": [
+            "57",
+            0
+          ],
+          "width": 288,
+          "height": 512,
+          "length": 17,
+          "batch_size": 1
+        }
+      },
+      "3": {
+        "class_type": "KSampler",
+        "inputs": {
+          "model": [
+            "48",
+            0
+          ],
+          "positive": [
+            "6",
+            0
+          ],
+          "negative": [
+            "7",
+            0
+          ],
+          "latent_image": [
+            "55",
+            0
+          ],
+          "seed": 142,
+          "steps": 20,
+          "cfg": 5.0,
+          "sampler_name": "uni_pc",
+          "scheduler": "simple",
+          "denoise": 1.0
+        }
+      },
+      "8": {
+        "class_type": "VAEDecode",
+        "inputs": {
+          "samples": [
+            "3",
+            0
+          ],
+          "vae": [
+            "39",
+            0
+          ]
+        }
+      },
+      "60": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "8",
+            0
+          ],
+          "filename_prefix": "orvyn/frames"
+        }
+      }
+    },
+    "node_wall_times": [
+      {
+        "node": "39",
+        "type": "VAELoader",
+        "seconds": 0.514
+      },
+      {
+        "node": "57",
+        "type": "LoadImage",
+        "seconds": 0.274
+      },
+      {
+        "node": "55",
+        "type": "Wan22ImageToVideoLatent",
+        "seconds": 0.992
+      },
+      {
+        "node": "38",
+        "type": "CLIPLoader",
+        "seconds": 1.414
+      },
+      {
+        "node": "7",
+        "type": "CLIPTextEncode",
+        "seconds": 20.47
+      },
+      {
+        "node": "6",
+        "type": "CLIPTextEncode",
+        "seconds": 17.144
+      },
+      {
+        "node": "37",
+        "type": "UNETLoader",
+        "seconds": 0.066
+      },
+      {
+        "node": "48",
+        "type": "ModelSamplingSD3",
+        "seconds": 0.005
+      },
+      {
+        "node": "3",
+        "type": "KSampler",
+        "seconds": 16.854
+      },
+      {
+        "node": "8",
+        "type": "VAEDecode",
+        "seconds": 2.544
+      },
+      {
+        "node": "60",
+        "type": "SaveImage",
+        "seconds": 0.886
+      }
+    ],
+    "art_direction": {
+      "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. Fantasy anime, a tiny emerald green baby dragon sitting beside a glowing egg on a wooden apartment table, warm light.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
+      "negative": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine",
+      "motion": "Fantasy anime, a tiny emerald green baby dragon sitting beside a glowing egg on a wooden apartment table, warm light.. The tiny dragon blinks and slowly turns its head.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity.",
+      "style_id": "fantasy_anime",
+      "camera_id": "slow_push",
+      "preset_version": 2
+    },
+    "source_width": 288,
+    "source_height": 512,
+    "source_frames": 17,
+    "source_fps": 24,
+    "recovery": false
+  },
+  "visual_review": {
+    "status": "rejected",
+    "reason": "Severe colored distortion in later frames at tiny spatial resolution."
+  }
+}

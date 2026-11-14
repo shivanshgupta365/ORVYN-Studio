@@ -1,0 +1,285 @@
+{
+  "status": "inference_passed",
+  "model": "ltx",
+  "revision": "8984fa25007f376c1a299016d0957a37a2f797bb",
+  "timestamp": 1794693399.0987916,
+  "metrics": {
+    "seconds": 31.07,
+    "peak_system_used_gb": 12.08,
+    "peak_gpu_used_mb": 7047,
+    "peak_process_rss_mb": 2942.0,
+    "resource_sample_seconds": 3,
+    "prompt_id": "d0de71ff-41af-4192-ab43-e42a32fd3557",
+    "workflow": {
+      "1": {
+        "class_type": "CheckpointLoaderSimple",
+        "inputs": {
+          "ckpt_name": "ltxv-2b-0.9.6-distilled-04-25.safetensors"
+        }
+      },
+      "2": {
+        "class_type": "CLIPLoader",
+        "inputs": {
+          "clip_name": "t5xxl_fp8_e4m3fn_scaled.safetensors",
+          "type": "ltxv",
+          "device": "default"
+        }
+      },
+      "3": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            0
+          ],
+          "text": "The dragon turns its head slightly to the right. It blows one small candle-sized orange flame horizontally to the right. Its eyes remain clearly visible. The flame fades and the dragon looks surprised.. 2D hand-drawn anime frame, clean ink outlines and painted cel shading. An emerald green baby dragon turns its head to the right and breathes a small narrow orange flame sideways to the right of the frame. Its golden eyes and entire face stay visible beside the flame. Hand-drawn two-dimensional anime, warm apartment, wooden table.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity."
+        }
+      },
+      "4": {
+        "class_type": "CLIPTextEncode",
+        "inputs": {
+          "clip": [
+            "2",
+            0
+          ],
+          "text": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine"
+        }
+      },
+      "5": {
+        "class_type": "LoadImage",
+        "inputs": {
+          "image": "25218b53212c43799d3f47e48e773949.png"
+        }
+      },
+      "6": {
+        "class_type": "LTXVPreprocess",
+        "inputs": {
+          "image": [
+            "5",
+            0
+          ],
+          "img_compression": 38
+        }
+      },
+      "7": {
+        "class_type": "LTXVImgToVideo",
+        "inputs": {
+          "positive": [
+            "3",
+            0
+          ],
+          "negative": [
+            "4",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ],
+          "image": [
+            "6",
+            0
+          ],
+          "width": 512,
+          "height": 896,
+          "length": 97,
+          "batch_size": 1,
+          "strength": 1.0
+        }
+      },
+      "8": {
+        "class_type": "LTXVConditioning",
+        "inputs": {
+          "positive": [
+            "7",
+            0
+          ],
+          "negative": [
+            "7",
+            1
+          ],
+          "frame_rate": 24.0
+        }
+      },
+      "9": {
+        "class_type": "CFGGuider",
+        "inputs": {
+          "model": [
+            "1",
+            0
+          ],
+          "positive": [
+            "8",
+            0
+          ],
+          "negative": [
+            "8",
+            1
+          ],
+          "cfg": 1.0
+        }
+      },
+      "10": {
+        "class_type": "RandomNoise",
+        "inputs": {
+          "noise_seed": 315
+        }
+      },
+      "11": {
+        "class_type": "KSamplerSelect",
+        "inputs": {
+          "sampler_name": "euler_ancestral"
+        }
+      },
+      "12": {
+        "class_type": "ManualSigmas",
+        "inputs": {
+          "sigmas": "1.0000, 0.9937, 0.9875, 0.9812, 0.9750, 0.9094, 0.7250, 0.4219, 0.0"
+        }
+      },
+      "13": {
+        "class_type": "SamplerCustomAdvanced",
+        "inputs": {
+          "noise": [
+            "10",
+            0
+          ],
+          "guider": [
+            "9",
+            0
+          ],
+          "sampler": [
+            "11",
+            0
+          ],
+          "sigmas": [
+            "12",
+            0
+          ],
+          "latent_image": [
+            "7",
+            2
+          ]
+        }
+      },
+      "14": {
+        "class_type": "VAEDecodeTiled",
+        "inputs": {
+          "samples": [
+            "13",
+            0
+          ],
+          "vae": [
+            "1",
+            2
+          ],
+          "tile_size": 512,
+          "overlap": 128,
+          "temporal_size": 32,
+          "temporal_overlap": 8
+        }
+      },
+      "15": {
+        "class_type": "SaveImage",
+        "inputs": {
+          "images": [
+            "14",
+            0
+          ],
+          "filename_prefix": "orvyn/ltx-frames"
+        }
+      }
+    },
+    "node_wall_times": [
+      {
+        "node": "1",
+        "type": "CheckpointLoaderSimple",
+        "seconds": 1.8
+      },
+      {
+        "node": "5",
+        "type": "LoadImage",
+        "seconds": 0.263
+      },
+      {
+        "node": "6",
+        "type": "LTXVPreprocess",
+        "seconds": 0.072
+      },
+      {
+        "node": "2",
+        "type": "CLIPLoader",
+        "seconds": 0.132
+      },
+      {
+        "node": "4",
+        "type": "CLIPTextEncode",
+        "seconds": 2.068
+      },
+      {
+        "node": "3",
+        "type": "CLIPTextEncode",
+        "seconds": 0.584
+      },
+      {
+        "node": "7",
+        "type": "LTXVImgToVideo",
+        "seconds": 0.842
+      },
+      {
+        "node": "12",
+        "type": "ManualSigmas",
+        "seconds": 0.001
+      },
+      {
+        "node": "11",
+        "type": "KSamplerSelect",
+        "seconds": 0.002
+      },
+      {
+        "node": "8",
+        "type": "LTXVConditioning",
+        "seconds": 0.002
+      },
+      {
+        "node": "9",
+        "type": "CFGGuider",
+        "seconds": 0.002
+      },
+      {
+        "node": "10",
+        "type": "RandomNoise",
+        "seconds": 0.002
+      },
+      {
+        "node": "13",
+        "type": "SamplerCustomAdvanced",
+        "seconds": 11.724
+      },
+      {
+        "node": "14",
+        "type": "VAEDecodeTiled",
+        "seconds": 5.021
+      },
+      {
+        "node": "15",
+        "type": "SaveImage",
+        "seconds": 5.692
+      }
+    ],
+    "art_direction": {
+      "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. An emerald green baby dragon turns its head to the right and breathes a small narrow orange flame sideways to the right of the frame. Its golden eyes and entire face stay visible beside the flame. Hand-drawn two-dimensional anime, warm apartment, wooden table.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
+      "negative": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine",
+      "motion": "The dragon turns its head slightly to the right. It blows one small candle-sized orange flame horizontally to the right. Its eyes remain clearly visible. The flame fades and the dragon looks surprised.. 2D hand-drawn anime frame, clean ink outlines and painted cel shading. An emerald green baby dragon turns its head to the right and breathes a small narrow orange flame sideways to the right of the frame. Its golden eyes and entire face stay visible beside the flame. Hand-drawn two-dimensional anime, warm apartment, wooden table.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity.",
+      "style_id": "fantasy_anime",
+      "camera_id": "slow_push",
+      "preset_version": 2
+    },
+    "source_width": 512,
+    "source_height": 896,
+    "source_frames": 97,
+    "source_fps": 24,
+    "recovery": false,
+    "workflow_source": "Lightricks/ComfyUI-LTXVideo@864ffa6183ba39a9d799c465465d157f7cf93ba0"
+  }
+}

@@ -1,0 +1,330 @@
+{
+  "image-metrics.json": {
+    "size": 5475,
+    "sha256": "3bb2babc92b1661db6f61b2674d881324e58a643b72cf0057907c7ed91f0b04a"
+  },
+  "keyframe.png": {
+    "size": 1005591,
+    "sha256": "6276bf499db3fb0682454d81177c8021ca433c8e1e24b1bfe0a428a63b828c7f"
+  },
+  "transcript.json": {
+    "size": 1054,
+    "sha256": "ab3e1464665b27d4e58d722df62b0aff1b5f070ea9d6b1f48117e2be69d8fa68"
+  },
+  "transcription.json": {
+    "size": 1024,
+    "sha256": "fdc0e2880b8ba48c9534e5fb540b1d45cab29b73ad253f5e85d8619f2bc9433c"
+  },
+  "transcription.request.json": {
+    "size": 348,
+    "sha256": "9af3c74f9e73bfadb70f2b19b127390e19f0f104d076b072d722940f227e149a"
+  },
+  "video-wan22-metrics.json": {
+    "size": 6923,
+    "sha256": "973b409c29fa4e6a3400de6d62a6a118e2ab52015a203ec52bac2488840ede03"
+  },
+  "voice.request.json": {
+    "size": 289,
+    "sha256": "8e38c220a692fe3684e81f71e5ea9ab5411092f5af37766e607de819a6937bb4"
+  },
+  "voice.wav": {
+    "size": 148844,
+    "sha256": "ed07571a225526fca6d2a9c6d879b8984b47f3d5053c5cac207c6e7a5d17eb8e"
+  },
+  "voice.wav.json": {
+    "size": 230,
+    "sha256": "2c979b9baaaeb9261b4926fd10160122e7569c7ce567d53a49535d55ebcf6dbc"
+  },
+  "frames-wan22\\00000.png": {
+    "size": 1195250,
+    "sha256": "fcb348042cfc5dc5e066e9e403e38d910d50a96f73f750356e07b6c6fc86168d"
+  },
+  "frames-wan22\\00001.png": {
+    "size": 1222003,
+    "sha256": "c79404f099ac90384b91db7ad308cf265aea60913c37bc2c59dfa91b563c3fef"
+  },
+  "frames-wan22\\00002.png": {
+    "size": 1214320,
+    "sha256": "a98552ee4e90732d54adc2d41e4f5c68fb275310c28a89e4cd100eb43e75c197"
+  },
+  "frames-wan22\\00003.png": {
+    "size": 1204517,
+    "sha256": "6d5180721e78ec38dd9c9329f67f9166d93d6a9a6b199565f0111a15cab4dc1b"
+  },
+  "frames-wan22\\00004.png": {
+    "size": 1192738,
+    "sha256": "2fad669f589361d65125e174b0e95d8400aef10a8f954f4b05792fcc3524a261"
+  },
+  "frames-wan22\\00005.png": {
+    "size": 1212818,
+    "sha256": "efe9a25b8e435185864080b221fb5b8ddef2a91a5286307219f405869556779e"
+  },
+  "frames-wan22\\00006.png": {
+    "size": 1211519,
+    "sha256": "86c4148fc7ce3a059e009f230b06056c1323a431d668951dcb74efda999bfcb2"
+  },
+  "frames-wan22\\00007.png": {
+    "size": 1204976,
+    "sha256": "4d717bbc4549af0696f523e30a0298351fb7c54099a65b9f79dbea39478361d6"
+  },
+  "frames-wan22\\00008.png": {
+    "size": 1202380,
+    "sha256": "8778e554680b089fa7018bea888debb88afd749553421c42787fe6d46025de0d"
+  },
+  "frames-wan22\\00009.png": {
+    "size": 1216568,
+    "sha256": "62e5a0acb6b946a2bd5c612722c9fdcad0e288543abbe60680e351193f7c5722"
+  },
+  "frames-wan22\\00010.png": {
+    "size": 1216695,
+    "sha256": "455d624da756f1d9c7e897a10fe409ef608502bfad7d5c5d94b66a84563cdc9d"
+  },
+  "frames-wan22\\00011.png": {
+    "size": 1212682,
+    "sha256": "b95e929c20df50b18c706f19ec9a6c22bc7b61f568f01a28babf14f066d92f74"
+  },
+  "frames-wan22\\00012.png": {
+    "size": 1214367,
+    "sha256": "862cf39d419b0c96ff39ff8b09909b9bf86163938bf17e7f05dc4866ff23d88f"
+  },
+  "frames-wan22\\00013.png": {
+    "size": 1221456,
+    "sha256": "c42d7ebf724c5379962a7d1eeae7b60ee65c7e3d96cee134d4fba6292a72e212"
+  },
+  "frames-wan22\\00014.png": {
+    "size": 1220926,
+    "sha256": "1cad74b1b83a90cd6f6333d358a70f62bf0d8802c3f39a9d6879edb77d845aa2"
+  },
+  "frames-wan22\\00015.png": {
+    "size": 1218052,
+    "sha256": "05383dcd76e7e1593168a8b409782ddaf1a814c506a1743a683184459740e2c0"
+  },
+  "frames-wan22\\00016.png": {
+    "size": 1214503,
+    "sha256": "83f68cba2e03ab892af93c3af916d3f2ab9d36178a994400645e8687a1da06b0"
+  },
+  "frames-wan22\\00017.png": {
+    "size": 1221654,
+    "sha256": "ba1e52fbffaf593d4deef63fe348aebb75214aa7fa6e71940d74372357f3cb7f"
+  },
+  "frames-wan22\\00018.png": {
+    "size": 1219390,
+    "sha256": "a46ba2bf05faf0ca9f2636fcf6dc9e96fe62d9403db18d8b0cedd8b3626e30dd"
+  },
+  "frames-wan22\\00019.png": {
+    "size": 1214774,
+    "sha256": "40400946fb79373b704a0bc3bfcc91831c521af2080fafb1660cabd01026f133"
+  },
+  "frames-wan22\\00020.png": {
+    "size": 1212571,
+    "sha256": "71322a7cf7db2a6884fed9a1981a9c9541f1e9d2c70c9e766e17b4eafae89142"
+  },
+  "frames-wan22\\00021.png": {
+    "size": 1224505,
+    "sha256": "032ab1872d8f3c8d3bcf453fa21edc147440fba32cc13daa10c762c9c28244f4"
+  },
+  "frames-wan22\\00022.png": {
+    "size": 1220206,
+    "sha256": "07aa4a2994eb6aa2cb7bf3705e8b8255a00260ca25a76ab57196b96ed4c77394"
+  },
+  "frames-wan22\\00023.png": {
+    "size": 1216707,
+    "sha256": "ea28406d050741b9d3ec94db0c17adcd7e3b1da41d2e53eb2ecfb6be4156400a"
+  },
+  "frames-wan22\\00024.png": {
+    "size": 1164403,
+    "sha256": "c58ec194f74a8a3f9222e93250b6ea8647182c5a9c1c29e95b29aaf49e60536f"
+  },
+  "frames-wan22\\00025.png": {
+    "size": 1161534,
+    "sha256": "df5784e6a89de4ab62b5e784a678292250399cae6dbe444d78836b655ceef78b"
+  },
+  "frames-wan22\\00026.png": {
+    "size": 1166238,
+    "sha256": "6e5b55483cd4cafaa776fe47bdd0e061a35a2d24b4d3954e46ba8d42337dce06"
+  },
+  "frames-wan22\\00027.png": {
+    "size": 1143984,
+    "sha256": "44415e1c2578f9c4587e9efc6f19573727919c5dc2157446ae6acfb18cbbae3f"
+  },
+  "frames-wan22\\00028.png": {
+    "size": 1134389,
+    "sha256": "77f304d3dc996389c7457e4854b81e80672d64fdb9125feb4346aa9c7ca8ae68"
+  },
+  "frames-wan22\\00029.png": {
+    "size": 1178820,
+    "sha256": "5faaa5d5671f470a76a9ca41f699f27b8e63bc0e2fc7f443fe8f39406143b543"
+  },
+  "frames-wan22\\00030.png": {
+    "size": 1190990,
+    "sha256": "40de11bb1550ee4619a4167812ea601d64a0e841bf61a42eec2fd0370859defa"
+  },
+  "frames-wan22\\00031.png": {
+    "size": 1193163,
+    "sha256": "80ec24d29417b294efc978c32fa1f6f748f42ffe9898cb45ee9d117a87f9b141"
+  },
+  "frames-wan22\\00032.png": {
+    "size": 1177573,
+    "sha256": "e1dd16f8ae8ac692208c4bc3a3d26060a3d88f6ea06dbeee1d3d2e953afddec0"
+  },
+  "frames-wan22\\00033.png": {
+    "size": 1216268,
+    "sha256": "453bddba97189864e8c495dcd298f8f25f88910280a4817464a29221996f863e"
+  },
+  "frames-wan22\\00034.png": {
+    "size": 1216741,
+    "sha256": "4451d17ed9cb032c4e036242ba3feddb390ccb85f6bc3a67f894f294923a0cd5"
+  },
+  "frames-wan22\\00035.png": {
+    "size": 1214780,
+    "sha256": "1e205a77d136fd5e923b5cf53cc4f144b6b286e5b036128c9656ffe7d21c07dd"
+  },
+  "frames-wan22\\00036.png": {
+    "size": 1205016,
+    "sha256": "bb8c30d8086b2323368637eb152f9bfbb20b002394ede5a57a11b388b4b21e5a"
+  },
+  "frames-wan22\\00037.png": {
+    "size": 1233947,
+    "sha256": "f2d81ba379abf0bd5ea65691aa8788481ddab269109ab9eb9836fa45e6cf380a"
+  },
+  "frames-wan22\\00038.png": {
+    "size": 1233900,
+    "sha256": "383293bfe209068c77519b54338343cb1b3e41321ab0355de39a72e57fc4ca5c"
+  },
+  "frames-wan22\\00039.png": {
+    "size": 1226300,
+    "sha256": "af4255387cbd0fe7b9c346de7c547785e553c5f05e49342a951808258a425ea3"
+  },
+  "frames-wan22\\00040.png": {
+    "size": 1212125,
+    "sha256": "8426e22a83e77c980788f8ce43f4598ada155787010b8e2ddf94805071182df7"
+  },
+  "frames-wan22\\00041.png": {
+    "size": 1246384,
+    "sha256": "6424d9de78fc0ddee2739592d6583d34526e1ddf11ba166c5b1b4a01c4eebc9d"
+  },
+  "frames-wan22\\00042.png": {
+    "size": 1244767,
+    "sha256": "5c326b1ea8e2750b39e19b0c2f24e9a0d0bdc3017099dfbfe908ebe76462b664"
+  },
+  "frames-wan22\\00043.png": {
+    "size": 1231251,
+    "sha256": "7ab72ceb75f0c984427629326546c4a1a3d0724f795fcb20ef205d4399caa0a4"
+  },
+  "frames-wan22\\00044.png": {
+    "size": 1212493,
+    "sha256": "5c88ec68a5f470652660fb40245ded678953615a489980d6218ccb02013946f0"
+  },
+  "frames-wan22\\00045.png": {
+    "size": 1237897,
+    "sha256": "93846c72d00ee0c55afeb5bad2ff4b6694cd613173f1dbefea1f2bb50adf5537"
+  },
+  "frames-wan22\\00046.png": {
+    "size": 1238960,
+    "sha256": "2ba7d8ef8ec726a4db5c47759004e870f8985c6624e6ce9fd6330d1b9fcc2ef6"
+  },
+  "frames-wan22\\00047.png": {
+    "size": 1226274,
+    "sha256": "536890d2a0a21993f326c2a9ad407ac990578a2a3c7e7eda02565c7b8fc602e1"
+  },
+  "frames-wan22\\00048.png": {
+    "size": 1171289,
+    "sha256": "bce8ff28366d1a38e76f1d9896891ae9ba109a4c319bd3c3d90eb72c161c77d0"
+  },
+  "frames-wan22\\00049.png": {
+    "size": 1162794,
+    "sha256": "b4baf79ef4c815bc286a68cd17a00f2a97f3f04dff4f4260ea919980f8845b65"
+  },
+  "frames-wan22\\00050.png": {
+    "size": 1169276,
+    "sha256": "1b7b7dc76415695e17a203c4890b6e08236184caba52f1d50228dd754406a14e"
+  },
+  "frames-wan22\\00051.png": {
+    "size": 1153501,
+    "sha256": "746fdc1ed14c5a132a8067d90886241b3252cfd1b2cf781a86e57a662884cb88"
+  },
+  "frames-wan22\\00052.png": {
+    "size": 1142288,
+    "sha256": "2ffc64ce7adee6d6928eaa2806fe1d50d58f19ea61e13e7d2b2d4a9ef1e24d2c"
+  },
+  "frames-wan22\\00053.png": {
+    "size": 1183418,
+    "sha256": "cf5cb49c2e2f18a157afcc530ccde43398e046aa21b302c9347f7acdc39210c8"
+  },
+  "frames-wan22\\00054.png": {
+    "size": 1197429,
+    "sha256": "70c85d56078697e0f985bc764c8cb28a697e4687aca35f3a3cffcb9fedb562c7"
+  },
+  "frames-wan22\\00055.png": {
+    "size": 1201766,
+    "sha256": "68771891b5263f5757d4c12dc9f1d47c4f4132d567d914dd2f1931cc46eade26"
+  },
+  "frames-wan22\\00056.png": {
+    "size": 1188153,
+    "sha256": "778695c32c51dde6f432da2e624726071c70b32962f802298508497465c1e477"
+  },
+  "frames-wan22\\00057.png": {
+    "size": 1229644,
+    "sha256": "b139dae8aa26793a2d9976c926b3397e6c045fa71939a9078b5f427b5703d0ee"
+  },
+  "frames-wan22\\00058.png": {
+    "size": 1233916,
+    "sha256": "ca21c9c98d87888e7b0d1140c5ecba17deabf4a317be07eaf9381939cd647264"
+  },
+  "frames-wan22\\00059.png": {
+    "size": 1220508,
+    "sha256": "8bc938861eaff3282b9b9de289cbb1835b45376f2739497c7964cbd913a2219c"
+  },
+  "frames-wan22\\00060.png": {
+    "size": 1204271,
+    "sha256": "6631570abfed4abbac5c30dbee46ad42b2b608b28bec753ea4f7dd046b840ddb"
+  },
+  "frames-wan22\\00061.png": {
+    "size": 1241406,
+    "sha256": "c84711f9437c367864794fa94423adfee51d8085688716e23f3bfe3c605cf4a3"
+  },
+  "frames-wan22\\00062.png": {
+    "size": 1248480,
+    "sha256": "eb47d0bd0742c396789f8086f3257624abf7bb40efdae783d6a9d32431903887"
+  },
+  "frames-wan22\\00063.png": {
+    "size": 1237472,
+    "sha256": "ca3ea288549190ab4450de8be17308670fd30801bce634678076548fed578d25"
+  },
+  "frames-wan22\\00064.png": {
+    "size": 1214977,
+    "sha256": "9ea10912884b174f56071aa94b37d7ac3b441f0e772f458702f282f7c6f82d61"
+  },
+  "frames-wan22\\00065.png": {
+    "size": 1252307,
+    "sha256": "9441e3659898508efc432127004e7207e899a88489fe68492a8b4863976ba8e7"
+  },
+  "frames-wan22\\00066.png": {
+    "size": 1255961,
+    "sha256": "a093d4e7a0945c7244db7bf630c35a2f81f5de1ff4146338314e4ffe15e74d82"
+  },
+  "frames-wan22\\00067.png": {
+    "size": 1241320,
+    "sha256": "7a1ba51ae1941218a00cd858ebe0a6c7f6c0b25665e0266809709d00c2eb3fe8"
+  },
+  "frames-wan22\\00068.png": {
+    "size": 1214692,
+    "sha256": "179179972b00f13376d35d6f3a8bd2ad2b493ac11f33351c50630231b3299949"
+  },
+  "frames-wan22\\00069.png": {
+    "size": 1244271,
+    "sha256": "9e2ebac365a732bbb4d7e3e19075b8021df3a696d01febad7d33cfb33ec7e0a6"
+  },
+  "frames-wan22\\00070.png": {
+    "size": 1245134,
+    "sha256": "448ac220304845c13c503d203c53fc10a042ac1f8f4124047141e9003ff469d5"
+  },
+  "frames-wan22\\00071.png": {
+    "size": 1234806,
+    "sha256": "e452e4ca7d7b0068c1ef1c6d61f2eb9d7c381edc62b7c181cadf811a03c768b7"
+  },
+  "frames-wan22\\00072.png": {
+    "size": 1210388,
+    "sha256": "ae7f369ff03bd0fbcee616497d1608d262985e0480ac68cc01a2b669b80b6e9e"
+  }
+}

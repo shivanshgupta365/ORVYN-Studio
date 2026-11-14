@@ -1,0 +1,13 @@
+{
+  "source": "https://github.com/ace-step/ACE-Step-1.5/blob/main/LICENSE",
+  "blob_sha": "600451d484a555c1273baa2602f32a37fdd0d0ab",
+  "license": {
+    "key": "mit",
+    "name": "MIT License",
+    "spdx_id": "MIT",
+    "url": "https://api.github.com/licenses/mit",
+    "node_id": "MDc6TGljZW5zZTEz"
+  },
+  "model_revision": "19671f406d603126926c1b7e2adc169acbcade22",
+  "model_license_metadata": "mit"
+}

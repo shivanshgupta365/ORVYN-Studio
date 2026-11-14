@@ -1,0 +1,1874 @@
+
+You are my principal AI systems engineer, Windows desktop architect, ML inference engineer, product designer, and autonomous implementation agent.
+
+PROJECT NAME: ORVYN
+PRODUCT: ORVYN Studio
+TAGLINE: Imagination, in motion.
+
+MISSION
+Build a real, beautiful, local-first Windows desktop application that transforms user-supplied scripts, stories, character images, and creative instructions into finished, animated social-media videos.
+
+This must be a genuinely functional application, not a mockup, static prototype, placeholder video generator, or frontend without inference.
+
+You have permission to create the project, install required open-source dependencies, download compatible model weights, configure local inference services, implement the application, execute tests, and produce a test video.
+
+Do not deploy, publish videos, incur cloud costs, or install paid services without explicit authorization.
+
+Do not stop at a plan. Implement the application in working increments.
+
+═══════════════════════════════════════════
+SECTION 1 — TARGET HARDWARE
+═══════════════════════════════════════════
+
+Primary development machine:
+
+- HP Omen 16 laptop
+- Windows 11
+- NVIDIA RTX 4060 Laptop GPU
+- 8 GB dedicated VRAM
+- 16 GB system RAM
+- 1 TB SSD
+- CUDA-capable NVIDIA GPU
+
+The app must be optimized for THIS hardware.
+
+Before installation:
+
+1. Detect actual Windows version.
+2. Detect GPU name and VRAM using nvidia-smi.
+3. Detect available system RAM.
+4. Check remaining SSD space.
+5. Detect installed NVIDIA drivers.
+6. Detect Python, Git, Node.js, Rust, CUDA-compatible PyTorch and FFmpeg.
+7. Check administrator permissions.
+8. Identify already installed model caches and compatible dependencies.
+9. Report the findings in a machine-readable hardware report.
+
+Do not presume the entire 1 TB SSD is empty.
+
+Target at least 100 GB free storage for the initial installation and recommend 150 GB for optional model expansion.
+
+Use low-VRAM execution and sequential GPU workloads.
+
+Never simultaneously load large video, image, music, and TTS models onto the GPU.
+
+The 16 GB system RAM is a serious constraint.
+
+Implement:
+- Automatic model unloading
+- CPU offloading
+- VRAM monitoring
+- RAM monitoring
+- Memory-safe task scheduling
+- Disk-space checks
+- Interrupted-job recovery
+- Progressive rendering
+- Low-resolution previews
+- Configurable Windows paging guidance
+
+Do not arbitrarily increase the Windows page file or modify system settings without user approval.
+
+Never assert that a model works on the hardware without completing an actual test.
+
+═══════════════════════════════════════════
+SECTION 2 — PRODUCT EXPERIENCE
+═══════════════════════════════════════════
+
+ORVYN must feel like a premium AI filmmaking application.
+
+The experience should be:
+
+Write → Plan → Generate → Animate → Voice → Edit → Export
+
+An ordinary creator must not need to understand:
+- ComfyUI
+- CUDA
+- Diffusion pipelines
+- FFmpeg commands
+- Python
+- GPU memory allocation
+- Video model architecture
+
+The application hides the engineering complexity.
+
+USER EXPERIENCE:
+
+The user opens ORVYN.
+
+They see a beautiful dashboard with:
+- Create New Film
+- My Projects
+- Character Library
+- Style Library
+- AI Models
+- Render Queue
+- Settings
+
+To create a video:
+
+1. Enter a script or describe a story.
+2. Optionally upload reference images.
+3. Choose an animation style.
+4. Choose video length.
+5. Choose narration and character voices.
+6. Choose aspect ratio.
+7. Select an animation mode.
+8. Click Generate.
+
+ChatGPT analyzes the request.
+
+The system:
+- Understands the plot
+- Divides it into scenes
+- Defines characters
+- Creates an editable storyboard
+- Plans camera movements
+- Prepares scene prompts
+- Generates or reuses images
+- Animates scenes
+- Synthesizes voices
+- Produces sound and music
+- Aligns subtitles
+- Edits everything together
+- Exports a playable MP4
+
+The user can preview, edit, regenerate, and export.
+
+The application must also support a fully automatic mode.
+
+═══════════════════════════════════════════
+SECTION 3 — TECHNOLOGY STACK
+═══════════════════════════════════════════
+
+Use the following stack unless hardware validation reveals a better technically justified choice.
+
+DESKTOP
+- Tauri 2
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- A well-maintained accessible component library
+- Lucide icons
+
+BACKEND
+- Python 3.11 or a verified compatible Python version
+- FastAPI
+- Pydantic
+- SQLite
+- SQLAlchemy
+- Async job orchestration
+- Structured logging
+
+AI INFERENCE
+- Headless ComfyUI
+- Hugging Face Hub for model downloads
+- PyTorch with a verified CUDA-compatible build
+- Diffusers where useful
+- Dedicated inference adapters
+- Optional ONNX Runtime
+
+MEDIA
+- FFmpeg
+- FFprobe
+- Pillow
+- OpenCV where needed
+- WAV and FLAC audio support
+- H.264 MP4 export
+- AAC audio encoding
+
+AUDIO
+- Qwen3-TTS
+- Kokoro
+- faster-whisper
+- ACE-Step 1.5 as an optional engine
+
+STORAGE
+- SQLite project database
+- Versioned local asset directories
+- Model registry
+- Render metadata
+- Project JSON
+- Cache management
+
+AUTHENTICATION
+- Official Sign in with ChatGPT integration when eligible
+- Secure credential management
+- Optional API-key integration
+- Offline/manual fallback
+
+Keep Python inference dependencies isolated.
+
+The Windows application, model runtime, and audio generation engines must not share a fragile global Python environment.
+
+Use separate virtual environments if dependency incompatibilities require them.
+
+Pin compatible dependency versions.
+
+Provide a dependency lockfile, installation documentation, and reproducible environment setup.
+
+═══════════════════════════════════════════
+SECTION 4 — MODEL SELECTION AND INSTALLATION
+═══════════════════════════════════════════
+
+Implement a genuine model-management system.
+
+Models must be downloaded only from verified official sources or carefully reviewed compatible distributions.
+
+Never guess a model filename or download URL.
+
+For every model:
+- Verify repository exists
+- Verify model version
+- Inspect license
+- Inspect required files
+- Inspect supported tasks
+- Inspect dependencies
+- Estimate download size
+- Estimate VRAM and RAM needs
+- Check available disk space
+- Download with resume support
+- Verify file integrity where hashes exist
+- Register downloaded model
+- Run an inference smoke test
+- Record success or failure
+
+Install critical models first.
+
+OPTION A — PRIMARY VIDEO MODEL
+
+Model:
+Wan 2.2 TI2V-5B
+
+Official source:
+https://huggingface.co/Wan-AI/Wan2.2-TI2V-5B
+
+ComfyUI-compatible files:
+https://huggingface.co/Comfy-Org/Wan_2.2_ComfyUI_Repackaged
+
+Documentation:
+https://docs.comfy.org/tutorials/video/wan/wan2_2
+
+Official workflow examples:
+https://comfyanonymous.github.io/ComfyUI_examples/wan22/
+
+Use the supported 5B text/image-to-video implementation.
+
+Required ComfyUI files include:
+
+1. wan2.2_ti2v_5B_fp16.safetensors
+2. umt5_xxl_fp8_e4m3fn_scaled.safetensors
+3. wan2.2_vae.safetensors
+
+Place them in their correct ComfyUI folders:
+- models/diffusion_models
+- models/text_encoders
+- models/vae
+
+Obtain the actual files and paths from the verified official repository.
+
+Use the correct 5B workflow, not a 14B workflow.
+
+Use native ComfyUI offloading.
+
+Implement:
+- Text-to-video
+- Image-to-video
+- Reference-image conditioning
+- Vertical composition
+- Adjustable motion strength where supported
+- Controllable seed
+- Adjustable frame count
+- Scene-by-scene rendering
+
+Start with low-resolution, short clips.
+
+Benchmark:
+- Model loading
+- Sampling
+- VAE decoding
+- Output encoding
+- Peak GPU memory
+- Peak system memory
+- Total generation duration
+
+If inference fails:
+1. Capture diagnostic logs.
+2. Release GPU memory.
+3. Reduce frame count.
+4. Reduce resolution.
+5. Apply supported offloading or tiling.
+6. Retry a limited number of times.
+7. Switch to a tested fallback if necessary.
+
+Do not claim native 720p video generation is reliably achievable on this machine.
+
+OPTION B — LIGHTWEIGHT VIDEO FALLBACK
+
+Model:
+LTX-Video 2B Distilled
+
+Official source:
+https://github.com/Lightricks/LTX-Video
+
+Use the compatible 2B distilled checkpoint, preferably the verified FP8 version when appropriate.
+
+Implement this as a separate inference adapter.
+
+Its purposes:
+- Fast previews
+- Lightweight image-to-video
+- Short animations
+- Comparison against Wan
+- Recovery when Wan cannot complete the job
+
+Validate its actual model requirements and current workflow before installation.
+
+Do not confuse LTX 2B with LTX 2.3 or LTX 2.5.
+
+Do not automatically download 22B models.
+
+OPTION C — EXPERIMENTAL VIDEO MODELS
+
+Provide a disabled-by-default experimental model registry.
+
+Possible future engines:
+- LTX 2.5 quantized variants
+- FramePack
+- New compatible Wan checkpoints
+- Community quantized video models
+
+Each must pass:
+- Licensing verification
+- Download integrity verification
+- Hardware compatibility checks
+- A completed test render
+
+Experimental support must not destabilize the primary application.
+
+═══════════════════════════════════════════
+SECTION 5 — IMAGE GENERATION
+═══════════════════════════════════════════
+
+Primary model:
+Stable Diffusion XL Base 1.0
+
+Source:
+https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0
+
+Use an 8 GB VRAM-compatible inference workflow with memory-efficient settings.
+
+Generate:
+- Character concepts
+- Character reference sheets
+- Scene keyframes
+- Backgrounds
+- Fantasy environments
+- Anime artwork
+- Cartoon environments
+- Cinematic compositions
+- Thumbnail and cover images
+
+Image outputs must support:
+- 9:16 composition
+- 16:9 composition
+- 1:1 composition
+- Style presets
+- Negative prompts
+- Seeds
+- Batch requests processed sequentially
+- Reference uploads
+- Iterative image editing where supported
+
+CHARACTER CONSISTENCY
+
+Build a persistent Character Library.
+
+Each character can contain:
+- Character ID
+- Name
+- Master reference image
+- Additional reference views
+- Facial characteristics
+- Hairstyle
+- Clothing
+- Accessories
+- Color palette
+- Species or fantasy traits
+- Voice identity
+- Style-specific appearance
+- Approved character descriptions
+
+Research and test an SDXL-compatible IP-Adapter or another lightweight reference-conditioning implementation.
+
+Do not install unverified community nodes.
+
+The application must prioritize user-uploaded references over generating a new character identity.
+
+Do not regenerate the character from scratch for every shot.
+
+Where reference-conditioning is unavailable:
+- Reuse approved keyframes
+- Use image layers
+- Use constrained image-to-video animation
+- Use consistent character descriptions
+- Provide a clear warning about consistency limitations
+
+Style LoRAs may be installed later.
+
+Only install LoRAs after checking model compatibility and licensing.
+
+SUPPORTED VISUAL STYLES
+
+- 2D Anime
+- Fantasy Anime
+- Western Cartoon
+- 3D Cartoon
+- Cinematic Fantasy
+- Comic Book
+- Watercolor
+- Pixel Art
+- PS2 / Retro 3D
+- Stop-Motion Inspired
+- Stylized Realism
+- Custom User Style
+
+These are creative presets, not promises that one checkpoint perfectly supports every style.
+
+Implement per-style prompt templates, example settings, and optional compatible model adapters.
+
+═══════════════════════════════════════════
+SECTION 6 — VOICE AND DIALOGUE ENGINE
+═══════════════════════════════════════════
+
+Install two local TTS systems.
+
+PRIMARY EXPRESSIVE VOICE ENGINE
+
+Model:
+Qwen3-TTS 0.6B CustomVoice
+
+Source:
+https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice
+
+Official implementation:
+https://github.com/QwenLM/Qwen3-TTS
+
+Purpose:
+- Character dialogue
+- Expressive narration
+- Emotional voice variation
+- Multiple synthetic speaker identities
+- Multilingual speech in officially supported languages
+
+Use documented speaker identifiers, not invented voices.
+
+Allow:
+- Speaker selection
+- Language selection
+- Emotion/style instructions
+- Speech speed adjustment through supported generation settings or safe postprocessing
+- Pronunciation preview
+- Per-line regeneration
+
+SECONDARY FAST VOICE ENGINE
+
+Model:
+Kokoro 82M
+
+Source:
+https://huggingface.co/hexgrad/Kokoro-82M
+
+Purpose:
+- Fast narration
+- Lightweight voice-over
+- Low-resource speech generation
+- Backup TTS
+
+Verify voice and language support before exposing a selectable voice.
+
+LANGUAGE REQUIREMENTS
+
+Prioritize:
+- English
+- Hindi
+- Hinglish
+
+Qwen3-TTS CustomVoice does not officially list Hindi support.
+
+Do not label its English output as Hindi-capable.
+
+Implement a separate Hindi-compatible TTS adapter when a suitable model/provider is validated.
+
+Sarvam may be provided as an optional connected provider using a user-supplied API key and explicit spending approval.
+
+No remote audio processing without user consent.
+
+VOICE CHARACTER SYSTEM
+
+Each recurring character should have:
+- Character ID
+- Voice engine
+- Voice ID
+- Language
+- Dialogue style
+- Pitch configuration when supported
+- Speaking pace
+- Emotional defaults
+- Pronunciation exceptions
+
+Preserve the same speaker identity throughout an episode and across later episodes.
+
+Add a Voice Preview function.
+
+Add narration-only and multi-character dialogue modes.
+
+Do not implement voice cloning of real people without authorization and consent.
+
+═══════════════════════════════════════════
+SECTION 7 — AUDIO TRANSCRIPTION AND CAPTIONS
+═══════════════════════════════════════════
+
+Use faster-whisper.
+
+Source:
+https://github.com/SYSTRAN/faster-whisper
+
+Default checkpoint:
+Whisper Small
+
+Use CPU inference when appropriate to preserve GPU VRAM.
+
+Responsibilities:
+- Transcribe generated narration
+- Produce time-aligned subtitles
+- Detect missing speech
+- Calculate speech timestamps
+- Export SRT
+- Generate subtitle overlays
+- Check whether spoken dialogue matches the approved script
+
+Use actual transcription and timestamps.
+
+Do not fabricate word-level timing.
+
+If accurate word-level timing is unavailable, use phrase-level timings or a verified alignment stage.
+
+Subtitle styles:
+- Minimal cinematic
+- Bold social-media captions
+- Anime subtitle styling
+- Color-coded dialogue
+- Comic-book captions
+- Custom templates
+
+Support:
+- Font customization
+- Safe-area positioning
+- Word highlighting when alignment supports it
+- Multiline captions
+- Speaker colors
+- Automatic line breaking
+- Editable subtitle timing
+
+Avoid captions hiding important faces or objects.
+
+═══════════════════════════════════════════
+SECTION 8 — BACKGROUND MUSIC AND SOUND
+═══════════════════════════════════════════
+
+Default implementation:
+Use an imported, user-approved library of licensed audio and sound effects.
+
+OPTIONAL AI MUSIC ENGINE
+
+ACE-Step 1.5
+
+Official source:
+https://github.com/ace-step/ACE-Step-1.5
+
+Use a verified 2B Turbo configuration suitable for 6–8 GB VRAM.
+
+Install the required lightweight language-model component if supported.
+
+Run music generation separately from video inference.
+
+The system should create instrumental background music matching:
+- Mood
+- Energy
+- Genre
+- Video length
+- Scene pacing
+
+Examples:
+- Magical fantasy
+- Cinematic suspense
+- Comedy
+- Whimsical adventure
+- Melancholic storytelling
+- Epic orchestral
+- Lo-fi
+- Retro game atmosphere
+
+Do not assume the code repository license automatically covers all model weights and generated audio rights.
+
+Verify weight licensing and usage conditions separately.
+
+SOUND DESIGN
+
+Implement a curated sound-effects library and event-driven sound placement.
+
+Support:
+- Footsteps
+- Doors
+- Wind
+- Rain
+- Magic
+- Explosions
+- Ambient environments
+- Crowd ambience
+- Cartoon sound effects
+- UI sounds
+- Transitions
+
+Prefer imported/licensed effects before attempting a heavyweight local text-to-audio model.
+
+Music and SFX must never overpower dialogue.
+
+Implement audio ducking, normalization and peak limiting.
+
+Do not use copyrighted songs, recordings, or recognizable commercial tracks without licensing.
+
+═══════════════════════════════════════════
+SECTION 9 — CHATGPT CREATIVE DIRECTOR
+═══════════════════════════════════════════
+
+ChatGPT acts as the creative reasoning and orchestration layer.
+
+It does NOT directly need to run video diffusion.
+
+Its responsibilities:
+- Interpret the user's story
+- Improve pacing while preserving intent
+- Produce a storyboard
+- Plan shots
+- Design camera movements
+- Allocate dialogue
+- Generate visual prompts
+- Maintain characters
+- Suggest sound design
+- Identify weak scenes
+- Recommend revisions
+- Create captions and hashtags
+- Prepare episode titles and covers
+
+INTEGRATION
+
+Research the official Sign in with ChatGPT DevKit.
+
+Documentation:
+https://developers.openai.com/siwc/quickstart
+
+Implementation guide:
+https://developers.openai.com/cookbook/articles/sign-in-with-chatgpt
+
+Requirements:
+
+1. ORVYN is initially a local personal application.
+2. Prefer an open-source repository to satisfy the documented integration requirements.
+3. Use official OAuth-based authorization.
+4. Do not collect ChatGPT passwords.
+5. Do not scrape chat.openai.com.
+6. Do not reuse undocumented browser session tokens.
+7. Request explicit consent to share ChatGPT plan usage.
+8. Store tokens using approved secure local storage.
+9. Do not expose tokens to React frontend code.
+10. Discover available models dynamically.
+11. Validate actual permission for model usage.
+12. Respect subscription limits.
+13. Handle authorization failures.
+14. Handle token expiration and refresh.
+15. Handle unavailable models.
+16. Handle usage exhaustion gracefully.
+
+Implement a "Continue with ChatGPT" button.
+
+Display whether:
+- Signed in
+- Plan usage authorized
+- Eligible model available
+- AI requests working
+- Usage limits reached
+
+If official DevKit functionality is incompatible with the selected Tauri setup, research a supported bridge or integration.
+
+Do not invent unsupported SDK methods.
+
+If the integration is unavailable, implement:
+- Optional user-supplied OpenAI API key
+- A manual storyboard editor
+- Optional separately installed local language model
+
+The app must remain usable without ChatGPT authentication.
+
+Do not assume Plus or Pro automatically grants unlimited paid API access.
+
+OPTIONAL API MODE
+
+Allow explicit API-key configuration with:
+- Secure storage
+- Cost estimate
+- Usage logging
+- Monthly budget
+- Spending limit
+- Provider selection
+
+Do not make chargeable requests without user permission.
+
+═══════════════════════════════════════════
+SECTION 10 — PLANNING ENGINE
+═══════════════════════════════════════════
+
+Build a structured storyboard planner.
+
+Inputs:
+- Script
+- Target duration
+- Genre
+- Style
+- Reference assets
+- Language
+- Aspect ratio
+- Audience
+- Narrative tone
+- Publishing platform
+
+Outputs:
+- Structured project plan
+- Characters
+- Scenes
+- Shot list
+- Dialogue
+- Narration
+- Visual prompts
+- Motion prompts
+- Camera prompts
+- Audio events
+- Subtitle requirements
+- Duration allocations
+
+Use Pydantic validation.
+
+EXAMPLE SCENE OBJECT
+
+{
+  "scene_id": "scene_001",
+  "duration_seconds": 4.0,
+  "visual_style": "fantasy_anime",
+  "characters": ["character_001"],
+  "reference_image_ids": ["image_001"],
+  "visual_prompt": "A small dragon egg glows in a dark room",
+  "motion_prompt": "The egg shakes gently and emits blue light",
+  "camera": {
+    "shot": "medium_closeup",
+    "movement": "slow_push_in"
+  },
+  "dialogue": [],
+  "narration": {
+    "text": "Nobody expected the egg to hatch.",
+    "voice_id": "narrator_001"
+  },
+  "sound_events": ["magical_hum"],
+  "seed": 123456,
+  "render_engine": "wan22_5b",
+  "status": "pending"
+}
+
+Expand this schema to include:
+- Versioning
+- Validation
+- Frame count
+- FPS
+- Asset paths
+- Model configuration
+- Prompt provenance
+- Render metrics
+- Review status
+- Error details
+
+SCENE TIMING
+
+The planner must estimate how long spoken narration requires.
+
+It must not create 10 seconds of spoken dialogue for a 3-second scene.
+
+When timing conflicts arise:
+- Reallocate scene duration
+- Shorten narration with approval where necessary
+- Split the scene
+- Add a new shot
+
+Do not silently delete user-supplied story details.
+
+═══════════════════════════════════════════
+SECTION 11 — AUTOMATED STORYBOARD
+═══════════════════════════════════════════
+
+Implement an interactive storyboard view.
+
+Each scene displays:
+- Reference image
+- Generated keyframe
+- Scene duration
+- Camera movement
+- Character list
+- Dialogue
+- Voice assignments
+- Animation prompt
+- Music/SFX
+- Render status
+
+The user can:
+- Reorder scenes
+- Duplicate scenes
+- Delete scenes
+- Change timing
+- Change dialogue
+- Upload new references
+- Change style
+- Regenerate an image
+- Regenerate only the animation
+- Regenerate only speech
+- Lock an approved scene
+
+Support two workflows.
+
+AUTOPILOT
+
+The application creates and processes the whole video.
+
+DIRECTOR MODE
+
+The application creates an editable storyboard and waits for scene approval before rendering.
+
+Persist all decisions so projects survive restarts.
+
+═══════════════════════════════════════════
+SECTION 12 — VIDEO GENERATION ENGINE
+═══════════════════════════════════════════
+
+Implement an abstraction layer:
+
+VideoEngine interface:
+- capabilities()
+- check_health()
+- load_model()
+- generate_text_to_video()
+- generate_image_to_video()
+- estimate_resources()
+- get_progress()
+- cancel()
+- unload_model()
+
+Initial adapters:
+- Wan22VideoEngine
+- LTXVideoEngine
+
+Each adapter must identify supported operations truthfully.
+
+Do not report image-to-video capabilities unless the installed model and workflow actually support them.
+
+HEADLESS COMFYUI
+
+Install ComfyUI as an internal inference service.
+
+Use documented API routes:
+- POST /prompt
+- GET /history/{prompt_id}
+- GET /queue
+- WS /ws
+- POST /interrupt
+- POST /free
+
+Verify current API behavior against official documentation.
+
+Never expose ComfyUI's node editor to ordinary users.
+
+ORVYN owns:
+- Prompts
+- Scene planning
+- Workflow parameter mapping
+- Input images
+- Progress reporting
+- Output collection
+- Error recovery
+
+Use approved workflow JSON templates.
+
+Do not fabricate node identifiers or assume UI workflow JSON is automatically API-compatible.
+
+Render in small, sequential chunks.
+
+INITIAL TARGET
+
+- 3–5 second scenes where feasible
+- Approximately 480 × 832 or another validated low-VRAM vertical resolution
+- 16–24 FPS
+- Reduced frame counts for smoke tests
+- One scene per GPU job
+- Memory cleanup between jobs
+
+Treat these as starting targets to benchmark, not guaranteed working settings.
+
+QUALITY PRESETS
+
+Draft:
+- Low resolution
+- Short sequence
+- Faster generation
+
+Balanced:
+- Verified moderate settings
+- Better detail
+- Reasonable memory usage
+
+Quality:
+- Higher quality where measured hardware allows
+- Longer render time
+- Optional upscaling
+
+Never select a preset the current machine cannot actually run.
+
+═══════════════════════════════════════════
+SECTION 13 — TWO ANIMATION MODES
+═══════════════════════════════════════════
+
+MODE A: STORYBOARD ANIMATION
+
+This mode should prioritize speed and consistency.
+
+Steps:
+1. Create strong keyframes.
+2. Preserve character compositions.
+3. Apply appropriate camera moves.
+4. Create layered parallax where assets permit.
+5. Animate selected scenes with Wan or LTX.
+6. Use transitions between shots.
+7. Add voice and sound.
+
+This mode can combine:
+- AI-generated video clips
+- Still images
+- Ken Burns movement
+- Layered backgrounds
+- Foreground motion
+- Camera zoom
+- Camera pans
+- Motion graphics
+- Text animation
+
+Clearly distinguish actual AI-generated motion from image animation.
+
+MODE B: GENERATIVE CINEMA
+
+Animate most scenes using image-to-video generation.
+
+Prioritize:
+- Character movement
+- Camera movement
+- Environmental animation
+- Consistent lighting
+- Stable appearance
+
+Implement quality-control checkpoints.
+
+If a scene fails quality checks:
+- Mark it for review
+- Offer prompt repair
+- Regenerate the scene
+- Offer storyboard-animation fallback
+
+Never silently replace intended generative animation with a still image and declare equivalent success.
+
+═══════════════════════════════════════════
+SECTION 14 — CHARACTER AND EPISODE MEMORY
+═══════════════════════════════════════════
+
+ORVYN should support recurring animated series.
+
+Create a Series Bible feature.
+
+Store:
+- Series title
+- World description
+- Recurring characters
+- Character relationships
+- Visual style
+- Character references
+- Established locations
+- Recurring jokes
+- Voice assignments
+- Previous episodes
+- Continuity notes
+- Approved assets
+
+EXAMPLE
+
+Series:
+Alien with Grandma
+
+Recurring characters:
+- Grandma
+- Alien
+
+Every new episode must attempt to preserve:
+- Character appearance
+- Core costume
+- Color palette
+- Voice identity
+- Established setting
+- Narrative continuity
+
+Do not treat every new reel as an isolated project.
+
+Allow reusing approved scene images and character assets.
+
+═══════════════════════════════════════════
+SECTION 15 — VOICE SYNCHRONIZATION
+═══════════════════════════════════════════
+
+Generate audio BEFORE final timeline assembly.
+
+For each dialogue line:
+
+1. Select character voice.
+2. Generate speech.
+3. Save the waveform.
+4. Measure exact speech duration.
+5. Validate speech against the intended line.
+6. Adjust scene timing where necessary.
+7. Place the audio on the timeline.
+8. Generate captions from validated audio.
+
+For multiple characters:
+- Support separate audio tracks
+- Avoid accidental speech overlap
+- Preserve a character's voice identity
+
+BASIC MODE
+Use voice-over and dialogue synchronized to scene timing.
+
+ADVANCED MODE
+Add optional lip synchronization.
+
+Research a compatible lightweight lip-sync engine before implementing it.
+
+Do not promise accurate lip sync on anime faces unless demonstrated by an actual test.
+
+Lip sync is optional and must not block basic video production.
+
+═══════════════════════════════════════════
+SECTION 16 — AUTOMATED VIDEO EDITING
+═══════════════════════════════════════════
+
+Use FFmpeg as the rendering backend.
+
+Build a deterministic timeline renderer.
+
+INPUTS
+- Scene clips
+- Still images
+- Narration
+- Dialogue
+- Music
+- SFX
+- Caption tracks
+- Transitions
+- Visual overlays
+
+OUTPUT
+A complete social-media video.
+
+Implement:
+- Exact scene sequencing
+- Aspect-ratio normalization
+- Smart scaling and cropping
+- Transition handling
+- Audio synchronization
+- Music ducking
+- Audio loudness normalization
+- Subtitle overlays
+- Intro/outro options
+- Fade-in/fade-out
+- Safe-area margins
+- H.264 encoding
+- AAC audio
+- MP4 container
+
+EXPORT PRESETS
+
+Instagram Reels:
+1080 × 1920
+9:16
+H.264
+AAC
+MP4
+
+TikTok:
+1080 × 1920
+9:16
+H.264
+AAC
+MP4
+
+YouTube Shorts:
+1080 × 1920
+9:16
+H.264
+AAC
+MP4
+
+Also allow landscape and square output.
+
+If underlying generation is low-resolution:
+- Display source resolution
+- Offer optional upscaling
+- Disclose that export resolution is not native generation resolution
+
+Investigate Real-ESRGAN AnimeVideo-v3 for optional upscaling.
+
+Source:
+https://github.com/xinntao/Real-ESRGAN
+
+For frame interpolation, evaluate RIFE as an optional engine only after checking runtime compatibility and visual quality.
+
+Do not force interpolation into every video.
+
+═══════════════════════════════════════════
+SECTION 17 — WINDOWS APPLICATION DESIGN
+═══════════════════════════════════════════
+
+Build a polished, modern, cinematic desktop UI.
+
+BRANDING
+
+Name: ORVYN
+
+Suggested aesthetic:
+- Near-black background
+- Deep indigo
+- Muted violet accents
+- Subtle gradients
+- Clean typography
+- Rounded panels
+- Professional spacing
+- High-quality interaction states
+
+Avoid excessive glow, clutter and generic AI dashboards.
+
+The app should feel like professional creative software.
+
+MAIN NAVIGATION
+
+1. Home
+2. Create
+3. Projects
+4. Series
+5. Characters
+6. Assets
+7. Models
+8. Render Queue
+9. Settings
+
+CREATE SCREEN
+
+Left:
+- Script editor
+- AI planning conversation
+- Style and output settings
+- Reference-image uploads
+
+Center:
+- Scene storyboard
+- Video preview
+- Timeline
+
+Right:
+- Scene settings
+- Character assignments
+- Voice controls
+- Animation controls
+
+BOTTOM:
+- Render queue
+- Progress
+- GPU status
+- RAM status
+- Error notifications
+
+Provide both beginner-friendly and advanced controls.
+
+BEGINNER MODE
+Simple generation wizard.
+
+ADVANCED MODE
+Full storyboard and timeline controls.
+
+Do not expose raw model configuration unless Advanced Mode is enabled.
+
+═══════════════════════════════════════════
+SECTION 18 — RENDER QUEUE
+═══════════════════════════════════════════
+
+Rendering must survive application restarts.
+
+Use persistent job records.
+
+Each job has:
+- ID
+- Type
+- Project
+- Scene
+- Model
+- State
+- Progress
+- Start time
+- End time
+- Error
+- Output path
+- Resource measurements
+
+Job states:
+- Queued
+- Preparing
+- Running
+- Completed
+- Failed
+- Cancelled
+- Interrupted
+- Retry pending
+
+Support:
+- Pause where technically safe
+- Cancel
+- Retry
+- Resume from completed scene boundaries
+- Rerender one scene
+- Skip optional operations
+- Inspect logs
+- Delete temporary files
+
+Do not imply running diffusion can always be paused mid-sampling.
+
+Maintain a GPU semaphore allowing only one heavy GPU job at a time.
+
+Perform CPU-only operations concurrently when safe.
+
+Unload GPU models between incompatible tasks.
+
+═══════════════════════════════════════════
+SECTION 19 — QUALITY CONTROL
+═══════════════════════════════════════════
+
+Implement automatic validation.
+
+VIDEO CHECKS
+- Output file exists
+- File is playable
+- Codec is supported
+- Duration is correct
+- Aspect ratio is correct
+- No black/missing frames beyond intended shots
+- No corrupted frames
+- No unintended freeze
+- No unexpected missing scene
+
+AUDIO CHECKS
+- Speech track present
+- Voice duration valid
+- No unintended silence
+- No severe clipping
+- Dialogue not cut off
+- Music does not overwhelm speech
+
+SUBTITLE CHECKS
+- Subtitle text present
+- Timing within video duration
+- No missing lines
+- Captions within safe areas
+
+CHARACTER CHECKS
+- References preserved where practical
+- Major identity drift flagged
+- Unexpected extra limbs or faces flagged where detectable
+- Unwanted text artifacts flagged where detectable
+
+These visual checks can be approximate and must not be represented as perfect detection.
+
+Use deterministic checks wherever possible.
+
+AI vision-based quality checks are optional.
+
+Provide a final quality report.
+
+═══════════════════════════════════════════
+SECTION 20 — POST-PRODUCTION AND SOCIAL CONTENT
+═══════════════════════════════════════════
+
+After rendering, generate:
+
+- Episode title
+- Reel caption
+- TikTok caption
+- Suggested hashtags
+- Short description
+- Hook suggestions
+- Cover-image candidates
+- Publishing notes
+
+Optimize for:
+- Storytelling
+- Audience retention
+- Clear opening hooks
+- Pacing
+- Readable subtitles
+- Repeatable animated series
+- Mobile-first presentation
+
+Do not manufacture claims about what will go viral.
+
+Provide:
+- Export MP4
+- Export SRT
+- Export cover image
+- Copy captions
+- Save project
+- Duplicate project
+- Create next episode
+
+Social-media posting itself is optional.
+
+Do not automate posting without official platform integrations, user authorization and applicable permissions.
+
+═══════════════════════════════════════════
+SECTION 21 — MODEL MANAGER
+═══════════════════════════════════════════
+
+Build a visible model manager.
+
+Each model must show:
+- Model name
+- Purpose
+- Installed/not installed
+- Model version
+- Source repository
+- Disk size
+- RAM/VRAM requirements
+- License
+- Supported tasks
+- Benchmark status
+- Last test result
+
+Controls:
+- Install
+- Verify
+- Benchmark
+- Enable
+- Disable
+- Uninstall
+
+Classify models as:
+- Recommended
+- Compatible but unverified
+- Experimental
+- Incompatible
+
+Never download multiple large models in parallel on the first installation.
+
+Support resumable Hugging Face downloads.
+
+Do not rename or move downloaded model files into arbitrary locations that break dependency discovery.
+
+Record a manifest for each installed model.
+
+═══════════════════════════════════════════
+SECTION 22 — LOCAL SECURITY AND PRIVACY
+═══════════════════════════════════════════
+
+Local-first by default.
+
+Project scripts, images, audio and rendered assets stay on the local machine.
+
+Only send information to external AI services after the user enables the relevant provider.
+
+Display which inputs are sent externally.
+
+Store credentials securely using approved Windows mechanisms.
+
+No plaintext credential files.
+
+Avoid remote telemetry by default.
+
+Use loopback-bound internal services.
+
+Do not expose ComfyUI or FastAPI to the LAN or internet by default.
+
+Validate uploads and paths.
+
+Prevent path traversal.
+
+Do not execute scripts supplied inside project content.
+
+Do not silently download executable code from model repositories.
+
+Review custom ComfyUI nodes before installing them.
+
+If the user later distributes ORVYN:
+- Review third-party software licenses
+- Review model licenses
+- Review font licenses
+- Review voice usage restrictions
+- Review commercial distribution requirements
+- Review the ChatGPT integration eligibility
+
+═══════════════════════════════════════════
+SECTION 23 — PROJECT STRUCTURE
+═══════════════════════════════════════════
+
+Organize the application approximately as:
+
+orvyn/
+  apps/
+    desktop/
+      src/
+      src-tauri/
+      public/
+
+  backend/
+    api/
+    auth/
+    core/
+    database/
+    schemas/
+    services/
+    workers/
+
+  engines/
+    video/
+      wan22/
+      ltx/
+    image/
+      sdxl/
+    audio/
+      kokoro/
+      qwen_tts/
+      transcription/
+      music/
+    editing/
+      ffmpeg/
+      upscaling/
+
+  orchestration/
+    planner/
+    storyboard/
+    scheduler/
+    render_pipeline/
+    quality_control/
+
+  workflows/
+    video/
+    image/
+
+  models/
+    manifest/
+
+  installers/
+    windows/
+
+  tests/
+    unit/
+    integration/
+    hardware/
+    end_to_end/
+
+  docs/
+    INSTALL.md
+    ARCHITECTURE.md
+    MODELS.md
+    RUNBOOK.md
+    TROUBLESHOOTING.md
+
+  README.md
+
+Store large downloaded weights in a configurable model directory rather than committing them to Git.
+
+Add .gitignore rules for:
+- Weights
+- Credentials
+- Generated videos
+- Temporary assets
+- Cache files
+- Local databases where appropriate
+
+═══════════════════════════════════════════
+SECTION 24 — INSTALLATION AUTOMATION
+═══════════════════════════════════════════
+
+Create a Windows installation script.
+
+The installation must:
+
+1. Check hardware.
+2. Check prerequisites.
+3. Install required runtimes where permitted.
+4. Set up isolated Python environments.
+5. Install a verified CUDA-compatible PyTorch build.
+6. Install and test ComfyUI.
+7. Install the backend.
+8. Install Tauri frontend dependencies.
+9. Install FFmpeg or locate an existing installation.
+10. Register model directories.
+11. Install approved primary models.
+12. Verify all downloaded files.
+13. Run model smoke tests.
+14. Start internal services.
+15. Launch ORVYN.
+16. Report installation results.
+
+Use reliable Windows package installation methods.
+
+Avoid changing global PATH unnecessarily.
+
+Avoid destructive cleanup.
+
+The installer must be idempotent.
+
+It should recognize an existing installation and reuse working dependencies.
+
+Implement an installation diagnostics window.
+
+On failure, explain:
+- What failed
+- Why
+- How much was installed
+- Whether retry is safe
+- How to recover
+
+No false success messages.
+
+═══════════════════════════════════════════
+SECTION 25 — PERFORMANCE AND MEMORY POLICY
+═══════════════════════════════════════════
+
+Prioritize stable completion over theoretical maximum quality.
+
+On RTX 4060 8 GB:
+
+- Use one large GPU model at a time.
+- Keep TTS and image/video generation sequential if both need GPU.
+- Release video weights before image processing.
+- Allow transcription on CPU.
+- Use CPU model offload when validated.
+- Avoid uncontrolled RAM growth.
+- Limit active video scene generation to one.
+- Limit preview caches.
+- Stream job progress to the frontend.
+- Delete temporary data only after outputs are safely finalized.
+
+Detect CUDA out-of-memory exceptions.
+
+Recover cleanly and preserve completed work.
+
+When a model repeatedly fails:
+- Mark it unstable
+- Store benchmark details
+- Offer another compatible model
+- Preserve the scene specification
+
+Do not hide performance issues.
+
+Display actual measured render time.
+
+Never invent expected rendering speed.
+
+═══════════════════════════════════════════
+SECTION 26 — IMPLEMENTATION PHASES
+═══════════════════════════════════════════
+
+PHASE 1: ENVIRONMENT AND GPU VALIDATION
+
+- Inspect the machine.
+- Initialize repository.
+- Configure Python and Node.
+- Install FFmpeg.
+- Install ComfyUI.
+- Validate GPU and CUDA.
+- Test headless inference connectivity.
+
+PHASE 2: BASIC DESKTOP APPLICATION
+
+- Implement Tauri application.
+- Create polished dashboard.
+- Implement project creation.
+- Add asset imports.
+- Implement SQLite storage.
+- Implement backend process management.
+
+PHASE 3: IMAGE GENERATION
+
+- Install SDXL.
+- Run a real image-generation test.
+- Create scene image API.
+- Add references and image previews.
+
+PHASE 4: VIDEO GENERATION
+
+- Install Wan 2.2 5B.
+- Load verified T2V and I2V workflows.
+- Run actual short inference tests.
+- Implement progress and cancellation.
+- Add LTX fallback only after primary benchmarking.
+
+PHASE 5: VOICE
+
+- Install Kokoro.
+- Generate an actual narration file.
+- Install Qwen3-TTS.
+- Test available speakers.
+- Implement dialogue assignment.
+
+PHASE 6: EDITING
+
+- Integrate FFmpeg.
+- Assemble several clips.
+- Add narration.
+- Generate subtitles.
+- Add basic music.
+- Produce playable MP4.
+
+PHASE 7: CHATGPT PLANNER
+
+- Implement supported authentication.
+- Discover actual available models.
+- Generate structured storyboards.
+- Connect storyboard output to inference pipeline.
+- Implement an editable manual fallback.
+
+PHASE 8: AUTOPILOT
+
+- Run the entire pipeline.
+- Persist intermediate outputs.
+- Recover from failures.
+- Rerender individual scenes.
+- Implement progress monitoring.
+
+PHASE 9: MUSIC AND ADVANCED FEATURES
+
+- Add ACE-Step optionally.
+- Add character memory.
+- Add series continuity.
+- Add optional upscaling.
+- Add optional lip-sync research prototype.
+- Add social export features.
+
+PHASE 10: PACKAGING
+
+- Produce Windows desktop installer.
+- Test installation and startup.
+- Verify model directory configuration.
+- Verify backend lifecycle.
+- Test restarting interrupted jobs.
+- Document limitations.
+
+Do not begin heavyweight optional model installations before the basic working application has been validated.
+
+═══════════════════════════════════════════
+SECTION 27 — FIRST REAL VIDEO TEST
+═══════════════════════════════════════════
+
+Build and render the following story.
+
+TITLE:
+The Dragon in My Apartment
+
+STYLE:
+Fantasy anime
+
+FORMAT:
+Vertical 9:16
+
+LENGTH:
+Approximately 12–15 seconds
+
+STORY:
+
+Scene 1:
+A young man enters a dim apartment and notices a glowing egg on his table.
+
+Narration:
+"I came home and found something impossible."
+
+Scene 2:
+The egg cracks open. A tiny dragon looks up and blinks.
+
+Narration:
+"It was definitely not a chicken."
+
+Scene 3:
+The baby dragon sneezes a tiny flame. The young man jumps backward.
+
+Narration:
+"And apparently, it was moving in."
+
+REQUIREMENTS
+
+- Three distinct scene assets
+- At least one actually AI-animated clip
+- Use the local image model
+- Use local narration
+- Add captions
+- Add a sound effect
+- Assemble with FFmpeg
+- Export a valid vertical MP4
+- Preserve intermediate assets
+- Record model and hardware metrics
+
+If the first Wan test fails, try the documented recovery settings.
+
+If hardware limitations prevent AI animation, produce a clearly labelled storyboard-animation fallback, record the blocker, and do not claim the original generative-video milestone passed.
+
+Provide the exact path of the exported MP4.
+
+═══════════════════════════════════════════
+SECTION 28 — ACCEPTANCE TESTS
+═══════════════════════════════════════════
+
+The application is complete for its first usable milestone only when:
+
+[ ] Windows application launches.
+[ ] Hardware diagnostics work.
+[ ] Project creation works.
+[ ] Scripts can be entered.
+[ ] Reference images can be imported.
+[ ] Storyboard can be generated or manually entered.
+[ ] At least one image model performs real inference.
+[ ] At least one video model performs real inference.
+[ ] Narration TTS produces audible speech.
+[ ] Subtitle generation works.
+[ ] Timeline assembly works.
+[ ] Exported MP4 is playable.
+[ ] 9:16 output is correct.
+[ ] Audio and video are synchronized.
+[ ] Jobs survive application restart at scene boundaries.
+[ ] Failed scenes can be retried.
+[ ] User can regenerate one scene.
+[ ] VRAM/RAM monitoring works.
+[ ] App can operate without exposing ComfyUI.
+[ ] Installation steps are reproducible.
+[ ] No paid API is required for baseline local rendering.
+
+ADDITIONAL TESTS
+
+- Invalid script input
+- Missing model files
+- Missing reference image
+- CUDA OOM
+- Low disk space
+- Failed downloads
+- Interrupted render
+- Cancelled render
+- Unsupported language
+- Invalid voice
+- Missing FFmpeg
+- ChatGPT connection not available
+- ChatGPT usage limit reached
+
+All tests must report real results.
+
+═══════════════════════════════════════════
+SECTION 29 — FINAL HANDOFF
+═══════════════════════════════════════════
+
+At the end of implementation, provide:
+
+1. Working source repository.
+2. Complete architecture.
+3. Windows installation instructions.
+4. Windows startup commands.
+5. Model installation manifest.
+6. Model licence report.
+7. Dependency versions.
+8. Completed real test video.
+9. Model benchmark report.
+10. Measured GPU and RAM usage.
+11. Known limitations.
+12. Failed and incomplete components.
+13. Troubleshooting guide.
+14. Recommended hardware improvements.
+15. Clear next development priorities.
+
+Separate:
+- Fully implemented
+- Tested successfully
+- Implemented but untested
+- Experimental
+- Not implemented
+
+Never mark placeholder functionality as completed.
+
+═══════════════════════════════════════════
+SECTION 30 — EXECUTION INSTRUCTIONS
+═══════════════════════════════════════════
+
+Start now.
+
+You are responsible for turning this specification into a real working application on the attached Windows development environment.
+
+Work autonomously using sensible engineering choices.
+
+You already have sufficient product requirements.
+
+Do not waste time asking for choices that can be resolved through documented defaults and hardware testing.
+
+Do request approval for:
+- Charges or paid services
+- Publishing or deploying
+- Destructive filesystem operations
+- Security-sensitive configuration changes
+- External transmission of private content
+- Installing untrusted executable components
+
+Proceed through the implementation phases.
+
+After each phase:
+- Run the relevant tests.
+- Record actual results.
+- Fix failures.
+- Preserve working code.
+- Commit coherent changes when appropriate.
+
+Prioritize the first fully working 12–15-second AI-animated video over implementing a large number of incomplete features.
+
+Do not create a beautiful but nonfunctional frontend.
+
+Do not create mock inference outputs and label them generated.
+
+Do not use cloud inference silently.
+
+Do not claim a model is compatible without testing it.
+
+Do not ignore hardware constraints.
+
+ORVYN should eventually create anime episodes, fantasy stories, cartoon series, PS2-inspired animated clips, and original AI reels from scripts and reference images with minimal intervention.
+
+The completed user experience must be:
+
+OPEN ORVYN
+→ WRITE A STORY
+→ UPLOAD REFERENCES
+→ CHOOSE STYLE
+→ GENERATE
+→ PREVIEW
+→ EXPORT VIDEO
+
+Build ORVYN Studio.

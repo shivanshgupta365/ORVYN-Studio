@@ -1,0 +1,17 @@
+{
+  "status": "inference_passed",
+  "model": "kokoro",
+  "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+  "timestamp": 1794698042.0945525,
+  "metrics": {
+    "engine": "kokoro",
+    "seconds": 28.078924894332886,
+    "duration": 2.525,
+    "peak": 0.35214605927467346,
+    "sample_rate": 24000,
+    "sampled_memory_peaks": {
+      "process_rss_mb": 1324.1,
+      "system_used_gb": 10.72
+    }
+  }
+}

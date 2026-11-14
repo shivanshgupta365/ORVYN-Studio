@@ -1,0 +1,112 @@
+PERSONAL STUDIO
+￼
+Home
+￼
+Create
+￼
+Projects
+￼
+Styles
+￼
+Models
+￼
+Render Queue
+￼
+Local by design
+Your stories stay on this device.
+￼
+Settings
+O
+My workspace
+Personal · on this computer
+Studio
+/
+Models
+Local engine connected
+EARLY ACCESS 0.1
+Captions exported to C:\Users\OMEN\Desktop\ORVYN\exports\The Dragon in My Apartment.srt
+￼
+YOUR LOCAL CREATIVE TOOLKIT
+Models, on your terms.
+Download once. Create locally. Keep every file on your computer.
+￼
+214.75 GB free
+￼
+Installation and inference are tracked separately. A downloaded model is only marked tested after a real generation succeeds.
+￼
+SDXL Base 1.0
+image · 6.94 GB · openrail++
+stabilityai/stable-diffusion-xl-base-1.0
+￼
+Files verified
+Inference: inference passed
+Verify files
+Test inference
+￼
+Wan 2.2 TI2V · 5B
+video · 18.14 GB · apache-2.0
+Comfy-Org/Wan-2.2
+￼
+Files verified
+Inference: inference passed
+Verify files
+Test inference
+￼
+Kokoro · 82M
+speech · 0.33 GB · apache-2.0
+hexgrad/Kokoro-82M
+￼
+Files verified
+Inference: inference passed
+Verify files
+Test inference
+￼
+Whisper Small
+transcription · 0.49 GB · mit
+Systran/faster-whisper-small
+￼
+Files verified
+Inference: inference passed
+Verify files
+Test inference
+￼
+Qwen3-TTS · 0.6B CustomVoice
+speech · 2.50 GB · apache-2.0
+Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice
+￼
+Files verified
+Inference: inference passed
+Verify files
+Test inference
+￼
+LTX-Video · distilled 2B
+optional distilled video · 11.50 GB · LTXV Open Weights 0.X; T5 dependency Apache-2.0
+Lightricks/LTX-Video
+￼
+Files verified
+Inference: inference passed
+Verify files
+Test inference
+￼
+ACE-Step 1.5 · music
+optional music generation · 10.03 GB · Apache-2.0 (Comfy repack); original ACE-Step MIT
+Comfy-Org/ACE-Step-1.5
+￼
+Files verified
+Inference: inference passed
+Verify files
+Test inference
+￼
+Real-ESRGAN · anime detail
+anime upscaling · 0.05 GB · BSD-3-Clause
+https://github.com/xinntao/Real-ESRGAN
+￼
+Files verified
+Inference: inference passed
+Verify files
+Test inference
+Each optional engine needs its own verified files and real inference test. English narration is currently supported.
+LOCAL WORKSPACE
+NVIDIA GeForce RTX 4060 Laptop GPU
+VRAM 0.0 / 8 GB
+RAM 9.29 / 15.71 GB

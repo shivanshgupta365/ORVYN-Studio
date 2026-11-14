@@ -1,0 +1,10 @@
+{
+  "status": "seeded_sampling_passed",
+  "benchmark": "41d5fcee61f34d1e9524b01540c3aa72",
+  "verification": "data/benchmarks/qwen/41d5fcee61f34d1e9524b01540c3aa72/verification.json",
+  "result": "Whisper recognized the exact sentence without the leading filler heard in the earlier transcription.",
+  "rejected_trial": {
+    "id": "2cbd87c12c374995bb1541f17456cf2c",
+    "reason": "Greedy decoding exceeded the expected short speech runtime; stopped and returned to official sampling behavior with a reproducible seed."
+  }
+}

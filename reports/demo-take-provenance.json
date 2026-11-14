@@ -1,0 +1,354 @@
+{
+  "source": "C:\\Users\\OMEN\\Desktop\\ORVYN\\data\\projects\\review-b518e0fab10f4a69b41a59867818eb9a\\scene_3\\753e2f564b4f11d4",
+  "destination": "C:\\Users\\OMEN\\Desktop\\ORVYN\\data\\projects\\7c7d0329ba724444a62a47d494e7174b\\scene_3\\753e2f564b4f11d4",
+  "method": "Real local Wan inference, reviewed in isolation; byte-identical assets reused by the desktop render.",
+  "files": [
+    {
+      "file": "image-metrics.json",
+      "sha256": "2e64933f4b8cfb9aedd8379703dbac2191a26fe7dccf5ca292da8997c52acf2b"
+    },
+    {
+      "file": "keyframe.png",
+      "sha256": "68765cbe2fa3ac3aaae44e3cf8d3755db713b11fb7721b67d8e094c92a1be881"
+    },
+    {
+      "file": "transcript.json",
+      "sha256": "b5ea2afe0b52b9f65a8fa0188ae4f5c0db8a7cde22100d36d0c31302c61c5bc1"
+    },
+    {
+      "file": "transcription.json",
+      "sha256": "d667bab7dfa83753d31ac1b848b5588c5f118d13b3ed60c74eaa1b1ef6d519c0"
+    },
+    {
+      "file": "transcription.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "file": "transcription.request.json",
+      "sha256": "8c448d96e814c272122cc8479e57a39f5bc3634eb3104a0ed908907ba5ac8a85"
+    },
+    {
+      "file": "video-wan22-metrics.json",
+      "sha256": "a46809d4fe76e984cf1ec475d2b136a66a830bcf17900c34c85af81d45a6b29e"
+    },
+    {
+      "file": "voice.log",
+      "sha256": "53d573795637c0dbd2425aa6d842828c8c1abee784949126638505e4a8e74a96"
+    },
+    {
+      "file": "voice.request.json",
+      "sha256": "cd2a2681968bbc17c1426a5baf82b259997a07b5b82043854ed936bd5d3df8d0"
+    },
+    {
+      "file": "voice.wav",
+      "sha256": "3be00acab37c4b08b1f87133cc14fececdf357f4e2da28927526d36680b13ccd"
+    },
+    {
+      "file": "voice.wav.json",
+      "sha256": "62fae267299142b818c696409c3b47f1ecd531d3cf4b486d15a530558a731afd"
+    },
+    {
+      "file": "frames-wan22\\00000.png",
+      "sha256": "604af35d2773635191aea6c11fcf737b218a0cb3933d932abaa76779680f4d3d"
+    },
+    {
+      "file": "frames-wan22\\00001.png",
+      "sha256": "a0f56d3bb96596fe079e788994ca53c801de9a289c5ceda8e06584beab34d594"
+    },
+    {
+      "file": "frames-wan22\\00002.png",
+      "sha256": "4acfe1802d3551f84b1a95d06a21c9e5cfd8f6a6cf68e1fbadcfeb2e87347353"
+    },
+    {
+      "file": "frames-wan22\\00003.png",
+      "sha256": "7cbdf6ad40fbfae40e5fbdbbc67353bf922f0162501c0e5fcab373ed3bbbe690"
+    },
+    {
+      "file": "frames-wan22\\00004.png",
+      "sha256": "8b141f41078354bf0aebd182ac036f83e4d150673fb1a230680dce55d83fd1d8"
+    },
+    {
+      "file": "frames-wan22\\00005.png",
+      "sha256": "11ccf303a6df546f8adf301ce6962337d5487228c54ec111607c3e69b44a8604"
+    },
+    {
+      "file": "frames-wan22\\00006.png",
+      "sha256": "7705167bc3863e611de4582da9c0d123f9cf0370abd7ab8d3d54daddd811171c"
+    },
+    {
+      "file": "frames-wan22\\00007.png",
+      "sha256": "15f24c4bcd8b3e8b0489b243421a61f525c8b3ad659b2d590b9f63f47aba722c"
+    },
+    {
+      "file": "frames-wan22\\00008.png",
+      "sha256": "302975c0f3893d5227531fa8355d9f4d0ae56635b41c9f4c3d289a1bd6946afb"
+    },
+    {
+      "file": "frames-wan22\\00009.png",
+      "sha256": "94609ffdd61367ce9f07c83c175a689eb672130a49e42521c35c8f7db268d437"
+    },
+    {
+      "file": "frames-wan22\\00010.png",
+      "sha256": "abe3650f91f6ffe11b02a839412e6af0e9cf4e69a425235cea3f54305d9950f8"
+    },
+    {
+      "file": "frames-wan22\\00011.png",
+      "sha256": "43d4bcb27b63ad98fd809fdc315a8ca2e4f7d272a3a41e2f56953b09ee804771"
+    },
+    {
+      "file": "frames-wan22\\00012.png",
+      "sha256": "7a34131dfc3fe3bb48505e931eeb8205e852ceea91d138e7f4344aa29459f2d0"
+    },
+    {
+      "file": "frames-wan22\\00013.png",
+      "sha256": "5ffe1af7654fc52a964e0f80dee58efefa5dfbd3cad2af3c7264bd439fc0a190"
+    },
+    {
+      "file": "frames-wan22\\00014.png",
+      "sha256": "48322d79b2f79eb65d706fe61774cf57f04395100240be54149bdbe23cf1a2b8"
+    },
+    {
+      "file": "frames-wan22\\00015.png",
+      "sha256": "38adecebca413295ceb226de6293fba312cbdc80ba9e17875db64add29c881ba"
+    },
+    {
+      "file": "frames-wan22\\00016.png",
+      "sha256": "1cd063ccddd86f690d4ffdaf58331454a1aaafd796cad6041c56fe3d41e432b2"
+    },
+    {
+      "file": "frames-wan22\\00017.png",
+      "sha256": "f98efd006edc2885df8d519391ecb71fa02df93191e4750dbd526020cbf61fb8"
+    },
+    {
+      "file": "frames-wan22\\00018.png",
+      "sha256": "8a7489ce9153de4ff3817e0d7e1d2a25b76277f51dfa708b4ee099aad290d599"
+    },
+    {
+      "file": "frames-wan22\\00019.png",
+      "sha256": "b9ce331fe78858bdf6b2c9551377fe3aa1b342b8433e41e36d481e1c4af256bc"
+    },
+    {
+      "file": "frames-wan22\\00020.png",
+      "sha256": "648d7e4943dd373fe72de8cf152f1562673250291a415325d22488c7b3c2ad73"
+    },
+    {
+      "file": "frames-wan22\\00021.png",
+      "sha256": "06ab62acdb52b05d7048d2141137013b89087dde1eb6a72866530784f3cb6f85"
+    },
+    {
+      "file": "frames-wan22\\00022.png",
+      "sha256": "2dac9e9095b60e61d4655d4caf96527798a33be513663efe5366163afebb41ed"
+    },
+    {
+      "file": "frames-wan22\\00023.png",
+      "sha256": "4e605ae2034cdf2ff8731a05f187d43c79c675b5ddf9f7a07a25d8ce7b45449b"
+    },
+    {
+      "file": "frames-wan22\\00024.png",
+      "sha256": "a954eb020df8bd0595615fea58cc217970eeffeacd7ed5c62a471fd9f15e43e7"
+    },
+    {
+      "file": "frames-wan22\\00025.png",
+      "sha256": "d5b6c356f91313abaac3f43d6243958e4a5c00d8f7d323895a0c10e27be19828"
+    },
+    {
+      "file": "frames-wan22\\00026.png",
+      "sha256": "6ee17b3de9709ff5657477bcdf1587344cee26ca962e3c896e6381d1d07469be"
+    },
+    {
+      "file": "frames-wan22\\00027.png",
+      "sha256": "a90a58ead2dd469b63133665aae36b77ff477cc221f183904b5ae31e30c3aab6"
+    },
+    {
+      "file": "frames-wan22\\00028.png",
+      "sha256": "41d255b9a2b0ea97c6b416545da2ca28045e88c28c4560404deaba94eac53709"
+    },
+    {
+      "file": "frames-wan22\\00029.png",
+      "sha256": "163593d85491a222ff74cb0adc7f78c8f7f1907ca96c67428872d270d8d501bf"
+    },
+    {
+      "file": "frames-wan22\\00030.png",
+      "sha256": "db9da89cc237ed068b6af3a6f86a7f1dd093ec621dfa25a12de2da7bd4d7d7bd"
+    },
+    {
+      "file": "frames-wan22\\00031.png",
+      "sha256": "dea3f30cf849a0658d8720a2f378a4bf6a96eb6edc1a8391455926384cdce9e1"
+    },
+    {
+      "file": "frames-wan22\\00032.png",
+      "sha256": "931e4d899a073818c9930557cb2b23b843e3871944adcbe963767d1b4ca7952a"
+    },
+    {
+      "file": "frames-wan22\\00033.png",
+      "sha256": "61e132fc7ab5a7ac36cdcb9fa1dec4ef166b9c46c7bd756f0d6c6c66e44a559a"
+    },
+    {
+      "file": "frames-wan22\\00034.png",
+      "sha256": "e4dc7ff048dccb15bdaaf185ceb3fb9c8e15f2a70b2ba3e35d37c9850269ee5b"
+    },
+    {
+      "file": "frames-wan22\\00035.png",
+      "sha256": "41335a7788fead380704bb8edb11a4b2faa7a390bf699e11931749d941149761"
+    },
+    {
+      "file": "frames-wan22\\00036.png",
+      "sha256": "1bd9509c6b05d246e15f84b9639a7bd9a57b440c8cd6f2fe7abf1c36faee7514"
+    },
+    {
+      "file": "frames-wan22\\00037.png",
+      "sha256": "86ab96386f3a30cf1b6d06844955ad0ed051481dba4073d15df2f0b82fa96b52"
+    },
+    {
+      "file": "frames-wan22\\00038.png",
+      "sha256": "744fd7b7aa47dbebcdd48d8a20589213d84e4c8bd9db0c8ec3de7b68e9bd9ac4"
+    },
+    {
+      "file": "frames-wan22\\00039.png",
+      "sha256": "b219a8e44a1cb6e68ee66396a11a91b44b23604225946569852b6174cb67f0cb"
+    },
+    {
+      "file": "frames-wan22\\00040.png",
+      "sha256": "3aaedf51c99cc8960ac55b202409335c072b2aaaadf29f9a97ec3192c074cfae"
+    },
+    {
+      "file": "frames-wan22\\00041.png",
+      "sha256": "638f951d6e09c235540661e4dc40b442b2e8c4787f4671bd49ed9fc4b2335e5a"
+    },
+    {
+      "file": "frames-wan22\\00042.png",
+      "sha256": "6c112fb8d626ecd74d87e23adbe231751759d5d8aaf8440f741f872a643d161d"
+    },
+    {
+      "file": "frames-wan22\\00043.png",
+      "sha256": "dcef1c0c0cfe08686c43d64f4190c2d292d5b4f69897066a32d2fef204d19069"
+    },
+    {
+      "file": "frames-wan22\\00044.png",
+      "sha256": "ab245d8a7b3015808a77572e759c80d49662a3e91a017149c29d1ab67e8c86e1"
+    },
+    {
+      "file": "frames-wan22\\00045.png",
+      "sha256": "c3b9d86419364ebd0e537285a609eabcc7d9d4cb91af42ffba4838ff82ac52da"
+    },
+    {
+      "file": "frames-wan22\\00046.png",
+      "sha256": "633cede6495a3c8f6c4dd28ed51bcb3e23d4ae20709befea3f8aed906a4f10d7"
+    },
+    {
+      "file": "frames-wan22\\00047.png",
+      "sha256": "16c1401f22e145909358abd90ebf68a1d92d8714f83704baa31894ccd63e6577"
+    },
+    {
+      "file": "frames-wan22\\00048.png",
+      "sha256": "840b78606a68b3b91d3eb930c413852ee0138a7f7256f0ccedd4bc41b64a1c3e"
+    },
+    {
+      "file": "frames-wan22\\00049.png",
+      "sha256": "94b8de5e57c14a9c4cc3928f7dfcf6257425a3d0486c41261e21e1d99987d003"
+    },
+    {
+      "file": "frames-wan22\\00050.png",
+      "sha256": "cc3ffa16dad468ab5b36154d87f6933db3f66ab2a3bbd5a781f1f6818bff33c8"
+    },
+    {
+      "file": "frames-wan22\\00051.png",
+      "sha256": "efd5d0721261e1b06e9d1a1a5b5b34f48985f97e9c3f893e3ac298def82efb7e"
+    },
+    {
+      "file": "frames-wan22\\00052.png",
+      "sha256": "394277f49e2e49e7f2be87ca0efebc1bf68711810d4f7fc54b7ca642fdd58c91"
+    },
+    {
+      "file": "frames-wan22\\00053.png",
+      "sha256": "63169fbfb5e6be4e8c6056a0fbde8847ef4feb853da6b3ef2c2b168e01941368"
+    },
+    {
+      "file": "frames-wan22\\00054.png",
+      "sha256": "42f48595971e5b09d2e0985be22cecfc2d787e781654bd97f9ed08622f5d1557"
+    },
+    {
+      "file": "frames-wan22\\00055.png",
+      "sha256": "234ffceb3c4c362ed9209c5223ee6c5fd3a99a81f8fd8faad6ad3b99c6c1d2cf"
+    },
+    {
+      "file": "frames-wan22\\00056.png",
+      "sha256": "78d87d4bffd64859c2794d5a723c1485abf1c7be2bf096792ced8919f49ba38a"
+    },
+    {
+      "file": "frames-wan22\\00057.png",
+      "sha256": "097d845960be5a62d8837bfd4708c99beffad0400d0222d8cdb6c31ad2e7ba17"
+    },
+    {
+      "file": "frames-wan22\\00058.png",
+      "sha256": "8083e7eafdd4d6afae2d66526106428bce9220b687c451a25faebe14f814b715"
+    },
+    {
+      "file": "frames-wan22\\00059.png",
+      "sha256": "fa3cb86d3a357a28c43b910928eb9ade31615620ab3e913186cd3ad3190d0ee5"
+    },
+    {
+      "file": "frames-wan22\\00060.png",
+      "sha256": "490515e0a3d0b3bdba43fc29ff62fe0184546c59dc91da6ce2eebe738d952330"
+    },
+    {
+      "file": "frames-wan22\\00061.png",
+      "sha256": "de9a51fbddc9a55d15d22866d0adee40f64accee2d415db2bb4fb6e956c6bb48"
+    },
+    {
+      "file": "frames-wan22\\00062.png",
+      "sha256": "14caddd7a19b617eab7b7bd177ce4cd01595224d7bd59ef3e494c70256f9b856"
+    },
+    {
+      "file": "frames-wan22\\00063.png",
+      "sha256": "fe988075c949fb9ab0ab25329ab2342626a2546f6d1314017d5ee2f7e9dd0044"
+    },
+    {
+      "file": "frames-wan22\\00064.png",
+      "sha256": "ebcf136c75b7781e24e8c7b882a04f35e7c647eae490b60b10681de9cfda6a8f"
+    },
+    {
+      "file": "frames-wan22\\00065.png",
+      "sha256": "d58e091ff53e7b6d9780f02f6cae049717028192ffd06498672e1d769f9f0f90"
+    },
+    {
+      "file": "frames-wan22\\00066.png",
+      "sha256": "5241a2559f517a020392c657f6bc9a50a6b7ba2a35dd3293ee76c913d2203b62"
+    },
+    {
+      "file": "frames-wan22\\00067.png",
+      "sha256": "ae48716329e85e32d6f768739a74bac782e4dbd5ef1e02b7cacdd0a39c60fb5b"
+    },
+    {
+      "file": "frames-wan22\\00068.png",
+      "sha256": "aa541aca7eb4519ab885ebcd6eba05c78f8a9225902e4061b76833c2b82ecfe9"
+    },
+    {
+      "file": "frames-wan22\\00069.png",
+      "sha256": "bdf1f5998c015bf0b75c0bfa3270a01bf2107f638ee68e9892a255f263e690eb"
+    },
+    {
+      "file": "frames-wan22\\00070.png",
+      "sha256": "8a1049a4a1f9940dccdb5d49cd87c85fd6b0d8c8d6356443cf8ae74359223af6"
+    },
+    {
+      "file": "frames-wan22\\00071.png",
+      "sha256": "9d889ade302cd151f8f1bdd4d25497c65d365ced5f246ccd6d15f7ab6139d965"
+    },
+    {
+      "file": "frames-wan22\\00072.png",
+      "sha256": "772eac3f16fe09888e3c4f1a0a1b52c73213dc2a32c8e4af9258b41b4c43a0cc"
+    }
+  ],
+  "visual_review": {
+    "status": "accepted",
+    "purpose": "Demo final shot: recognizable illustrated dragon with visible orange fire.",
+    "sampled_frames": [
+      0,
+      24,
+      48,
+      72
+    ],
+    "limitation": "Flame continues to the cut; the complete sneeze-and-disappear action was not achieved."
+  }
+}
