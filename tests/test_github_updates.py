@@ -13,7 +13,7 @@ def test_github_release_download_and_redirect_scope(tmp_path):
         requests.append(request)
         if request.url.path.endswith("/latest"):
             return httpx.Response(200, json={"tag_name": "v0.1.3", "assets": [
-                {"name": "ORVYN Studio Offline Update 0.1.3.zip", "id": 42, "size": len(content)}
+                {"name": "ORVYN.Studio.Offline.Update.0.1.3.zip", "id": 42, "size": len(content)}
             ]})
         if request.url.host == "api.github.com":
             return httpx.Response(302, headers={"location": "https://release-assets.githubusercontent.com/signed"})
@@ -42,7 +42,7 @@ def test_github_invalid_download_is_not_published(tmp_path, redirect):
     def response(request):
         if request.url.path.endswith("/latest"):
             return httpx.Response(200, json={"tag_name": "v0.1.3", "assets": [
-                {"name": "ORVYN Studio Offline Update 0.1.3.zip", "id": 42, "size": 12}
+                {"name": "ORVYN-Studio-Offline-Update-0.1.3.zip", "id": 42, "size": 12}
             ]})
         if redirect is not None:
             return httpx.Response(302, headers={"location": redirect})

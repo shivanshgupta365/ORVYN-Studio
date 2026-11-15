@@ -77,6 +77,7 @@ def main():
     for name in ('backend','scripts','workflows','docs'):
         copy(ROOT/name,engine/name)
     for path in ROOT.glob('requirements*.lock'):copy(path,engine/path.name)
+    if (ROOT/'LICENSE').is_file():copy(ROOT/'LICENSE',engine/'docs/ORVYN-LICENSE.txt')
     (engine/'reports').mkdir(exist_ok=True)
     for path in (ROOT/'reports').glob('*benchmark.json'):copy(path,engine/'reports'/path.name)
     for name in ('hardware.json','hardware-final-live.json','musetalk-acceptance.json','local-assistant-extended.json','shot-planner-quality.json'):
@@ -95,6 +96,7 @@ def main():
         "engine/models/downloadable-models.json lists source URLs, versions, sizes, licenses and SHA-256 hashes.\n"
         "engine/models/licenses contains the upstream license documents. "
         "engine/scripts contains the model installation and repair tools.\n"
+        "The included model weights are subject to the upstream terms in engine/docs/THIRD_PARTY_MODELS.md.\n"
         "The model cache has about 59 GB of weights. A full transfer also needs space for the runtime and working media.\n"
         "CUDA generation needs a compatible NVIDIA GPU and driver. The OMEN was tested. "
         "Check compatibility separately on another laptop.\n"

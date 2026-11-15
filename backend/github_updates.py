@@ -83,8 +83,10 @@ def fetch_update(client: httpx.Client, repository: str, installed: str, token: s
         raise ValueError("The latest GitHub release needs a version tag such as v0.1.3.")
     if tuple(map(int, tag.split("."))) <= tuple(map(int, installed.split("."))):
         return {"version": tag, "path": None}
-    name = f"ORVYN Studio Offline Update {tag}.zip"
-    asset = next((item for item in release.get("assets", []) if item.get("name") == name), None)
+    name = f"ORVYN-Studio-Offline-Update-{tag}.zip"
+    accepted = (name, f"ORVYN.Studio.Offline.Update.{tag}.zip", f"ORVYN Studio Offline Update {tag}.zip")
+    assets = {item.get("name"): item for item in release.get("assets", [])}
+    asset = next((assets[candidate] for candidate in accepted if candidate in assets), None)
     if not asset or not isinstance(asset.get("id"), int):
         raise ValueError(f"The GitHub release is missing {name}.")
     size = asset.get("size")

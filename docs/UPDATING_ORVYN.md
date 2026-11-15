@@ -32,7 +32,7 @@ laptop started with.
 ```
 
 Publish a GitHub Release tagged `v<version>` and attach the resulting
-`exports/ORVYN Studio Offline Update <version>.zip` under its exact filename.
+`exports/ORVYN-Studio-Offline-Update-<version>.zip` under its exact filename.
 The
 update includes the current app and compatible first-party backend and workflow
 files. Recipients can skip earlier app updates within the same supported base.

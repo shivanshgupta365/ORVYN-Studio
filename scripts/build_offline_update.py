@@ -102,7 +102,7 @@ def main():
     if product_version not in (release, release + ".0"):
         raise SystemExit(f"Desktop executable version {product_version} does not match {release}. Rebuild it first.")
 
-    output = ROOT / "exports" / f"ORVYN Studio Offline Update {release}.zip"
+    output = ROOT / "exports" / f"ORVYN-Studio-Offline-Update-{release}.zip"
     with tempfile.TemporaryDirectory(prefix="orvyn-update-build-") as temporary:
         stage = Path(temporary).resolve()
         desktop = stage / DESKTOP
