@@ -287,8 +287,9 @@ def main():
         access = winreg.KEY_QUERY_VALUE | winreg.KEY_SET_VALUE | winreg.KEY_WOW64_64KEY
         with winreg.OpenKey(winreg.HKEY_CURRENT_USER, key_path, 0, access) as key:
             registered = Path(winreg.QueryValueEx(key, "InstallLocation")[0].strip('"')).resolve()
-            if registered != app:
+            if not registered.samefile(app):
                 raise UpdateError("ORVYN's registered installation differs from the selected location.")
+            app = registered
             sys.path.insert(0, str(app / "engine/.venv/Lib/site-packages"))
             if args.wait_for:
                 import psutil

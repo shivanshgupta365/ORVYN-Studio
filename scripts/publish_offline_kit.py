@@ -96,7 +96,7 @@ def main():
     }
     notes = (
         "This ZIP is split because GitHub limits the size of each attachment. "
-        "Download every numbered part, the parts manifest and Join ORVYN kit.ps1 into one folder. "
+        "Download every numbered part, the parts manifest and Join-ORVYN-kit.ps1 into one folder. "
         "Run the join script to verify and assemble the ZIP, then extract it and run Install ORVYN.exe.\n\n"
         "By using or redistributing the bundled model weights, you agree to their included "
         "[upstream terms](../../blob/main/docs/THIRD_PARTY_MODELS.md), including the LTXV and SDXL use restrictions.\n"
