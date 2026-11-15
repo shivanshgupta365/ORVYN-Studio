@@ -1,0 +1,911 @@
+{
+  "version": 1,
+  "created": 1794737336.638538,
+  "models": [
+    {
+      "id": "sdxl",
+      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+      "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+      "license": "openrail++",
+      "gated": false,
+      "task": "image",
+      "files": [
+        {
+          "name": "sd_xl_base_1.0.safetensors",
+          "size": 6938078334,
+          "sha256": "31e35c80fc4829d14f90153f4c74cd59c90b779f6afe05a74cd6120b893f7e5b",
+          "git_blob": "a4e26e69370f72c43e5b5f53879919c86bcd6822",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/sd_xl_base_1.0.safetensors",
+          "integrity_verified": true
+        }
+      ],
+      "size": 6938078334,
+      "license_documents": [
+        {
+          "name": "LICENSE.md",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/LICENSE.md",
+          "size": 14109,
+          "sha256": "19b6998b569b53ac1fc2158a8a3202c8699a9a4605b47075715d9c96be7fb6d0"
+        },
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/README.md",
+          "size": 8668,
+          "sha256": "40d263065b8a3e9a41996c257e11463fd97ae956ebf4e3f8b9625e0d78183893"
+        }
+      ],
+      "inference_evidence": "reports\\sdxl-benchmark.json",
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "wan22",
+      "repo": "Comfy-Org/Wan-2.2",
+      "revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
+      "license": "apache-2.0",
+      "gated": false,
+      "task": "video",
+      "files": [
+        {
+          "name": "split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+          "size": 9999658848,
+          "sha256": "456f901338bd9eadbded3828b819109a9b68e8a525ca5cf8d0049a69fcfeca1e",
+          "git_blob": "8e8fd5b881221632d2bd5ee3d31db10b3e6e197c",
+          "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/split_files/diffusion_models/wan2.2_ti2v_5B_fp16.safetensors",
+          "integrity_verified": true
+        },
+        {
+          "name": "split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "size": 6735906897,
+          "sha256": "c3355d30191f1f066b26d93fba017ae9809dce6c627dda5f6a66eaa651204f68",
+          "git_blob": "f67b8b88cdc897fa83f59bbd36ad54612a534ade",
+          "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/split_files/text_encoders/umt5_xxl_fp8_e4m3fn_scaled.safetensors",
+          "integrity_verified": true
+        },
+        {
+          "name": "split_files/vae/wan2.2_vae.safetensors",
+          "size": 1409400960,
+          "sha256": "e40321bd36b9709991dae2530eb4ac303dd168276980d3e9bc4b6e2b75fed156",
+          "git_blob": "9efdb01126eee327b80639b4d9e72d93e9695dac",
+          "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/split_files/vae/wan2.2_vae.safetensors",
+          "integrity_verified": true
+        }
+      ],
+      "size": 18144966705,
+      "license_documents": [
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/Comfy-Org/Wan-2.2/resolve/ee6f4a40737a995bf5818954cfce6d59443b0f04/README.md",
+          "size": 5976,
+          "sha256": "c5f31703b82a568ca7aaa49482d1698e74f665e1cf92b47148ad22c01305084d"
+        }
+      ],
+      "inference_evidence": "reports\\wan22-benchmark.json",
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "kokoro",
+      "repo": "hexgrad/Kokoro-82M",
+      "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "apache-2.0",
+      "gated": false,
+      "task": "speech",
+      "files": [
+        {
+          "name": "config.json",
+          "size": 2351,
+          "sha256": "5abb01e2403b072bf03d04fde160443e209d7a0dad49a423be15196b9b43c17f",
+          "git_blob": "14a726edd3718279eac426630879ff743955b16a",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "kokoro-v1_0.pth",
+          "size": 327212226,
+          "sha256": "496dba118d1a58f5f3db2efc88dbdc216e0483fc89fe6e47ee1f2c53f18ad1e4",
+          "git_blob": "15769c415594dcb424579ba3dfae3085578aac4e",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/kokoro-v1_0.pth",
+          "integrity_verified": true
+        },
+        {
+          "name": "voices/af_heart.pt",
+          "size": 523425,
+          "sha256": "0ab5709b8ffab19bfd849cd11d98f75b60af7733253ad0d67b12382a102cb4ff",
+          "git_blob": "23a296174457c31b22b694f6e07e4e1b558122bf",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/af_heart.pt",
+          "integrity_verified": true
+        }
+      ],
+      "size": 327738002,
+      "license_documents": [
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md",
+          "size": 6348,
+          "sha256": "91dcabced89db6f109b8786642f50402d3ee87450e8189589b6f85520e7f4d78"
+        }
+      ],
+      "inference_evidence": "reports\\kokoro-benchmark.json",
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "whisper",
+      "repo": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "license": "mit",
+      "gated": false,
+      "task": "transcription",
+      "files": [
+        {
+          "name": "config.json",
+          "size": 2370,
+          "sha256": "b55496ac7940a7ae47d2c01eab40edfd8701feec1229d9cce3b40014383fb828",
+          "git_blob": "e5047537059bd8f182d9ca64c470201585015187",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "model.bin",
+          "size": 483546902,
+          "sha256": "3e305921506d8872816023e4c273e75d2419fb89b24da97b4fe7bce14170d671",
+          "git_blob": "504a7fe023f19460564a623887a9f77ea53ac708",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin",
+          "integrity_verified": true
+        },
+        {
+          "name": "tokenizer.json",
+          "size": 2203239,
+          "sha256": "fb7b63191e9bb045082c79fd742a3106a12c99513ab30df4a0d47fa6cb6fd0ab",
+          "git_blob": "7818adb6de9fa3064d3ff81226fdd675be1f6344",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/tokenizer.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "vocabulary.txt",
+          "size": 459861,
+          "sha256": "34ce3fe1c5041027b3f8d42912270993f986dbc4bb34cf27f951e34a1e453913",
+          "git_blob": "c9074644d9d1205686f16d411564729461324b75",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/vocabulary.txt",
+          "integrity_verified": true
+        }
+      ],
+      "size": 486212372,
+      "license_documents": [
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/README.md",
+          "size": 1998,
+          "sha256": "329373481008c7c38654aff8ecdcf0163c211557cc7ba8e2ef6f2f84b4f75ec8"
+        }
+      ],
+      "inference_evidence": "reports\\whisper-benchmark.json",
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "qwen",
+      "repo": "Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice",
+      "revision": "85e237c12c027371202489a0ec509ded67b5e4b5",
+      "license": "apache-2.0",
+      "gated": false,
+      "task": "speech",
+      "files": [
+        {
+          "name": "config.json",
+          "size": 4908,
+          "sha256": "81aca2b6fac304944d8acf345272d8a9a727d5fc2e2e66b222ab4729340c7455",
+          "git_blob": "5e8d5fc100536984e3a89bd87ef08e59e322b29b",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "generation_config.json",
+          "size": 245,
+          "sha256": "f1b90b4513f3b34c62851049e2492d7b4c5940daf1276f89c82b8ef04127f3aa",
+          "git_blob": "1872b16d4535564abf2db5d6debe6cddd82b7f2e",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/generation_config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "merges.txt",
+          "size": 1671839,
+          "sha256": "599bab54075088774b1733fde865d5bd747cbcc7a547c5bc12610e874e26f5e3",
+          "git_blob": "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/merges.txt",
+          "integrity_verified": true
+        },
+        {
+          "name": "model.safetensors",
+          "size": 1811626576,
+          "sha256": "bc3c7e785eb961179c25450d1acff03f839e0002f2f3a5aeb67b5735c0fa2adb",
+          "git_blob": "7fcbae5382ce4359e3b538bad87c7bad6b931050",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/model.safetensors",
+          "integrity_verified": true
+        },
+        {
+          "name": "preprocessor_config.json",
+          "size": 127,
+          "sha256": "efdde1022ea9d76928bf7a9cd53139138f5ba2e466e837f08f6105ab1af1c119",
+          "git_blob": "0525dd953bb9241912f7147666f0d535165d5d4f",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/preprocessor_config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "speech_tokenizer/config.json",
+          "size": 2336,
+          "sha256": "ee65bb901c876664ab8707c487157aa1a6ee57c65969b28fb5ec9dc211e68167",
+          "git_blob": "06cc8dc4c5ec8a1929086b71b98c313020d9268b",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "speech_tokenizer/configuration.json",
+          "size": 76,
+          "sha256": "6bc26d64eb5024b4d1dab5a52371958b429256d6c9d59787f1f5294a54e0cebd",
+          "git_blob": "ab58e2eaf53cd14a1a2a7527d9261ceea93a24cd",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/configuration.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "speech_tokenizer/model.safetensors",
+          "size": 682293092,
+          "sha256": "836b7b357f5ea43e889936a3709af68dfe3751881acefe4ecf0dbd30ba571258",
+          "git_blob": "026d66bfb5d730dcfd56450c5e9e51b3ef4e0712",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/model.safetensors",
+          "integrity_verified": true
+        },
+        {
+          "name": "speech_tokenizer/preprocessor_config.json",
+          "size": 234,
+          "sha256": "fcb3805e597e786d4067706e602f6688524640f8d3396790e2e09b5942fcbdfb",
+          "git_blob": "ba40914f4f49ab98a8ca545d4892ef7291a39592",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/speech_tokenizer/preprocessor_config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "tokenizer_config.json",
+          "size": 7344,
+          "sha256": "dc3c31c3bdaedd5016382bb3cbe07323026775ad51f5a4fb564505992ae4a670",
+          "git_blob": "6ff9fd60cc623bb54bbd603cbd418c97a11528d7",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/tokenizer_config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "vocab.json",
+          "size": 2776833,
+          "sha256": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+          "git_blob": "4783fe10ac3adce15ac8f358ef5462739852c569",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/vocab.json",
+          "integrity_verified": true
+        }
+      ],
+      "size": 2498383610,
+      "license_documents": [
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/Qwen/Qwen3-TTS-12Hz-0.6B-CustomVoice/resolve/85e237c12c027371202489a0ec509ded67b5e4b5/README.md",
+          "size": 3263,
+          "sha256": "1e3adeecc7a72d6756fdb77c2847f8e994195e105b51206a7a5c049b0dfa48a8"
+        }
+      ],
+      "inference_evidence": "reports\\qwen-benchmark.json",
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "ltx",
+      "repo": "Lightricks/LTX-Video",
+      "revision": "8984fa25007f376c1a299016d0957a37a2f797bb",
+      "license": "LTXV Open Weights 0.X; T5 dependency Apache-2.0",
+      "gated": false,
+      "task": "optional distilled video",
+      "files": [
+        {
+          "name": "ltxv-2b-0.9.6-distilled-04-25.safetensors",
+          "size": 6340744028,
+          "sha256": "94891bd4bd08de30d484befbfc54fdcffe6d1596a131baad700b9baa5e1de86b",
+          "git_blob": "dbc6be97210c3cdb07b9b773668f784ce9361c4c",
+          "repo": "Lightricks/LTX-Video",
+          "revision": "8984fa25007f376c1a299016d0957a37a2f797bb",
+          "url": "https://huggingface.co/Lightricks/LTX-Video/resolve/8984fa25007f376c1a299016d0957a37a2f797bb/ltxv-2b-0.9.6-distilled-04-25.safetensors",
+          "integrity_verified": true
+        },
+        {
+          "name": "t5xxl_fp8_e4m3fn_scaled.safetensors",
+          "size": 5157348688,
+          "sha256": "a498f0485dc9536735258018417c3fd7758dc3bccc0a645feaa472b34955557a",
+          "git_blob": "e5a3b8e6cfdb815766d457253266212e6904ff00",
+          "repo": "comfyanonymous/flux_text_encoders",
+          "revision": "6af2a98e3f615bdfa612fbd85da93d1ed5f69ef5",
+          "url": "https://huggingface.co/comfyanonymous/flux_text_encoders/resolve/6af2a98e3f615bdfa612fbd85da93d1ed5f69ef5/t5xxl_fp8_e4m3fn_scaled.safetensors",
+          "integrity_verified": true
+        }
+      ],
+      "size": 11498092716,
+      "license_documents": [
+        {
+          "name": "LTX-Video-Open-Weights-License-0.X.txt",
+          "url": "https://huggingface.co/Lightricks/LTX-Video/resolve/8984fa25007f376c1a299016d0957a37a2f797bb/LTX-Video-Open-Weights-License-0.X.txt",
+          "size": 14536,
+          "sha256": "30eabbcc090dd3bd70cffaa14338142df82f348f7bd91b2f63f0c6099ccf50e0"
+        },
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/Lightricks/LTX-Video/resolve/8984fa25007f376c1a299016d0957a37a2f797bb/README.md",
+          "size": 21065,
+          "sha256": "9d847f02c010f00a3164ff92b0f94b6a5b63e1c790ec7387f3200307e04fb2e1"
+        },
+        {
+          "name": "ltx-video-2b-v0.9.1.license.txt",
+          "url": "https://huggingface.co/Lightricks/LTX-Video/resolve/8984fa25007f376c1a299016d0957a37a2f797bb/ltx-video-2b-v0.9.1.license.txt",
+          "size": 15981,
+          "sha256": "f63e6ebb9cfed1bab7cccf290905d807420f810092c4346f5441f7f1f82f4ce7"
+        },
+        {
+          "name": "ltx-video-2b-v0.9.5.license.txt",
+          "url": "https://huggingface.co/Lightricks/LTX-Video/resolve/8984fa25007f376c1a299016d0957a37a2f797bb/ltx-video-2b-v0.9.5.license.txt",
+          "size": 16061,
+          "sha256": "720f6ca3843b2152fc9bfee90864a2d0645bc673c6436512f44d9afe22025a37"
+        },
+        {
+          "name": "ltx-video-2b-v0.9.license.txt",
+          "url": "https://huggingface.co/Lightricks/LTX-Video/resolve/8984fa25007f376c1a299016d0957a37a2f797bb/ltx-video-2b-v0.9.license.txt",
+          "size": 16046,
+          "sha256": "dec004198b977478897006d2646aec31d8bcec1715cb25134e815922d5b04fe4"
+        }
+      ],
+      "inference_evidence": "reports\\ltx-benchmark.json",
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "ace",
+      "repo": "Comfy-Org/ACE-Step-1.5",
+      "revision": "371bb1680f8c88d8c1083f6ffb6330d3d55bff76",
+      "license": "Apache-2.0 (Comfy repack); original ACE-Step MIT",
+      "gated": false,
+      "task": "optional music generation",
+      "files": [
+        {
+          "name": "split_files/diffusion_models/acestep_v1.5_turbo.safetensors",
+          "size": 4787825604,
+          "sha256": "3f6e0797fad420a39bd33979eb6e840e30989e34a3794e843d23b60ec6e422d7",
+          "git_blob": "dd5858cb03b6587350e2c4abc4fd55c0ae7dc39b",
+          "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/diffusion_models/acestep_v1.5_turbo.safetensors",
+          "integrity_verified": true
+        },
+        {
+          "name": "split_files/text_encoders/qwen_0.6b_ace15.safetensors",
+          "size": 1191588248,
+          "sha256": "fd4590c82153b8ddb67e15a2e7aaa8afa8b83a858c8a9b82a4831063156aa7a7",
+          "git_blob": "88cf2677dfeaf02e3d351a7388861777f5861f1f",
+          "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/text_encoders/qwen_0.6b_ace15.safetensors",
+          "integrity_verified": true
+        },
+        {
+          "name": "split_files/text_encoders/qwen_1.7b_ace15.safetensors",
+          "size": 3708523360,
+          "sha256": "ed63e9247d1f55f3ace04fa11e95b085fc82d459c82c5626f0b2e37b91ebd710",
+          "git_blob": "99232b79cb885d82445f99b9093825216f8427e9",
+          "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/text_encoders/qwen_1.7b_ace15.safetensors",
+          "integrity_verified": true
+        },
+        {
+          "name": "split_files/vae/ace_1.5_vae.safetensors",
+          "size": 337431732,
+          "sha256": "6de92e3a862acd287e08b024ac90f0783a8635451b728721a33ff03565bcb2bb",
+          "git_blob": "2993fc419c32eceb84a0459122f5c31ea23b42f0",
+          "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/split_files/vae/ace_1.5_vae.safetensors",
+          "integrity_verified": true
+        }
+      ],
+      "size": 10025368944,
+      "license_documents": [
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/Comfy-Org/ACE-Step-1.5/resolve/371bb1680f8c88d8c1083f6ffb6330d3d55bff76/README.md",
+          "size": 5498,
+          "sha256": "632298ada1899b1547b060940a08f1d6d9fc1bd0336a121dec0687e4d1b28a59"
+        }
+      ],
+      "inference_evidence": "reports\\ace-benchmark.json",
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "editor-ai",
+      "repo": "Qwen/Qwen3-VL-2B-Instruct-GGUF",
+      "revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+      "license": "Apache-2.0",
+      "task": "Local editing assistant and visual analysis",
+      "files": [
+        {
+          "name": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+          "size": 1107409952,
+          "sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+          "git_blob": null,
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+          "integrity_verified": true
+        },
+        {
+          "name": "mmproj-Qwen3VL-2B-Instruct-F16.gguf",
+          "size": 819394848,
+          "sha256": "c3d5afbef5287953acd57b4043d2269456e5761a4eaccb3b71b062996970aea5",
+          "git_blob": null,
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/mmproj-Qwen3VL-2B-Instruct-F16.gguf",
+          "integrity_verified": true
+        }
+      ],
+      "size": 1926804800,
+      "license_documents": [
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/README.md",
+          "size": 7855,
+          "sha256": "2f7f75122a301c7022d16f23c98023c1cc31aca3296fcb62b4e77999a3406421"
+        }
+      ],
+      "inference_evidence": "reports\\editor-ai-benchmark.json",
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "hindi-voices",
+      "repo": "hexgrad/Kokoro-82M",
+      "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "apache-2.0",
+      "task": "Hindi and Hinglish speech",
+      "files": [
+        {
+          "name": "voices/hf_alpha.pt",
+          "size": 523425,
+          "sha256": "06906fe05746d13a79c5c01e21fd7233b05027221a933c9ada650f5aafc8f044",
+          "git_blob": "f9b43af195be13769599d796465799c6ad73b64f",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/hf_alpha.pt",
+          "integrity_verified": true
+        },
+        {
+          "name": "voices/hf_beta.pt",
+          "size": 523420,
+          "sha256": "63c0a1a6272e98d43f4511bba40e30dd9c8ceaf5f39af869509b9f51a71c503e",
+          "git_blob": "d70cb8bb354db58ca3b10b94cdd03a11507b530c",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/hf_beta.pt",
+          "integrity_verified": true
+        },
+        {
+          "name": "voices/hm_omega.pt",
+          "size": 523425,
+          "sha256": "b55f02a8e8483fffe0afa566e7d22ed8013acf47ad4f6bbee2795a840155703e",
+          "git_blob": "75db739db8c65a70f4ed5e456a92fe3387c2bab9",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/hm_omega.pt",
+          "integrity_verified": true
+        },
+        {
+          "name": "voices/hm_psi.pt",
+          "size": 523351,
+          "sha256": "2f0f055cea4f1083f4ef127ece48d71606347f6557dbb961c0ca5740a2da485b",
+          "git_blob": "2a43144c80e9bf1a733676ad1b9d8367116f0d2e",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/hm_psi.pt",
+          "integrity_verified": true
+        }
+      ],
+      "size": 2093621,
+      "license_documents": [
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/README.md",
+          "size": 6348,
+          "sha256": "91dcabced89db6f109b8786642f50402d3ee87450e8189589b6f85520e7f4d78"
+        }
+      ],
+      "inference_evidence": null,
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "ip-adapter",
+      "repo": "h94/IP-Adapter",
+      "revision": "018e402774aeeddd60609b4ecdb7e298259dc729",
+      "license": "apache-2.0",
+      "task": "SDXL character reference conditioning",
+      "files": [
+        {
+          "name": "sdxl_models/ip-adapter_sdxl_vit-h.safetensors",
+          "size": 698391064,
+          "sha256": "ebf05d918348aec7abb02a5e9ecef77e0aaea6914a5c4ea13f50d45eb1681831",
+          "git_blob": "818af7de300965f4de4555ff19063afe46096867",
+          "url": "https://huggingface.co/h94/IP-Adapter/resolve/018e402774aeeddd60609b4ecdb7e298259dc729/sdxl_models/ip-adapter_sdxl_vit-h.safetensors",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/image_encoder/config.json",
+          "size": 560,
+          "sha256": "625d37b31afbf2f0792a87846b3654ee23f20568409e35b78a1f795b04e1a7a1",
+          "git_blob": "9c841dd0314e27141ed01a24df1734e407a95c4a",
+          "url": "https://huggingface.co/h94/IP-Adapter/resolve/018e402774aeeddd60609b4ecdb7e298259dc729/models/image_encoder/config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/image_encoder/model.safetensors",
+          "size": 2528373448,
+          "sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030",
+          "git_blob": "590c45d8aba49bfa35bc489af660f732aab16568",
+          "url": "https://huggingface.co/h94/IP-Adapter/resolve/018e402774aeeddd60609b4ecdb7e298259dc729/models/image_encoder/model.safetensors",
+          "integrity_verified": true
+        }
+      ],
+      "size": 3226765072,
+      "license_documents": [
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/h94/IP-Adapter/resolve/018e402774aeeddd60609b4ecdb7e298259dc729/README.md",
+          "size": 3091,
+          "sha256": "ba3a50dc2093d0eb075890e9af7409382874669d83939e64323246d0c4403cf8"
+        }
+      ],
+      "inference_evidence": "reports\\ip-adapter-benchmark.json",
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "sdxl-config",
+      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+      "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+      "license": "openrail++",
+      "task": "Offline SDXL pipeline configuration",
+      "files": [
+        {
+          "name": "model_index.json",
+          "size": 609,
+          "sha256": "6d7b93508390ab91ac5bfbe4aeb4dc2d83f7bb1b05fb069d714b5b0c75f70d44",
+          "git_blob": "6cc5138ddb67e9309c9b4e058e33e52087f1d215",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/model_index.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "scheduler/scheduler_config.json",
+          "size": 479,
+          "sha256": "af3e45a949aff8b8341ab8b811429ec03fee857a700a1d9477363e4fff9666e2",
+          "git_blob": "e5bc8421e047838523be7acfb6720f167f7382f6",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/scheduler/scheduler_config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "text_encoder/config.json",
+          "size": 565,
+          "sha256": "39b8b2e4b1949e36969caa425b6c81c68bace99198dd9078ce05d16ad401fe7f",
+          "git_blob": "cde352ada4bb95fdad2fc503b8121257cef215a6",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/text_encoder/config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "text_encoder_2/config.json",
+          "size": 575,
+          "sha256": "a892d1c3a69a7e9247a24de2bc1d5891e3109a54696e53be20093af671072c34",
+          "git_blob": "da1848b5ed17b676f021578838f12c4023b86379",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/text_encoder_2/config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "tokenizer/merges.txt",
+          "size": 524619,
+          "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+          "git_blob": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer/merges.txt",
+          "integrity_verified": true
+        },
+        {
+          "name": "tokenizer/special_tokens_map.json",
+          "size": 472,
+          "sha256": "c4864a9376a8401918425bed71fc14fc0e81f9b59ec45c1cf96cccb2df508eac",
+          "git_blob": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer/special_tokens_map.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "tokenizer/tokenizer_config.json",
+          "size": 737,
+          "sha256": "19d7b034cb0cc3ce9766c2231373ab8aa8991fc72e2c8f76558bfaae3de0d563",
+          "git_blob": "2e8612a429492973fe60635b3f44a28b065cfac0",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer/tokenizer_config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "tokenizer/vocab.json",
+          "size": 1059962,
+          "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+          "git_blob": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer/vocab.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "tokenizer_2/merges.txt",
+          "size": 524619,
+          "sha256": "9fd691f7c8039210e0fced15865466c65820d09b63988b0174bfe25de299051a",
+          "git_blob": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer_2/merges.txt",
+          "integrity_verified": true
+        },
+        {
+          "name": "tokenizer_2/special_tokens_map.json",
+          "size": 460,
+          "sha256": "f118ab3a983206e4f32583448de6bd6aae4ee21869135cef1f5848a753cdaab6",
+          "git_blob": "ae0c5be6f35217e51c4c000fd325d8de0294e99c",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer_2/special_tokens_map.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "tokenizer_2/tokenizer_config.json",
+          "size": 725,
+          "sha256": "c9d23941f76a41cbd50eda9290f57be7828f0a7a677939e9ef181f7e12bd1bdf",
+          "git_blob": "a8438e020c4497a429240d6b89e0bf9a6e2ffa92",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer_2/tokenizer_config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "tokenizer_2/vocab.json",
+          "size": 1059962,
+          "sha256": "e089ad92ba36837a0d31433e555c8f45fe601ab5c221d4f607ded32d9f7a4349",
+          "git_blob": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer_2/vocab.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "unet/config.json",
+          "size": 1680,
+          "sha256": "30ebc70750223e59006f7f2b4e1e6c102570aa19a9c4ae3e1fbe7591332dbae6",
+          "git_blob": "c8714c90f0e2409156da42781954416cb7df36af",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/unet/config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "vae/config.json",
+          "size": 642,
+          "sha256": "0b331c8ac22ded5f9997a144a575c1d113d6169aff262c353f39015bd24a6264",
+          "git_blob": "a66a171ba7c8efb1a8fc3bdc64e65318eade8e13",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/vae/config.json",
+          "integrity_verified": true
+        }
+      ],
+      "size": 3176106,
+      "license_documents": [
+        {
+          "name": "LICENSE.md",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/LICENSE.md",
+          "size": 14109,
+          "sha256": "19b6998b569b53ac1fc2158a8a3202c8699a9a4605b47075715d9c96be7fb6d0"
+        },
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/README.md",
+          "size": 8668,
+          "sha256": "40d263065b8a3e9a41996c257e11463fd97ae956ebf4e3f8b9625e0d78183893"
+        }
+      ],
+      "inference_evidence": null,
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "musetalk",
+      "repo": "TMElyralab/MuseTalk",
+      "revision": "2bcb936e2fddb4d86db4c62fd45b387d0c061571",
+      "license": "mit",
+      "task": "Experimental human-face lip synchronization",
+      "files": [
+        {
+          "name": "musetalkV15/musetalk.json",
+          "size": 748,
+          "sha256": "5b6923aee04d71692e0e9846c471e0a4ea07a4f686d39545e472bd4ba17e1b47",
+          "git_blob": "b822db87e503a283fbbee73617f89dcd294cb91c",
+          "url": "https://huggingface.co/TMElyralab/MuseTalk/resolve/2bcb936e2fddb4d86db4c62fd45b387d0c061571/musetalkV15/musetalk.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "musetalkV15/unet.pth",
+          "size": 3400074924,
+          "sha256": "7ebf6c98c181e20838e4c0054e96e944ac60d5d692cc01db42839fe11b787007",
+          "git_blob": "ad33c410815bf12300e8cac58b10255df3e61d88",
+          "url": "https://huggingface.co/TMElyralab/MuseTalk/resolve/2bcb936e2fddb4d86db4c62fd45b387d0c061571/musetalkV15/unet.pth",
+          "integrity_verified": true
+        }
+      ],
+      "size": 3400075672,
+      "license_documents": [
+        {
+          "name": "LICENSE.txt",
+          "url": "https://huggingface.co/TMElyralab/MuseTalk/resolve/2bcb936e2fddb4d86db4c62fd45b387d0c061571/LICENSE.txt",
+          "size": 13427,
+          "sha256": "992ec5fd1dd4964cfa003665196cd0c0c10a7a5aa10109991e964eebd2c7f116"
+        },
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/TMElyralab/MuseTalk/resolve/2bcb936e2fddb4d86db4c62fd45b387d0c061571/README.md",
+          "size": 11127,
+          "sha256": "1e005ec9c3bfc7313714e714abea62205098299139db5cccb884a19a46e2a579"
+        }
+      ],
+      "inference_evidence": null,
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "musetalk-vae",
+      "repo": "stabilityai/sd-vae-ft-mse",
+      "revision": "31f26fdeee1355a5c34592e401dd41e45d25a493",
+      "license": "mit",
+      "task": "MuseTalk image encoder",
+      "files": [
+        {
+          "name": "config.json",
+          "size": 547,
+          "sha256": "92d3dfb746fca211a2c9e019e285f8597412211728dce3c5bcf4eda0f2d62e7e",
+          "git_blob": "0db26717579be63eb0ddbf15b43faa43700dfe5a",
+          "url": "https://huggingface.co/stabilityai/sd-vae-ft-mse/resolve/31f26fdeee1355a5c34592e401dd41e45d25a493/config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "diffusion_pytorch_model.safetensors",
+          "size": 334643276,
+          "sha256": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815",
+          "git_blob": "90464d67ac7303d0ee4696334df13da130a948ea",
+          "url": "https://huggingface.co/stabilityai/sd-vae-ft-mse/resolve/31f26fdeee1355a5c34592e401dd41e45d25a493/diffusion_pytorch_model.safetensors",
+          "integrity_verified": true
+        }
+      ],
+      "size": 334643823,
+      "license_documents": [
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/stabilityai/sd-vae-ft-mse/resolve/31f26fdeee1355a5c34592e401dd41e45d25a493/README.md",
+          "size": 6844,
+          "sha256": "8ac69483c18a45d0fee531e08b6ede97ee9b4c79e875659c1b0e6a5903ca3400"
+        }
+      ],
+      "inference_evidence": null,
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "musetalk-whisper",
+      "repo": "openai/whisper-tiny",
+      "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+      "license": "apache-2.0",
+      "task": "MuseTalk speech features",
+      "files": [
+        {
+          "name": "config.json",
+          "size": 1983,
+          "sha256": "ffdccec4f3211f4c63310f2b7098f309fe70f3952cedc5e4d11e43f5b2379b98",
+          "git_blob": "417aa9de49a132dd3eb6a56d3be2718b15f08917",
+          "url": "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/config.json",
+          "integrity_verified": true
+        },
+        {
+          "name": "model.safetensors",
+          "size": 151061672,
+          "sha256": "7ebd0e69e78190ffe1438491fa05cc1f5c1aa3a4c4db3bc1723adbb551ea2395",
+          "git_blob": "fe42acd740b2c47cb34cf7b92426e3f82c1ce357",
+          "url": "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/model.safetensors",
+          "integrity_verified": true
+        },
+        {
+          "name": "preprocessor_config.json",
+          "size": 184990,
+          "sha256": "9b5cd03a36fbb8a627c64d98a5b5b126ead95a77720723944487311f0110b666",
+          "git_blob": "c2048dfa9fd94a052e62e908d2c4dfb18534b4d2",
+          "url": "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/preprocessor_config.json",
+          "integrity_verified": true
+        }
+      ],
+      "size": 151248645,
+      "license_documents": [
+        {
+          "name": "README.md",
+          "url": "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/README.md",
+          "size": 19787,
+          "sha256": "57a3bbbbf1e79369e4d1ced790812a1723b43a256c1b43fc70cc2f3339ae9881"
+        }
+      ],
+      "inference_evidence": null,
+      "availability": "installed_integrity_verified"
+    },
+    {
+      "id": "realesrgan",
+      "repo": "https://github.com/xinntao/Real-ESRGAN",
+      "revision": "v0.2.5.0-windows-20220424",
+      "license": "BSD-3-Clause",
+      "task": "anime upscaling",
+      "storage": "runtime/realesrgan",
+      "size": 52817714,
+      "files": [
+        {
+          "name": "realesrgan-ncnn-vulkan.exe",
+          "size": 6161408,
+          "sha256": "07e49f7cbb4ede01ae4dd4c399d3a7e5846e3d2085c3128eff881e55cb7b1a0c",
+          "integrity_verified": true
+        },
+        {
+          "name": "vcomp140.dll",
+          "size": 182704,
+          "sha256": "8f72ef2e483465444b2059fc6744d6cb22cd8d8a27f6fa56befd2a42dcd0f78b",
+          "integrity_verified": true
+        },
+        {
+          "name": "vcomp140d.dll",
+          "size": 207736,
+          "sha256": "34980f5a28002967d4f2659b10a417b1b9a242e240195947c89195083d146c53",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/realesr-animevideov3-x2.bin",
+          "size": 1247368,
+          "sha256": "548a36f9c3f4ab8da56cd3b13badf23968bee207b396dad14d04b830e5f2ab2d",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/realesr-animevideov3-x2.param",
+          "size": 3173,
+          "sha256": "b88ff4f00ebf019a7fdac17fdd45a7fd3665d37509efc5baf2e4da2e24420a04",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/realesr-animevideov3-x3.bin",
+          "size": 1247368,
+          "sha256": "548a36f9c3f4ab8da56cd3b13badf23968bee207b396dad14d04b830e5f2ab2d",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/realesr-animevideov3-x3.param",
+          "size": 3173,
+          "sha256": "d1a5755008791d09b57e3425fc9dd0bd26b00fdf79c606210bc0e693f8230881",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/realesr-animevideov3-x4.bin",
+          "size": 1247368,
+          "sha256": "548a36f9c3f4ab8da56cd3b13badf23968bee207b396dad14d04b830e5f2ab2d",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/realesr-animevideov3-x4.param",
+          "size": 3077,
+          "sha256": "850a248e7c14c27e5bd8cf7265113a9441036a7db63963bb8aa5169d788a435e",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/realesrgan-x4plus-anime.bin",
+          "size": 8943500,
+          "sha256": "fe01c269cfd10cdef8e018ab66ebe750cf79c7af4d1f9c16c737e1295229bacc",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/realesrgan-x4plus-anime.param",
+          "size": 30290,
+          "sha256": "2b8fb6e0ae4d2d85704ca08c119a2f5ea40add4f2ecd512eb7f4cd44b6127ed4",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/realesrgan-x4plus.bin",
+          "size": 33424520,
+          "sha256": "713ee713b0353afaa27976f0563a64a5043bd70b9bd8936c2e26e25ebcdbcddf",
+          "integrity_verified": true
+        },
+        {
+          "name": "models/realesrgan-x4plus.param",
+          "size": 116029,
+          "sha256": "35330ececcea33b6c397a72548e788d5d53becee4734c50b7fada36e89f10a86",
+          "integrity_verified": true
+        }
+      ],
+      "archive": {
+        "url": "https://github.com/xinntao/Real-ESRGAN/releases/download/v0.2.5.0/realesrgan-ncnn-vulkan-20220424-windows.zip",
+        "name": "realesrgan-ncnn-vulkan-20220424-windows.zip",
+        "size": 45474481,
+        "sha256": "abc02804e17982a3be33675e4d471e91ea374e65b70167abc09e31acb412802d",
+        "hash_provenance": "Calculated from official release download; publisher did not provide a digest"
+      },
+      "license_documents": [],
+      "inference_evidence": "reports\\realesrgan-benchmark.json",
+      "availability": "installed_integrity_verified"
+    }
+  ],
+  "llama_cpp": {
+    "repo": "ggml-org/llama.cpp",
+    "revision": "b12393",
+    "license": "MIT",
+    "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12393/llama-b12393-bin-win-cpu-x64.zip",
+    "size": 25127132,
+    "sha256": "c82aa3967d3e9e2116bc156599fc3c5f242660f6e9b5f5247f0cf06e0babfaac"
+  },
+  "note": "Integrity receipts and actual inference reports are separate. Experimental MuseTalk remains disabled pending visual acceptance."
+}

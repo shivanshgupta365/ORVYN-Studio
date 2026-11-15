@@ -19,17 +19,35 @@ with DB.begin() as c:
     c.execute(text('CREATE TABLE IF NOT EXISTS projects (id TEXT PRIMARY KEY, body TEXT NOT NULL, updated REAL NOT NULL)'))
     c.execute(text('CREATE TABLE IF NOT EXISTS jobs (id TEXT PRIMARY KEY, project TEXT NOT NULL, body TEXT NOT NULL, updated REAL NOT NULL)'))
 
+class DialogueLine(BaseModel):
+    model_config=ConfigDict(extra='forbid',str_strip_whitespace=True)
+    character: str | None = None
+    text: str = Field(min_length=1,max_length=1000)
+    voice: str | None = None
+
+
 class Scene(BaseModel):
     model_config = ConfigDict(extra='forbid',str_strip_whitespace=True)
     id: str = Field(pattern=r'^[a-zA-Z0-9_-]{1,64}$')
     prompt: str = Field(min_length=3,max_length=4000)
+    lighting: str = Field(default='',max_length=1000)
+    negative_prompt: str = Field(default='',max_length=2000)
     motion: str = Field(default='Gentle natural movement, subtle camera push in.',max_length=2000)
+    continuity: Literal['cut','continue'] = 'cut'
     narration: str = Field(default='',max_length=2000)
     duration: float = Field(default=4.5,ge=1,le=30)
     seed: int = Field(default=42,ge=0,le=2**53-1)
+    motion_seed: int | None = Field(default=None,ge=0,le=2**53-1)
     reference: str | None = None
     locked: bool = False
+    selected_take: str | None = Field(default=None,pattern=r'^[a-f0-9]{16}$')
     video_engine: Literal['project','wan22','ltx'] = 'project'
+    voice: Literal['af_heart','hf_alpha','hf_beta','hm_omega','hm_psi','qwen_ryan','qwen_serena','qwen_aiden','qwen_vivian'] | None = None
+    characters: list[str] = Field(default_factory=list,max_length=8)
+    location: str | None = None
+    reference_mode: Literal['keyframe','identity'] = 'keyframe'
+    reference_strength: float = Field(default=.65,ge=0,le=1)
+    dialogue: list[DialogueLine] = Field(default_factory=list,max_length=20)
 
 class Project(BaseModel):
     model_config = ConfigDict(extra='forbid',str_strip_whitespace=True)
@@ -41,14 +59,18 @@ class Project(BaseModel):
     music: bool = False
     video_engine: Literal['wan22','ltx'] = 'wan22'
     aspect: Literal['9:16','16:9','1:1'] = '9:16'
-    mode: Literal['hybrid','cinema','storyboard'] = 'hybrid'
-    language: Literal['English'] = 'English'
-    voice: Literal['af_heart','qwen_ryan','qwen_serena','qwen_aiden','qwen_vivian'] = 'af_heart'
+    mode: Literal['hybrid','cinema','storyboard'] = 'cinema'
+    motion_timing: Literal['native','legacy_fit'] = 'native'
+    language: Literal['English','Hindi','Hinglish'] = 'English'
+    voice: Literal['af_heart','hf_alpha','hf_beta','hm_omega','hm_psi','qwen_ryan','qwen_serena','qwen_aiden','qwen_vivian'] = 'af_heart'
     scenes: list[Scene] = Field(min_length=1,max_length=30)
 
     @model_validator(mode='after')
     def unique_scenes(self):
         if len({s.id for s in self.scenes})!=len(self.scenes):raise ValueError('Scene identifiers must be unique')
+        if self.language!='English' and self.voice.startswith('qwen_'):raise ValueError('Use a Kokoro Hindi voice for Hindi or Hinglish speech')
+        if self.motion_timing=='native' and self.mode=='cinema' and any(s.duration>10 for s in self.scenes):
+            raise ValueError('Native animation supports shots up to ten seconds. Split longer actions into connected shots.')
         return self
 
 def write_json(path, value):

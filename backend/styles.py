@@ -83,6 +83,7 @@ SHOTS=[
 ]
 
 def find_style(name):
+    name={'cinematic drama':'cinematic','vintage film':'70s','music video':'music_video'}.get(name.casefold(),name)
     return next((s for s in STYLES if name.casefold() in (s['id'].casefold(),s['name'].casefold())),STYLES[0])
 
 def prompts(scene,style_name,camera='auto'):
@@ -93,11 +94,13 @@ def prompts(scene,style_name,camera='auto'):
     for prefix in ('Fantasy anime illustration. ','Fantasy anime illustration, '):
         if content.startswith(prefix):content=content[len(prefix):]
     positive=preset['prompt_template'].format(scene=content,camera=shot['prompt'])
+    if scene.get('lighting'):positive=positive.replace(preset['lighting'],scene['lighting'])
     if preset['id'] in ('fantasy_anime','anime','anime_90s'):
         positive='2D hand-drawn anime frame, clean ink outlines and painted cel shading. '+positive
     # Video may introduce new subjects, so it needs the complete visual treatment too.
     motion=scene.get('motion','')+'. '+positive+'. '+preset['motion']+'. '+shot['motion']
     negative='watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures'
     if preset['negative']:negative+=', '+preset['negative']
+    if scene.get('negative_prompt'):negative+=', '+scene['negative_prompt']
     if preset['id'] in ('fantasy_anime','anime','anime_90s'):negative+=', photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine'
     return {'positive':positive,'negative':negative,'motion':motion,'style_id':preset['id'],'camera_id':shot['id'],'preset_version':VERSION}

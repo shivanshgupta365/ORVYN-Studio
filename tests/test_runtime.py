@@ -59,8 +59,11 @@ def test_incomplete_or_rejected_video_is_not_a_completed_checkpoint(tmp_path):
     metrics.write_text(json.dumps({'source_frames':1}))
     assert pipeline_module.video_checkpoint(metrics,frames)['source_frames']==1
 
-def test_injected_cuda_oom_retries_once_without_fake_motion(monkeypatch):
+def test_injected_cuda_oom_stops_after_three_attempts_without_fake_motion(monkeypatch):
     from PIL import Image
+    from backend import scheduler
+    monkeypatch.setattr(scheduler.psutil,'virtual_memory',lambda:type('Memory',(),{'available':20*1024**3})())
+    monkeypatch.setattr(scheduler,'resources',lambda:{'gpu':{'total_mb':8192,'used_mb':0}})
     monkeypatch.setattr(pipeline_module,'require_resources',lambda *args:None)
     reference=core.DATA/'references/oom-fixture.png';reference.parent.mkdir(exist_ok=True)
     Image.new('RGB',(16,16)).save(reference)
@@ -68,7 +71,7 @@ def test_injected_cuda_oom_retries_once_without_fake_motion(monkeypatch):
     attempts=[];pipeline=Pipeline()
     def injected_oom(*args,**kwargs):
         attempts.append(kwargs['recovery']);raise RuntimeError('CUDA out of memory (injected test)')
-    monkeypatch.setattr(pipeline.comfy,'video',injected_oom)
+    monkeypatch.setattr(pipeline_module.Comfy,'video',injected_oom)
     project={'id':'oom-test','style':'Fantasy anime','aspect':'9:16','mode':'cinema','scenes':[{'id':'one','prompt':'A dragon','seed':1,'reference':'references/oom-fixture.png'}]}
     job=pipeline.launch(project,'render')
     for _ in range(100):
@@ -76,5 +79,5 @@ def test_injected_cuda_oom_retries_once_without_fake_motion(monkeypatch):
         if result['state']=='failed':break
         time.sleep(.02)
     assert result['state']=='failed' and 'CUDA out of memory' in result['message']
-    assert attempts==[False,True]
+    assert attempts==[False,True,True]
     assert not list((core.DATA/'projects/oom-test').rglob('*.mp4'))

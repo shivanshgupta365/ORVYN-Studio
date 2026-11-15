@@ -2,16 +2,18 @@
   "status": "inference_passed",
   "model": "kokoro",
   "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
-  "timestamp": 1794698042.0945525,
+  "timestamp": 1794737332.3113506,
   "metrics": {
     "engine": "kokoro",
-    "seconds": 28.078924894332886,
-    "duration": 2.525,
-    "peak": 0.35214605927467346,
+    "seconds": 23.06402850151062,
+    "duration": 2.625,
+    "peak": 0.3973560035228729,
     "sample_rate": 24000,
+    "language": "English",
+    "speaker": "af_heart",
     "sampled_memory_peaks": {
-      "process_rss_mb": 1324.1,
-      "system_used_gb": 10.72
+      "process_rss_mb": 1325.5,
+      "system_used_gb": 8.64
     }
   }
 }

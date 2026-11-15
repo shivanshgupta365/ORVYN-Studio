@@ -284,6 +284,286 @@
         }
       ],
       "size": 10025368944
+    },
+    {
+      "id": "editor-ai",
+      "repo": "Qwen/Qwen3-VL-2B-Instruct-GGUF",
+      "revision": "52d6c8ffea26cc873ac5ad116f8631268d7eb503",
+      "license": "Apache-2.0",
+      "task": "Local editing assistant and visual analysis",
+      "files": [
+        {
+          "name": "Qwen3VL-2B-Instruct-Q4_K_M.gguf",
+          "size": 1107409952,
+          "sha256": "089d75c52f4b7ffc56ba998ffc50aae89fcafc755f9e7208aacca281dca6c2ae",
+          "git_blob": null,
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/Qwen3VL-2B-Instruct-Q4_K_M.gguf"
+        },
+        {
+          "name": "mmproj-Qwen3VL-2B-Instruct-F16.gguf",
+          "size": 819394848,
+          "sha256": "c3d5afbef5287953acd57b4043d2269456e5761a4eaccb3b71b062996970aea5",
+          "git_blob": null,
+          "url": "https://huggingface.co/Qwen/Qwen3-VL-2B-Instruct-GGUF/resolve/52d6c8ffea26cc873ac5ad116f8631268d7eb503/mmproj-Qwen3VL-2B-Instruct-F16.gguf"
+        }
+      ],
+      "size": 1926804800
+    },
+    {
+      "id": "hindi-voices",
+      "repo": "hexgrad/Kokoro-82M",
+      "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
+      "license": "apache-2.0",
+      "task": "Hindi and Hinglish speech",
+      "files": [
+        {
+          "name": "voices/hf_alpha.pt",
+          "size": 523425,
+          "sha256": "06906fe05746d13a79c5c01e21fd7233b05027221a933c9ada650f5aafc8f044",
+          "git_blob": "f9b43af195be13769599d796465799c6ad73b64f",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/hf_alpha.pt"
+        },
+        {
+          "name": "voices/hf_beta.pt",
+          "size": 523420,
+          "sha256": "63c0a1a6272e98d43f4511bba40e30dd9c8ceaf5f39af869509b9f51a71c503e",
+          "git_blob": "d70cb8bb354db58ca3b10b94cdd03a11507b530c",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/hf_beta.pt"
+        },
+        {
+          "name": "voices/hm_omega.pt",
+          "size": 523425,
+          "sha256": "b55f02a8e8483fffe0afa566e7d22ed8013acf47ad4f6bbee2795a840155703e",
+          "git_blob": "75db739db8c65a70f4ed5e456a92fe3387c2bab9",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/hm_omega.pt"
+        },
+        {
+          "name": "voices/hm_psi.pt",
+          "size": 523351,
+          "sha256": "2f0f055cea4f1083f4ef127ece48d71606347f6557dbb961c0ca5740a2da485b",
+          "git_blob": "2a43144c80e9bf1a733676ad1b9d8367116f0d2e",
+          "url": "https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/voices/hm_psi.pt"
+        }
+      ],
+      "size": 2093621
+    },
+    {
+      "id": "ip-adapter",
+      "repo": "h94/IP-Adapter",
+      "revision": "018e402774aeeddd60609b4ecdb7e298259dc729",
+      "license": "apache-2.0",
+      "task": "SDXL character reference conditioning",
+      "files": [
+        {
+          "name": "sdxl_models/ip-adapter_sdxl_vit-h.safetensors",
+          "size": 698391064,
+          "sha256": "ebf05d918348aec7abb02a5e9ecef77e0aaea6914a5c4ea13f50d45eb1681831",
+          "git_blob": "818af7de300965f4de4555ff19063afe46096867",
+          "url": "https://huggingface.co/h94/IP-Adapter/resolve/018e402774aeeddd60609b4ecdb7e298259dc729/sdxl_models/ip-adapter_sdxl_vit-h.safetensors"
+        },
+        {
+          "name": "models/image_encoder/config.json",
+          "size": 560,
+          "sha256": null,
+          "git_blob": "9c841dd0314e27141ed01a24df1734e407a95c4a",
+          "url": "https://huggingface.co/h94/IP-Adapter/resolve/018e402774aeeddd60609b4ecdb7e298259dc729/models/image_encoder/config.json"
+        },
+        {
+          "name": "models/image_encoder/model.safetensors",
+          "size": 2528373448,
+          "sha256": "6ca9667da1ca9e0b0f75e46bb030f7e011f44f86cbfb8d5a36590fcd7507b030",
+          "git_blob": "590c45d8aba49bfa35bc489af660f732aab16568",
+          "url": "https://huggingface.co/h94/IP-Adapter/resolve/018e402774aeeddd60609b4ecdb7e298259dc729/models/image_encoder/model.safetensors"
+        }
+      ],
+      "size": 3226765072
+    },
+    {
+      "id": "sdxl-config",
+      "repo": "stabilityai/stable-diffusion-xl-base-1.0",
+      "revision": "462165984030d82259a11f4367a4eed129e94a7b",
+      "license": "openrail++",
+      "task": "Offline SDXL pipeline configuration",
+      "files": [
+        {
+          "name": "model_index.json",
+          "size": 609,
+          "sha256": null,
+          "git_blob": "6cc5138ddb67e9309c9b4e058e33e52087f1d215",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/model_index.json"
+        },
+        {
+          "name": "scheduler/scheduler_config.json",
+          "size": 479,
+          "sha256": null,
+          "git_blob": "e5bc8421e047838523be7acfb6720f167f7382f6",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/scheduler/scheduler_config.json"
+        },
+        {
+          "name": "text_encoder/config.json",
+          "size": 565,
+          "sha256": null,
+          "git_blob": "cde352ada4bb95fdad2fc503b8121257cef215a6",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/text_encoder/config.json"
+        },
+        {
+          "name": "text_encoder_2/config.json",
+          "size": 575,
+          "sha256": null,
+          "git_blob": "da1848b5ed17b676f021578838f12c4023b86379",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/text_encoder_2/config.json"
+        },
+        {
+          "name": "tokenizer/merges.txt",
+          "size": 524619,
+          "sha256": null,
+          "git_blob": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer/merges.txt"
+        },
+        {
+          "name": "tokenizer/special_tokens_map.json",
+          "size": 472,
+          "sha256": null,
+          "git_blob": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer/special_tokens_map.json"
+        },
+        {
+          "name": "tokenizer/tokenizer_config.json",
+          "size": 737,
+          "sha256": null,
+          "git_blob": "2e8612a429492973fe60635b3f44a28b065cfac0",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer/tokenizer_config.json"
+        },
+        {
+          "name": "tokenizer/vocab.json",
+          "size": 1059962,
+          "sha256": null,
+          "git_blob": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer/vocab.json"
+        },
+        {
+          "name": "tokenizer_2/merges.txt",
+          "size": 524619,
+          "sha256": null,
+          "git_blob": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer_2/merges.txt"
+        },
+        {
+          "name": "tokenizer_2/special_tokens_map.json",
+          "size": 460,
+          "sha256": null,
+          "git_blob": "ae0c5be6f35217e51c4c000fd325d8de0294e99c",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer_2/special_tokens_map.json"
+        },
+        {
+          "name": "tokenizer_2/tokenizer_config.json",
+          "size": 725,
+          "sha256": null,
+          "git_blob": "a8438e020c4497a429240d6b89e0bf9a6e2ffa92",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer_2/tokenizer_config.json"
+        },
+        {
+          "name": "tokenizer_2/vocab.json",
+          "size": 1059962,
+          "sha256": null,
+          "git_blob": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/tokenizer_2/vocab.json"
+        },
+        {
+          "name": "unet/config.json",
+          "size": 1680,
+          "sha256": null,
+          "git_blob": "c8714c90f0e2409156da42781954416cb7df36af",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/unet/config.json"
+        },
+        {
+          "name": "vae/config.json",
+          "size": 642,
+          "sha256": null,
+          "git_blob": "a66a171ba7c8efb1a8fc3bdc64e65318eade8e13",
+          "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/vae/config.json"
+        }
+      ],
+      "size": 3176106
+    },
+    {
+      "id": "musetalk",
+      "repo": "TMElyralab/MuseTalk",
+      "revision": "2bcb936e2fddb4d86db4c62fd45b387d0c061571",
+      "license": "mit",
+      "task": "Experimental human-face lip synchronization",
+      "files": [
+        {
+          "name": "musetalkV15/musetalk.json",
+          "size": 748,
+          "sha256": null,
+          "git_blob": "b822db87e503a283fbbee73617f89dcd294cb91c",
+          "url": "https://huggingface.co/TMElyralab/MuseTalk/resolve/2bcb936e2fddb4d86db4c62fd45b387d0c061571/musetalkV15/musetalk.json"
+        },
+        {
+          "name": "musetalkV15/unet.pth",
+          "size": 3400074924,
+          "sha256": "7ebf6c98c181e20838e4c0054e96e944ac60d5d692cc01db42839fe11b787007",
+          "git_blob": "ad33c410815bf12300e8cac58b10255df3e61d88",
+          "url": "https://huggingface.co/TMElyralab/MuseTalk/resolve/2bcb936e2fddb4d86db4c62fd45b387d0c061571/musetalkV15/unet.pth"
+        }
+      ],
+      "size": 3400075672
+    },
+    {
+      "id": "musetalk-vae",
+      "repo": "stabilityai/sd-vae-ft-mse",
+      "revision": "31f26fdeee1355a5c34592e401dd41e45d25a493",
+      "license": "mit",
+      "task": "MuseTalk image encoder",
+      "files": [
+        {
+          "name": "config.json",
+          "size": 547,
+          "sha256": null,
+          "git_blob": "0db26717579be63eb0ddbf15b43faa43700dfe5a",
+          "url": "https://huggingface.co/stabilityai/sd-vae-ft-mse/resolve/31f26fdeee1355a5c34592e401dd41e45d25a493/config.json"
+        },
+        {
+          "name": "diffusion_pytorch_model.safetensors",
+          "size": 334643276,
+          "sha256": "a1d993488569e928462932c8c38a0760b874d166399b14414135bd9c42df5815",
+          "git_blob": "90464d67ac7303d0ee4696334df13da130a948ea",
+          "url": "https://huggingface.co/stabilityai/sd-vae-ft-mse/resolve/31f26fdeee1355a5c34592e401dd41e45d25a493/diffusion_pytorch_model.safetensors"
+        }
+      ],
+      "size": 334643823
+    },
+    {
+      "id": "musetalk-whisper",
+      "repo": "openai/whisper-tiny",
+      "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+      "license": "apache-2.0",
+      "task": "MuseTalk speech features",
+      "files": [
+        {
+          "name": "config.json",
+          "size": 1983,
+          "sha256": null,
+          "git_blob": "417aa9de49a132dd3eb6a56d3be2718b15f08917",
+          "url": "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/config.json"
+        },
+        {
+          "name": "model.safetensors",
+          "size": 151061672,
+          "sha256": "7ebd0e69e78190ffe1438491fa05cc1f5c1aa3a4c4db3bc1723adbb551ea2395",
+          "git_blob": "fe42acd740b2c47cb34cf7b92426e3f82c1ce357",
+          "url": "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/model.safetensors"
+        },
+        {
+          "name": "preprocessor_config.json",
+          "size": 184990,
+          "sha256": null,
+          "git_blob": "c2048dfa9fd94a052e62e908d2c4dfb18534b4d2",
+          "url": "https://huggingface.co/openai/whisper-tiny/resolve/169d4a4341b33bc18d8881c4b69c2e104e1cc0af/preprocessor_config.json"
+        }
+      ],
+      "size": 151248645
     }
   ]
 }

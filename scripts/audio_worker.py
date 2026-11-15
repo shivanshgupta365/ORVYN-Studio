@@ -4,6 +4,7 @@ import json
 import os
 import time
 import threading
+import re
 from pathlib import Path
 os.environ['HF_HUB_OFFLINE']='1'
 os.environ['TRANSFORMERS_OFFLINE']='1'
@@ -29,16 +30,23 @@ def main():
             raise RuntimeError('Offline English language data missing. Run the installer before synthesis.')
         from kokoro import KModel,KPipeline
         model=KModel(config=str(root/'kokoro/config.json'),model=str(root/'kokoro/kokoro-v1_0.pth')).eval()
-        pipe=KPipeline(lang_code='a',model=model,device='cpu')
-        voice=torch.load(root/'kokoro/voices/af_heart.pt',map_location='cpu',weights_only=True)
-        chunks=[result.audio.numpy() for result in pipe(req['text'],voice=voice,speed=1.0)]
+        language=req.get('language','English')
+        speaker=req.get('speaker','hf_alpha' if language in ('Hindi','Hinglish') else 'af_heart')
+        if speaker not in ('af_heart','hf_alpha','hf_beta','hm_omega','hm_psi'):raise ValueError('Unsupported Kokoro voice')
+        voice_root='hindi-voices' if speaker.startswith('h') else 'kokoro'
+        voice=torch.load(root/voice_root/'voices'/f'{speaker}.pt',map_location='cpu',weights_only=True)
+        parts=[(req['text'],'h' if language=='Hindi' else 'a')]
+        if language=='Hinglish':
+            parts=[(s,'h' if re.search(r'[\u0900-\u097f]',s) else 'a') for s in re.findall(r'[\u0900-\u097f][\u0900-\u097f\s,।!?]*|[^\u0900-\u097f]+',req['text']) if s.strip()]
+        pipes={code:KPipeline(lang_code=code,model=model,device='cpu') for _,code in parts}
+        chunks=[result.audio.numpy() for text,code in parts for result in pipes[code](text,voice=voice,speed=1.0)]
         if not chunks:raise RuntimeError('Speech engine returned no audio')
         audio=np.concatenate(chunks);sf.write(out,audio,24000)
-        result=dict(engine='kokoro',seconds=time.time()-start,duration=len(audio)/24000,peak=float(np.max(np.abs(audio))),sample_rate=24000)
+        result=dict(engine='kokoro',seconds=time.time()-start,duration=len(audio)/24000,peak=float(np.max(np.abs(audio))),sample_rate=24000,language=language,speaker=speaker)
     elif req['task']=='whisper':
         from faster_whisper import WhisperModel
         model=WhisperModel(str(root/'whisper'),device='cpu',compute_type='int8',cpu_threads=4,local_files_only=True)
-        segments,info=model.transcribe(req['input'],language='en',beam_size=5,word_timestamps=True)
+        segments,info=model.transcribe(req['input'],language=req.get('language','en'),beam_size=5,word_timestamps=True)
         result=dict(engine='whisper',segments=[dict(start=s.start,end=s.end,text=s.text,words=[dict(start=w.start,end=w.end,text=w.word) for w in s.words or []]) for s in segments],seconds=time.time()-start)
     elif req['task']=='qwen':
         from qwen_tts import Qwen3TTSModel

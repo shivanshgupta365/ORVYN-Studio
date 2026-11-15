@@ -90,7 +90,7 @@ class ChatGPT:
     def plan(self,script,style,model,consent):
         if not consent:raise ValueError('Explicit consent to send the script is required')
         if model not in [m['slug'] for m in self.models()]:raise ValueError('Selected model is not available for this account')
-        instruction='Return only a JSON object with a scenes array. Preserve all story details. Each scene must have id (scene_1 etc), prompt (visual detail), motion, narration, duration (1-30 seconds), seed (integer). Budget narration at about 2.5 words per second. Plan 3-8 scenes. Do not use markdown. Style: '+style
+        instruction='Return only a JSON object with a scenes array. Preserve all story details. Each scene must have id (scene_1 etc), prompt (visual detail), motion, narration, duration (4-10 seconds), seed (integer). Split longer actions into connected shots rather than exceeding ten seconds. Budget narration at about 2.5 words per second. Plan 3-8 scenes. Do not use markdown. Style: '+style
         with requests.post(RESOURCE+'/responses',headers={'Authorization':'Bearer '+self.access()},json={'model':model,'input':[{'role':'developer','content':instruction},{'role':'user','content':script}],'store':False,'stream':True},stream=True,timeout=(20,180)) as r:
             if not r.ok:raise ValueError(f'ChatGPT request failed ({r.status_code}); no local scenes were changed')
             output='';completed=False
@@ -106,6 +106,7 @@ class ChatGPT:
             if not completed:raise ValueError('ChatGPT stream ended before completion')
         data=json.loads(output);scenes=[Scene.model_validate(s).model_dump() for s in data['scenes']]
         if not 1<=len(scenes)<=30:raise ValueError('Invalid scene count')
+        if any(not 4<=s['duration']<=10 for s in scenes):raise ValueError('The plan contains a shot outside the supported 4–10 second animation range. Request a revised plan; no scenes were changed.')
         self.requests_working=True;return {'scenes':scenes}
     def signout(self):
         with self.lock:

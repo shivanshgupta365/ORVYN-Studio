@@ -1,1 +1,1 @@
-{"identifier":"default","description":"Local studio window and export dialog","windows":["main"],"permissions":["core:default","dialog:allow-save"]}
+{"identifier":"default","description":"Local studio window and native media dialogs","windows":["main"],"permissions":["core:default","dialog:allow-save","dialog:allow-open"]}

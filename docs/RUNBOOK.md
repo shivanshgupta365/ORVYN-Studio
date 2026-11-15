@@ -10,7 +10,23 @@
 8. Test application restart and resume. Record human-facing GUI outcomes separately from programmatic tests.
 9. Update `reports/acceptance.json` with actual results, including failed and untested requirements.
 
-The test story is **The Dragon in My Apartment**, three scenes, fantasy anime, vertical 9:16, approximately 12–15 seconds. Use local SDXL, at least one real Wan clip, local TTS, real transcription timings and an original or licensed sound effect.
+The current acceptance target is a **45-second finished local AI film**, with actual
+native-duration motion, continuity, narration/dialogue, local music and captions.
+**The Dragon in My Apartment** was the earlier 13.5-second milestone and is now an
+imported-footage editing fixture. **The Smallest Light** is a rejected draft. Neither
+establishes completion of the current production-studio plan.
+
+The current film is **A Window of His Own**. Review each real take and preserve rejected
+attempts. Do not extend short clips, use still-image movement as inference evidence,
+or treat a sampled pixel-change score as approval of action or continuity. At most
+two corrective attempts follow an initial shot attempt; surface unresolved failures.
+
+Also complete independent editing during rendering, both priority modes, a genuinely
+uninterrupted one-hour session on unchanged installed code, three complete final-film
+jobs, a portable project bundle and a screen recording of actual editor use. If a
+defect requires updating the running candidate, preserve the partial session and
+restart the final observation after installation. Never combine partial sessions
+into an uninterrupted pass.
 
 Useful evidence:
 

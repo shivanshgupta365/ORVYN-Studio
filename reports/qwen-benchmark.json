@@ -2,10 +2,10 @@
   "status": "inference_passed",
   "model": "qwen",
   "revision": "85e237c12c027371202489a0ec509ded67b5e4b5",
-  "timestamp": 1794698191.5956342,
+  "timestamp": 1794729308.460979,
   "metrics": {
     "engine": "qwen",
-    "seconds": 15.759459733963013,
+    "seconds": 36.11893320083618,
     "speakers": [
       "aiden",
       "dylan",
@@ -17,15 +17,15 @@
       "uncle_fu",
       "vivian"
     ],
-    "speaker": "ryan",
-    "duration": 3.2,
+    "speaker": "serena",
+    "duration": 1.92,
     "sample_rate": 24000,
     "do_sample": true,
     "seed": 42,
-    "peak_gpu_allocated_mb": 2132.060546875,
+    "peak_gpu_allocated_mb": 2105.65234375,
     "sampled_memory_peaks": {
-      "process_rss_mb": 1848.4,
-      "system_used_gb": 11.15
+      "process_rss_mb": 2429.7,
+      "system_used_gb": 9.1
     }
   }
 }

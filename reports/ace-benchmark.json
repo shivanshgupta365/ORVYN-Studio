@@ -2,14 +2,14 @@
   "status": "inference_passed",
   "model": "ace",
   "revision": "371bb1680f8c88d8c1083f6ffb6330d3d55bff76",
-  "timestamp": 1794698377.241175,
+  "timestamp": 1794730226.3927813,
   "metrics": {
-    "seconds": 12.42,
-    "peak_system_used_gb": 11.39,
-    "peak_gpu_used_mb": 5517,
-    "peak_process_rss_mb": 2672.2,
+    "seconds": 15.48,
+    "peak_system_used_gb": 9.74,
+    "peak_gpu_used_mb": 6831,
+    "peak_process_rss_mb": 2699.1,
     "resource_sample_seconds": 3,
-    "prompt_id": "eee2c0f2-0430-4fca-9247-615d3206db30",
+    "prompt_id": "9bee6c10-531b-4dde-8700-57f528c030ab",
     "workflow": {
       "1": {
         "class_type": "UNETLoader",
@@ -42,9 +42,9 @@
           ],
           "tags": "Instrumental cinematic underscore, gentle piano and delicate celesta, soft warm strings, magical discovery, playful wonder, intimate small ensemble, slow evolving melody, restrained percussion, warm clear production, no vocals, no singing, no speech. Visual mood: Fantasy anime. Leave space for spoken narration.",
           "lyrics": "[Instrumental]",
-          "seed": 141,
+          "seed": 5610,
           "bpm": 90,
-          "duration": 15.0,
+          "duration": 45.0,
           "timesignature": "4",
           "language": "en",
           "keyscale": "C major",
@@ -68,7 +68,7 @@
       "6": {
         "class_type": "EmptyAceStep1.5LatentAudio",
         "inputs": {
-          "seconds": 15.0,
+          "seconds": 45.0,
           "batch_size": 1
         }
       },
@@ -101,7 +101,7 @@
             "6",
             0
           ],
-          "seed": 141,
+          "seed": 5610,
           "steps": 8,
           "cfg": 1.0,
           "sampler_name": "euler",
@@ -137,7 +137,7 @@
       {
         "node": "3",
         "type": "VAELoader",
-        "seconds": 0.892
+        "seconds": 0.604
       },
       {
         "node": "6",
@@ -147,45 +147,45 @@
       {
         "node": "2",
         "type": "DualCLIPLoader",
-        "seconds": 0.276
+        "seconds": 0.341
       },
       {
         "node": "4",
         "type": "TextEncodeAceStepAudio1.5",
-        "seconds": 4.942
+        "seconds": 6.703
       },
       {
         "node": "5",
         "type": "ConditioningZeroOut",
-        "seconds": 0.003
+        "seconds": 0.002
       },
       {
         "node": "1",
         "type": "UNETLoader",
-        "seconds": 0.208
+        "seconds": 0.155
       },
       {
         "node": "7",
         "type": "ModelSamplingAuraFlow",
-        "seconds": 0.008
+        "seconds": 0.007
       },
       {
         "node": "8",
         "type": "KSampler",
-        "seconds": 4.407
+        "seconds": 4.897
       },
       {
         "node": "9",
         "type": "VAEDecodeAudio",
-        "seconds": 0.638
+        "seconds": 1.274
       },
       {
         "node": "10",
         "type": "SaveAudio",
-        "seconds": 0.336
+        "seconds": 0.211
       }
     ],
-    "requested_seconds": 15.0,
+    "requested_seconds": 45.0,
     "tags": "Instrumental cinematic underscore, gentle piano and delicate celesta, soft warm strings, magical discovery, playful wonder, intimate small ensemble, slow evolving melody, restrained percussion, warm clear production, no vocals, no singing, no speech. Visual mood: Fantasy anime. Leave space for spoken narration.",
     "workflow_source": "Comfy-Org/workflow_templates@ea7faae6999fb31338f43408ff4a575bd3f7d9a0"
   }

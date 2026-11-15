@@ -5,7 +5,7 @@ import requests
 from .core import DATA
 from .styles import prompts
 
-def video(comfy,scene,image,aspect,cancel,report,recovery=False,style='Fantasy anime',camera='auto',frames=97):
+def video(comfy,scene,image,aspect,cancel,report,recovery=False,style='Fantasy anime',camera='auto',frames=97,prompt_override=None):
     comfy.video_mode=True;comfy.start()
     url='http://127.0.0.1:8188'
     with Path(image).open('rb') as f:
@@ -13,6 +13,9 @@ def video(comfy,scene,image,aspect,cancel,report,recovery=False,style='Fantasy a
     w,h={'9:16':(512,896),'16:9':(896,512),'1:1':(640,640)}[aspect]
     length=33 if recovery else frames
     direction=prompts(scene,style,camera)
+    if prompt_override is not None:
+        direction['motion']=prompt_override
+        direction['motion_source']='explicit reviewed shot direction'
     graph={
         '1':{'class_type':'CheckpointLoaderSimple','inputs':{'ckpt_name':'ltxv-2b-0.9.6-distilled-04-25.safetensors'}},
         '2':{'class_type':'CLIPLoader','inputs':{'clip_name':'t5xxl_fp8_e4m3fn_scaled.safetensors','type':'ltxv','device':'default'}},

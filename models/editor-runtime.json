@@ -1,0 +1,8 @@
+{
+  "repo": "ggml-org/llama.cpp",
+  "revision": "b12393",
+  "license": "MIT",
+  "url": "https://github.com/ggml-org/llama.cpp/releases/download/b12393/llama-b12393-bin-win-cpu-x64.zip",
+  "size": 25127132,
+  "sha256": "c82aa3967d3e9e2116bc156599fc3c5f242660f6e9b5f5247f0cf06e0babfaac"
+}

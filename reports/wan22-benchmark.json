@@ -2,14 +2,14 @@
   "status": "inference_passed",
   "model": "wan22",
   "revision": "ee6f4a40737a995bf5818954cfce6d59443b0f04",
-  "timestamp": 1794698006.8823273,
+  "timestamp": 1794742916.2693865,
   "metrics": {
-    "seconds": 760.1,
-    "peak_system_used_gb": 14.56,
-    "peak_gpu_used_mb": 7143,
-    "peak_process_rss_mb": 4677.6,
+    "seconds": 1647.08,
+    "peak_system_used_gb": 12.98,
+    "peak_gpu_used_mb": 7047,
+    "peak_process_rss_mb": 3287.1,
     "resource_sample_seconds": 3,
-    "prompt_id": "030be4aa-c96f-4971-8de0-9e9ac4fe9e43",
+    "prompt_id": "1eea5403-17ad-4f87-87f5-00d7df2edf41",
     "workflow": {
       "37": {
         "class_type": "UNETLoader",
@@ -49,7 +49,7 @@
             "38",
             0
           ],
-          "text": "The baby dragon takes a breath, sneezes a small puff of orange fire, then blinks in surprise. The little flame appears briefly in front of its mouth and quickly disappears. Gentle natural movement.. 2D hand-drawn anime frame, clean ink outlines and painted cel shading. A small emerald-green baby dragon with golden eyes sits on a wooden table inside a warmly lit apartment. The dragon sneezes a brief little puff of orange fire from its mouth. Its face remains recognizable. Hand-drawn two-dimensional anime with clean outlines and cel shading.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity."
+          "text": "The same turquoise baby dragon with a cream belly sits in the same apartment. The dragon turns its head to its left, then rotates its seated body to face the window behind it. By the end its back faces the camera and it looks out of the window. Its paws and tail stay on the wooden floor. Locked camera, full body visible throughout. Keep the characters, clothing, objects and visual style of the supplied starting image. One continuous shot, a clear beginning and completion of the described action. No internal cuts or new subjects."
         }
       },
       "7": {
@@ -65,7 +65,7 @@
       "57": {
         "class_type": "LoadImage",
         "inputs": {
-          "image": "5cef60ef5aaf420fb3b03a6b5132bd0b.png"
+          "image": "1911fe7630ec4679865e99fc3fa47867.png"
         }
       },
       "55": {
@@ -81,7 +81,7 @@
           ],
           "width": 704,
           "height": 1280,
-          "length": 73,
+          "length": 121,
           "batch_size": 1
         }
       },
@@ -104,7 +104,7 @@
             "55",
             0
           ],
-          "seed": 316,
+          "seed": 7616,
           "steps": 30,
           "cfg": 5.0,
           "sampler_name": "uni_pc",
@@ -154,75 +154,76 @@
       {
         "node": "39",
         "type": "VAELoader",
-        "seconds": 1.021
+        "seconds": 1.111
       },
       {
         "node": "57",
         "type": "LoadImage",
-        "seconds": 0.197
+        "seconds": 0.344
       },
       {
         "node": "55",
         "type": "Wan22ImageToVideoLatent",
-        "seconds": 1.171
+        "seconds": 0.726
       },
       {
         "node": "38",
         "type": "CLIPLoader",
-        "seconds": 0.495
+        "seconds": 0.625
       },
       {
         "node": "7",
         "type": "CLIPTextEncode",
-        "seconds": 2.751
+        "seconds": 2.45
       },
       {
         "node": "6",
         "type": "CLIPTextEncode",
-        "seconds": 1.002
+        "seconds": 1.07
       },
       {
         "node": "37",
         "type": "UNETLoader",
-        "seconds": 0.042
+        "seconds": 0.04
       },
       {
         "node": "48",
         "type": "ModelSamplingSD3",
-        "seconds": 0.003
+        "seconds": 0.004
       },
       {
         "node": "3",
         "type": "KSampler",
-        "seconds": 653.67
+        "seconds": 1466.034
       },
       {
         "node": "59",
         "type": "SaveLatent",
-        "seconds": 0.067
+        "seconds": 0.104
       },
       {
         "node": "8",
         "type": "VAEDecodeTiled",
-        "seconds": 92.702
+        "seconds": 161.649
       },
       {
         "node": "60",
         "type": "SaveImage",
-        "seconds": 6.356
+        "seconds": 11.401
       }
     ],
     "art_direction": {
-      "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. A small emerald-green baby dragon with golden eyes sits on a wooden table inside a warmly lit apartment. The dragon sneezes a brief little puff of orange fire from its mouth. Its face remains recognizable. Hand-drawn two-dimensional anime with clean outlines and cel shading.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
+      "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. The same turquoise baby dragon with a cream belly sits in the same apartment.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
       "negative": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine",
-      "motion": "The baby dragon takes a breath, sneezes a small puff of orange fire, then blinks in surprise. The little flame appears briefly in front of its mouth and quickly disappears. Gentle natural movement.. 2D hand-drawn anime frame, clean ink outlines and painted cel shading. A small emerald-green baby dragon with golden eyes sits on a wooden table inside a warmly lit apartment. The dragon sneezes a brief little puff of orange fire from its mouth. Its face remains recognizable. Hand-drawn two-dimensional anime with clean outlines and cel shading.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity.",
+      "motion": "The same turquoise baby dragon with a cream belly sits in the same apartment. The dragon turns its head to its left, then rotates its seated body to face the window behind it. By the end its back faces the camera and it looks out of the window. Its paws and tail stay on the wooden floor. Locked camera, full body visible throughout. Keep the characters, clothing, objects and visual style of the supplied starting image. One continuous shot, a clear beginning and completion of the described action. No internal cuts or new subjects.",
       "style_id": "fantasy_anime",
       "camera_id": "slow_push",
-      "preset_version": 2
+      "preset_version": 2,
+      "motion_source": "explicit continuous shot direction"
     },
     "source_width": 704,
     "source_height": 1280,
-    "source_frames": 73,
+    "source_frames": 121,
     "source_fps": 24,
     "recovery": false
   }

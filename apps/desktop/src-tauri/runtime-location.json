@@ -1,5 +1,5 @@
 {
-  "workspace": "C:\\Users\\OMEN\\Desktop\\ORVYN",
-  "kind": "personal-workspace-installer",
-  "requires": "Existing verified Python environments and model workspace"
+  "workspace": "engine",
+  "kind": "managed-personal-runtime",
+  "requires": "Run Setup ORVYN.ps1 from the complete offline transfer folder"
 }

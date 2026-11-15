@@ -50,7 +50,9 @@ class Comfy:
         import yaml
         cfg=ROOT/'runtime/comfy-models.yaml';cfg.write_text(yaml.safe_dump(config))
         self.log=(DATA/'comfy.log').open('a',encoding='utf-8')
-        precision=[]
+        # On 16 GB machines pinned offload buffers can consume nearly all spare RAM.
+        # The installed ComfyUI supports disk-backed loading on the local NVMe drive.
+        precision=['--disable-pinned-memory','--disable-async-offload','--fast-disk'] if psutil.virtual_memory().total<=20*1024**3 else []
         import os
         offline={**os.environ,'HF_HUB_OFFLINE':'1','TRANSFORMERS_OFFLINE':'1','HF_HUB_DISABLE_TELEMETRY':'1'}
         self.process=subprocess.Popen([str(ROOT/'.venv-comfy/Scripts/python.exe'),str(ROOT/'runtime/ComfyUI/main.py'),'--listen','127.0.0.1','--port','8188','--lowvram','--reserve-vram','1.0','--offline','--disable-auto-launch','--disable-all-custom-nodes','--extra-model-paths-config',str(cfg),'--output-directory',str(DATA/'comfy-output'),*precision],cwd=ROOT/'runtime/ComfyUI',env=offline,stdout=self.log,stderr=subprocess.STDOUT,creationflags=0x08000000)
@@ -119,10 +121,13 @@ class Comfy:
         metrics['art_direction']=direction
         f=outputs['7']['images'][0]
         return DATA/'comfy-output'/f['subfolder']/f['filename'],metrics
-    def video(self,scene,image,aspect,cancel,report,recovery=False,style='Fantasy anime',camera='auto',frames=73,resolution=None,steps=30):
+    def video(self,scene,image,aspect,cancel,report,recovery=False,style='Fantasy anime',camera='auto',frames=73,resolution=None,steps=30,prompt_override=None):
         self.video_mode=True
         self.start()
         direction=prompts(scene,style,camera)
+        if prompt_override is not None:
+            direction['motion']=prompt_override
+            direction['motion_source']='explicit continuous shot direction'
         with Path(image).open('rb') as f:
             r=requests.post(URL+'/upload/image',files={'image':(f'{uuid.uuid4().hex}.png',f,'image/png')},timeout=30);r.raise_for_status();im=r.json()
         w,h={'9:16':(704,1280),'16:9':(1280,704),'1:1':(960,960)}[aspect]

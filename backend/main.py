@@ -17,11 +17,15 @@ from PIL import Image, UnidentifiedImageError
 from pydantic import BaseModel
 from typing import Literal
 from .core import ROOT,DATA,MODELS,Project,get,save,records,safe_path,resources
-from .pipeline import Pipeline,scene_key,video_checkpoint,scene_engine
+from .pipeline import Pipeline,scene_key,video_checkpoint,scene_engine,snapshot_project,take_context,available_context
 from .core import read_json
 from .styles import STYLES,SHOTS,VERSION
 from .storyboard import draft
 from .auth import chatgpt
+from . import scheduler
+from .studio_api import router as studio_router
+from .github_updates import router as update_router
+from .studio_document import Conflict
 
 TOKEN=os.environ.get('ORVYN_SESSION_TOKEN') or secrets.token_urlsafe(32)
 pipeline=None
@@ -31,12 +35,25 @@ install_status={}
 @asynccontextmanager
 async def lifespan(app):
     global pipeline
+    from .migrations import migrate
+    migrate()
     pipeline=Pipeline()
     yield
-    pipeline.cancel.set();pipeline.comfy.stop()
+    pipeline.stop();scheduler.stop();pipeline.comfy.stop()
     if pipeline.child and pipeline.child.poll() is None:pipeline.child.terminate()
 
 app=FastAPI(title='ORVYN Local Service',lifespan=lifespan,docs_url=None,redoc_url=None)
+app.include_router(studio_router)
+app.include_router(update_router)
+
+@app.exception_handler(Conflict)
+async def conflict_handler(request, exc):return JSONResponse({'detail':str(exc)},status_code=409)
+
+@app.exception_handler(ValueError)
+async def value_handler(request, exc):return JSONResponse({'detail':str(exc)},status_code=422)
+
+@app.exception_handler(KeyError)
+async def missing_handler(request, exc):return JSONResponse({'detail':'Requested item was not found'},status_code=404)
 app.add_middleware(CORSMiddleware,allow_origins=['http://localhost:1420','http://127.0.0.1:1420','http://tauri.localhost','https://tauri.localhost','tauri://localhost'],allow_methods=['GET','POST','PUT'],allow_headers=['Content-Type','Authorization'])
 
 @app.middleware('http')
@@ -55,7 +72,25 @@ def health():return {'service':'orvyn','version':'0.1.0','local_only':True}
 def diagnostics():return {'live':resources(),'hardware':json.loads((ROOT/'reports/hardware.json').read_text(encoding='utf-8-sig'))}
 
 @app.get('/projects')
-def projects():return records('projects')
+def projects():
+    results=[]
+    for project in records('projects'):
+        cover=None
+        try:
+            latest=DATA/'projects'/project['id']/'latest-export.json'
+            if latest.is_file():
+                scenes=json.loads(latest.read_text()).get('quality',{}).get('scenes',[])
+                if scenes:
+                    candidate=Path(scenes[0]['source'])/'keyframe.png'
+                    if candidate.resolve().is_relative_to(DATA.resolve()) and candidate.is_file():
+                        cover=str(candidate.relative_to(DATA))
+            if not cover and project.get('scenes'):
+                reference=project['scenes'][0].get('reference')
+                if reference and safe_path(reference).is_file():cover=reference
+        except (OSError,ValueError,KeyError,TypeError):
+            pass  # A missing preview must never prevent opening a project.
+        results.append({**project,'cover':cover})
+    return results
 
 @app.get('/styles')
 def style_catalog():return {'version':VERSION,'styles':STYLES,'shots':SHOTS}
@@ -77,20 +112,40 @@ def create_project(body:Project):
 def edit_project(id:str,body:Project):
     old=get('projects',id)
     if not old:raise HTTPException(404,'Project not found')
-    if any(j['project']==id and j['state'] in ('queued','running') for j in records('jobs')):raise HTTPException(409,'Wait for the render to stop before editing')
+    proposed={s.id:s.model_dump() for s in body.scenes}
+    for scene in old['scenes']:
+        if scene.get('locked'):
+            changed=proposed.get(scene['id'])
+            if changed is None:raise HTTPException(409,'Unlock approved shots before removing them')
+            if changed.get('locked') and any(changed.get(k)!=v for k,v in scene.items() if k!='locked'):
+                raise HTTPException(409,'Unlock approved shots before changing their generation settings')
+    from . import stage_cache
+    frozen=snapshot_project(old);previous=None
+    for requested in frozen['scenes']:
+        scene,context=take_context(requested,frozen)
+        context=available_context(scene,context,previous);previous=(scene,context)
+        if scene.get('selected_take'):continue
+        folder=DATA/'projects'/id/scene['id']/scene_key(scene,context)
+        if folder.exists():stage_cache.publish(scene,context,folder)
     p={**body.model_dump(),'id':id,'created':old['created']};save('projects',id,p);return p
 
 @app.get('/projects/{id}/assets')
 def project_assets(id:str):
     p=get('projects',id)
     if not p:raise HTTPException(404,'Project not found')
-    results=[]
-    for s in p['scenes']:
-        key=scene_key(s,p);folder=DATA/'projects'/id/s['id']/key
-        engine=scene_engine(s,p)
-        video_metrics=folder/f"video-{engine}-metrics.json"
-        metrics=video_checkpoint(video_metrics,folder/f"frames-{engine}")
-        results.append({'scene':s['id'],'image':str((folder/'keyframe.png').relative_to(DATA)) if (folder/'keyframe.png').exists() else None,'ai_motion':metrics is not None,'source':{k:metrics.get(k) for k in ('source_width','source_height','source_frames','source_fps')} if metrics else None})
+    from . import stage_cache
+    frozen=snapshot_project(p);cache=stage_cache.load(p);results=[];previous=None
+    for requested in frozen['scenes']:
+        s,context=take_context(requested,frozen)
+        context=available_context(s,context,previous);previous=(s,context)
+        key=scene_key(s,context);folder=DATA/'projects'/id/s['id']/key;image_folder=video_folder=folder
+        if not s.get('selected_take'):
+            keys=stage_cache.keys(s,context)
+            if not (folder/'keyframe.png').is_file() and keys['image'] in cache['image']:image_folder=safe_path(cache['image'][keys['image']])
+            if keys['video'] in cache['video']:video_folder=safe_path(cache['video'][keys['video']])
+        engine=scene_engine(s,context)
+        metrics=video_checkpoint(video_folder/f'video-{engine}-metrics.json',video_folder/f'frames-{engine}')
+        results.append({'scene':s['id'],'image':str((image_folder/'keyframe.png').relative_to(DATA)) if (image_folder/'keyframe.png').exists() else None,'ai_motion':metrics is not None,'source':{k:metrics.get(k) for k in ('source_width','source_height','source_frames','source_fps')} if metrics else None})
     latest=DATA/'projects'/id/'latest-export.json'
     return {'scenes':results,'export':json.loads(latest.read_text()) if latest.exists() else None}
 
@@ -107,7 +162,7 @@ async def upload(file:UploadFile=File(...)):
     return {'path':str(dest.relative_to(DATA)),'width':im.width,'height':im.height}
 
 class RenderRequest(BaseModel):
-    action:Literal['render','image']='render'
+    action:Literal['render','image','motion']='render'
     scene:str|None=None
 
 @app.post('/projects/{id}/generate')
@@ -115,11 +170,20 @@ def generate(id:str,body:RenderRequest):
     p=get('projects',id)
     if not p:raise HTTPException(404,'Project not found')
     if body.scene and body.scene not in [s['id'] for s in p['scenes']]:raise HTTPException(404,'Scene not found')
+    if body.action=='motion' and (not body.scene or p['mode']!='cinema' or p.get('motion_timing')!='native'):
+        raise HTTPException(422,'Select one shot in native AI animation mode.')
     try:return pipeline.launch(p,body.action,body.scene)
     except RuntimeError as e:raise HTTPException(409,str(e))
 
 @app.get('/jobs')
-def jobs():return records('jobs')
+def jobs():
+    from .studio_document import read
+    titles={p['id']:p['title'] for p in [*records('projects'),*read('documents')]}
+    labels={'editor-export':'Timeline export','editor-preview':'Timeline preview',
+            'proposal-preview':'Edit proposal preview','bundle-export':'Portable project',
+            'open-in-editor':'Open film in editor','assistant':'AI editing','motion':'Shot motion'}
+    return [{**job,'project_title':titles.get(job['project']),
+             'action_title':labels.get(job.get('action'),'')} for job in records('jobs')]
 
 @app.post('/jobs/{id}/cancel')
 def cancel(id:str):
@@ -127,7 +191,8 @@ def cancel(id:str):
     if not j:raise HTTPException(404,'Job not found')
     if j['state'] not in ('running','queued'):raise HTTPException(409,'Job is not active')
     if j.get('owner_pid') and j['owner_pid']!=os.getpid():raise HTTPException(409,'This job is managed by another ORVYN process. Cancel it from the process that started it.')
-    pipeline.cancel.set();return {'status':'cancellation_requested'}
+    if not scheduler.cancel(id):pipeline.cancel_job(id)
+    return {'status':'cancellation_requested'}
 
 @app.post('/jobs/{id}/retry')
 def retry(id:str):
@@ -136,7 +201,16 @@ def retry(id:str):
     if j['state'] not in ('failed','interrupted','cancelled'):raise HTTPException(409,'Only stopped jobs can be resumed')
     try:
         if j['action']=='benchmark':return pipeline.launch_benchmark(j['model'])
-        return pipeline.launch(get('projects',j['project']),j['action'],j.get('scene'))
+        if j['action'] in ('editor-preview','editor-export'):
+            from . import studio_render
+            doc=j.get('snapshot')
+            if not doc:raise HTTPException(409,'Open the editing project and render a new revision.')
+            options=j.get('options',{})
+            return scheduler.submit(j['project'],j['action'],lambda cancel,report,job:studio_render.render(
+                doc,DATA/'studio'/doc['id']/'renders'/job['id'],cancel,report,j['action']=='editor-preview',options.get('format','mp4'),options.get('stems',False)),doc,options=options)
+        if j['action'] not in ('render','image','motion'):
+            raise HTTPException(409,'Reopen this operation in the editor to review its current inputs and run it again.')
+        return pipeline.launch(j.get('snapshot') or get('projects',j['project']),j['action'],j.get('scene'))
     except RuntimeError as e:raise HTTPException(409,str(e))
 
 @app.get('/models')
@@ -158,6 +232,8 @@ def models():
 def model_action(id:str,action:Literal['install','verify','benchmark']):
     if id not in [m['id'] for m in models()['models']]:raise HTTPException(404,'Unknown model')
     if action=='benchmark':
+        if id in ('sdxl-config','musetalk-vae','musetalk-whisper','musetalk'):
+            raise HTTPException(409,'This component is tested with its complete workflow. MuseTalk requires a human-face image and speech input.')
         try:return pipeline.launch_benchmark(id)
         except RuntimeError as e:raise HTTPException(409,str(e))
     for p in psutil.process_iter(['name','cmdline']):
@@ -183,7 +259,7 @@ def model_action(id:str,action:Literal['install','verify','benchmark']):
 def media(path:str):
     try:p=safe_path(path)
     except ValueError:raise HTTPException(400,'Invalid path')
-    if not p.is_file() or p.suffix.lower() not in ('.png','.jpg','.mp4','.wav','.srt','.json'):raise HTTPException(404,'Asset not found')
+    if not p.is_file() or p.suffix.lower() not in ('.png','.jpg','.jpeg','.webp','.mp4','.mov','.mkv','.webm','.mp3','.wav','.flac','.srt','.vtt','.otio','.zip','.json'):raise HTTPException(404,'Asset not found')
     return FileResponse(p)
 
 @app.get('/auth/status')

@@ -17,3 +17,10 @@ __pycache__/
 *.mp4
 *.wav
 reports/git-diff-warnings.txt
+exports/ORVYN-Transfer/
+exports/*.zip
+exports/*.zip.*
+exports/*.exe
+exports/*.mkv
+exports/*.mov
+*.dpapi

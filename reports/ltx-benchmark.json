@@ -2,14 +2,14 @@
   "status": "inference_passed",
   "model": "ltx",
   "revision": "8984fa25007f376c1a299016d0957a37a2f797bb",
-  "timestamp": 1794693399.0987916,
+  "timestamp": 1794740936.9466815,
   "metrics": {
-    "seconds": 31.07,
-    "peak_system_used_gb": 12.08,
-    "peak_gpu_used_mb": 7047,
-    "peak_process_rss_mb": 2942.0,
+    "seconds": 30.95,
+    "peak_system_used_gb": 11.54,
+    "peak_gpu_used_mb": 6791,
+    "peak_process_rss_mb": 3080.4,
     "resource_sample_seconds": 3,
-    "prompt_id": "d0de71ff-41af-4192-ab43-e42a32fd3557",
+    "prompt_id": "1b051218-15a2-4624-b3b8-e2e8854a2ea9",
     "workflow": {
       "1": {
         "class_type": "CheckpointLoaderSimple",
@@ -32,7 +32,7 @@
             "2",
             0
           ],
-          "text": "The dragon turns its head slightly to the right. It blows one small candle-sized orange flame horizontally to the right. Its eyes remain clearly visible. The flame fades and the dragon looks surprised.. 2D hand-drawn anime frame, clean ink outlines and painted cel shading. An emerald green baby dragon turns its head to the right and breathes a small narrow orange flame sideways to the right of the frame. Its golden eyes and entire face stay visible beside the flame. Hand-drawn two-dimensional anime, warm apartment, wooden table.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity."
+          "text": "The same turquoise baby dragon with a cream belly sits in the same apartment. The seated dragon slowly turns its head and shoulders toward the glowing window behind it, looking over its shoulder. Its tail swings gently across the floor. Locked camera, full body visible. Keep the characters, clothing, objects and visual style of the supplied starting image. One continuous shot, a clear beginning and completion of the described action. No internal cuts or new subjects."
         }
       },
       "4": {
@@ -48,7 +48,7 @@
       "5": {
         "class_type": "LoadImage",
         "inputs": {
-          "image": "25218b53212c43799d3f47e48e773949.png"
+          "image": "35016ba912604815bc6ac2780856d7a4.png"
         }
       },
       "6": {
@@ -82,7 +82,7 @@
           ],
           "width": 512,
           "height": 896,
-          "length": 97,
+          "length": 121,
           "batch_size": 1,
           "strength": 1.0
         }
@@ -122,7 +122,7 @@
       "10": {
         "class_type": "RandomNoise",
         "inputs": {
-          "noise_seed": 315
+          "noise_seed": 7615
         }
       },
       "11": {
@@ -194,37 +194,37 @@
       {
         "node": "1",
         "type": "CheckpointLoaderSimple",
-        "seconds": 1.8
+        "seconds": 1.222
       },
       {
         "node": "5",
         "type": "LoadImage",
-        "seconds": 0.263
+        "seconds": 0.205
       },
       {
         "node": "6",
         "type": "LTXVPreprocess",
-        "seconds": 0.072
+        "seconds": 0.06
       },
       {
         "node": "2",
         "type": "CLIPLoader",
-        "seconds": 0.132
+        "seconds": 0.13
       },
       {
         "node": "4",
         "type": "CLIPTextEncode",
-        "seconds": 2.068
+        "seconds": 1.503
       },
       {
         "node": "3",
         "type": "CLIPTextEncode",
-        "seconds": 0.584
+        "seconds": 0.46
       },
       {
         "node": "7",
         "type": "LTXVImgToVideo",
-        "seconds": 0.842
+        "seconds": 0.565
       },
       {
         "node": "12",
@@ -234,12 +234,12 @@
       {
         "node": "11",
         "type": "KSamplerSelect",
-        "seconds": 0.002
+        "seconds": 0.001
       },
       {
         "node": "8",
         "type": "LTXVConditioning",
-        "seconds": 0.002
+        "seconds": 0.001
       },
       {
         "node": "9",
@@ -249,35 +249,36 @@
       {
         "node": "10",
         "type": "RandomNoise",
-        "seconds": 0.002
+        "seconds": 0.001
       },
       {
         "node": "13",
         "type": "SamplerCustomAdvanced",
-        "seconds": 11.724
+        "seconds": 14.861
       },
       {
         "node": "14",
         "type": "VAEDecodeTiled",
-        "seconds": 5.021
+        "seconds": 6.237
       },
       {
         "node": "15",
         "type": "SaveImage",
-        "seconds": 5.692
+        "seconds": 4.948
       }
     ],
     "art_direction": {
-      "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. An emerald green baby dragon turns its head to the right and breathes a small narrow orange flame sideways to the right of the frame. Its golden eyes and entire face stay visible beside the flame. Hand-drawn two-dimensional anime, warm apartment, wooden table.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
+      "positive": "2D hand-drawn anime frame, clean ink outlines and painted cel shading. The same turquoise baby dragon with a cream belly sits in the same apartment.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.",
       "negative": "watermark, logo, random text, low quality, blurred subject, malformed anatomy, extra limbs, inconsistent identity, unintended duplicates, flickering textures, photography, photorealistic, 3D render, CGI, plastic toy, glossy figurine",
-      "motion": "The dragon turns its head slightly to the right. It blows one small candle-sized orange flame horizontally to the right. Its eyes remain clearly visible. The flame fades and the dragon looks surprised.. 2D hand-drawn anime frame, clean ink outlines and painted cel shading. An emerald green baby dragon turns its head to the right and breathes a small narrow orange flame sideways to the right of the frame. Its golden eyes and entire face stay visible beside the flame. Hand-drawn two-dimensional anime, warm apartment, wooden table.. Hand-painted fantasy anime, delicate clean linework, expressive eyes, rich environmental detail, magical atmosphere without obscuring the subject. Soft motivated lantern light with restrained magical rim light. Jewel teal, warm amber and deep midnight blue. Eye-level medium composition, clear subject hierarchy, 50mm lens character, softly separated background. Maintain the subject identity, costume, environment and spatial continuity.. Subtle hair and fabric movement, gentle atmospheric particles, expressive blinking. A slow smooth camera push toward the focal subject; preserve framing and spatial continuity.",
+      "motion": "The same turquoise baby dragon with a cream belly sits in the same apartment. The seated dragon slowly turns its head and shoulders toward the glowing window behind it, looking over its shoulder. Its tail swings gently across the floor. Locked camera, full body visible. Keep the characters, clothing, objects and visual style of the supplied starting image. One continuous shot, a clear beginning and completion of the described action. No internal cuts or new subjects.",
       "style_id": "fantasy_anime",
       "camera_id": "slow_push",
-      "preset_version": 2
+      "preset_version": 2,
+      "motion_source": "explicit reviewed shot direction"
     },
     "source_width": 512,
     "source_height": 896,
-    "source_frames": 97,
+    "source_frames": 121,
     "source_fps": 24,
     "recovery": false,
     "workflow_source": "Lightricks/ComfyUI-LTXVideo@864ffa6183ba39a9d799c465465d157f7cf93ba0"

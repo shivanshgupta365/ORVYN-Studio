@@ -12,6 +12,7 @@
     "@radix-ui/react-dialog": "1.1.15",
     "@tauri-apps/api": "2.12.4",
     "@tauri-apps/plugin-dialog": "2.8.4",
+    "@xzdarcy/react-timeline-editor": "1.0.0",
     "lucide-react": "0.468.0",
     "react": "19.1.1",
     "react-dom": "19.1.1"

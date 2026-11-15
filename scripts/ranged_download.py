@@ -37,7 +37,8 @@ def download(url,destination,size,sha256=None):
                     time.sleep(min(2**attempt,16))
     with part.open('ab') as out, ThreadPoolExecutor(max_workers=4) as pool:
         while offset<size:
-            bounds=[(start,min(size-1,start+16*1024*1024-1)) for start in range(offset,min(size,offset+64*1024*1024),16*1024*1024)]
+            chunk_size=int(os.environ.get('ORVYN_DOWNLOAD_CHUNK_MB','4'))*1024*1024
+            bounds=[(start,min(size-1,start+chunk_size-1)) for start in range(offset,min(size,offset+4*chunk_size),chunk_size)]
             for chunk in pool.map(fetch,bounds):
                 out.write(chunk);out.flush();offset+=len(chunk)
             print(f'{path.name}: {offset}/{size} ({offset/size:.1%})',flush=True)
